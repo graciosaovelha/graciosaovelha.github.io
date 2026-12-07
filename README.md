@@ -138,3 +138,7 @@ sidebar:
 - <a href="/torah/devarim/capitulo-30/" target="_blank" rel="noopener noreferrer">Devarim — Capítulo 30</a>  
 - <a href="/torah/devarim/capitulo-31/" target="_blank" rel="noopener noreferrer">Devarim — Capítulo 31</a>  
 -->
+
+<!--
+Coloque o texto a baixo, sem a formatação markdown, em uma caixa de seleção para eu só copiar e colar:
+-->
