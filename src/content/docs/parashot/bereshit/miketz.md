@@ -1,7 +1,7 @@
 ---
 title: "Parashat Miketz"
 description: "Estudo da Parashat Miketz à luz da Cabalá autêntica."
-draft: true
+draft: false
 category: parashat
 book: bereshit
 parashah: "Miketz"
