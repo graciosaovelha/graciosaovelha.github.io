@@ -110,7 +110,17 @@ src/styles/custom.css
 A língua raiz está configurada como `pt-BR`. A estrutura do Starlight permite adicionar outros idiomas posteriormente sem reconstruir o projeto do zero.
 
 <!--
-Faça uma análise minuciosa e detalhada do capítulo X do livro Bereshit (Gênesis) / Shemot (Êxodo) / Vayikra (Levítico) / Bamidbar (Números) / Devarim (Deuteronômio) da Torah, sob o ponto de vista da Cabalá autêntica. Revele os mistérios cabalísticos por trás de cada versículo, tanto do ponto de vista literal quanto espiritual. Não se preocupe com a quantidade grande de linhas, quanto mais informação melhor. Finalize com uma pequena conclusão seguida de uma lição espiritual sobre o capítulo para a vida. Me devolva tudo em um texto formatado em markdown (.md).
+@I Prepare Bereshit X no padrão Graciosa Ovelha.
+@I Prepare Shemot X no padrão Graciosa Ovelha.
+@I Prepare Vayikra X no padrão Graciosa Ovelha.
+@I Prepare Bamidbar X no padrão Graciosa Ovelha.
+@I Prepare Devarim X no padrão Graciosa Ovelha.
+-->
+
+<!--
+Corrija o texto abaixo referente à introdução de XXXXXX 12. Primeiro, apenas o item 'Introdução' é principal (#), os outros devem ser ###, #### ..., não usamos ## nessa etapa. Também notei que há muitos erros de concordância que estão atrapalhando o entendimento do texto, melhore isso! Também há um uso excessivo de pontos continuativos dentro de um único parágrafo, ajuste para incluir mais vírgulas do que pontos, de uma forma que fique coerente gramaticamente.
+
+Segue a baixo/em anexo o texto a ser corrigido:
 -->
 
 <!--
