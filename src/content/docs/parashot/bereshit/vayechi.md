@@ -1126,114 +1126,114 @@ Pode ser uma prática, uma frase, um compromisso ou uma esperança concreta.
 # 60. Exercício prático da manhã
 
 ```
-### 1. Qual é minha raiz hoje?  
+1. Qual é minha raiz hoje?  
 
 Pense no valor, prática ou lembrança que conecta você ao que é sagrado e verdadeiro.  
 
-- “Minha raiz hoje é a oração.”  
-- “Minha raiz é lembrar dos ensinamentos da minha família.”  
-- “Minha raiz é estudar Torá.”  
-- “Minha raiz é agir com honestidade.”  
+“Minha raiz hoje é a oração.”  
+“Minha raiz é lembrar dos ensinamentos da minha família.”  
+“Minha raiz é estudar Torá.”  
+“Minha raiz é agir com honestidade.”  
 
-### 2. Qual é meu Egito hoje?  
+2. Qual é meu Egito hoje?  
 
 Identifique a área de estreiteza, pressão ou limitação que você precisa atravessar.  
 
-- “Meu Egito é uma rotina pesada.”  
-- “É um ambiente que me pressiona.”  
-- “É uma ansiedade que estreita minha visão.”  
-- “É uma dependência de aprovação.”  
+“Meu Egito é uma rotina pesada.”  
+“É um ambiente que me pressiona.”  
+“É uma ansiedade que estreita minha visão.”  
+“É uma dependência de aprovação.”  
 
-### 3. Como posso viver no Egito sem me tornar Egito?  
+3. Como posso viver no Egito sem me tornar Egito?  
 
 Escolha uma forma de preservar sua alma dentro da pressão.  
 
-- “Vou trabalhar sem perder minha fala respeitosa.”  
-- “Vou estar num ambiente difícil, mas com limites.”  
-- “Vou lembrar quem sou antes de responder.”  
-- “Vou guardar um tempo para Deus.”  
+“Vou trabalhar sem perder minha fala respeitosa.”  
+“Vou estar num ambiente difícil, mas com limites.”  
+“Vou lembrar quem sou antes de responder.”  
+“Vou guardar um tempo para Deus.”  
 
-### 4. Que bênção preciso transmitir hoje?  
+4. Que bênção preciso transmitir hoje?  
 
 Pense numa palavra, gesto ou direção que pode dar vida a alguém ou a uma parte de você.  
 
-- “Vou abençoar meu filho com palavras boas.”  
-- “Vou encorajar alguém.”  
-- “Vou falar comigo com mais misericórdia.”  
-- “Vou transmitir calma em vez de medo.”  
+“Vou abençoar meu filho com palavras boas.”  
+“Vou encorajar alguém.”  
+“Vou falar comigo com mais misericórdia.”  
+“Vou transmitir calma em vez de medo.”  
 
-### 5. Que caminho cruzado preciso aceitar?  
+5. Que caminho cruzado preciso aceitar?  
 
 Pense em algo que não aconteceu na ordem que você esperava, mas pode carregar bênção.  
 
-- “Algo veio mais tarde do que eu queria.”  
-- “Uma oportunidade veio por uma pessoa inesperada.”  
-- “Um plano mudou, mas talvez abriu outro caminho.”  
-- “Preciso aceitar que Ephraim veio antes de Menashe.”  
+“Algo veio mais tarde do que eu queria.”  
+“Uma oportunidade veio por uma pessoa inesperada.”  
+“Um plano mudou, mas talvez abriu outro caminho.”  
+“Preciso aceitar que Ephraim veio antes de Menashe.”  
 
-### 6. Qual é minha tribo interior mais ativa hoje?  
+6. Qual é minha tribo interior mais ativa hoje?  
 
 Escolha qual força está mais presente em você hoje: liderança, estudo, luta, fala, abundância, estratégia, sensibilidade ou intensidade.  
 
-- “Hoje preciso de Yehuda: responsabilidade.”  
-- “Hoje preciso de Yosef: permanecer junto à fonte.”  
-- “Hoje preciso de Issachar: disciplina.”  
-- “Hoje preciso de Naftali: fala mais bela.”  
+“Hoje preciso de Yehuda: responsabilidade.”  
+“Hoje preciso de Yosef: permanecer junto à fonte.”  
+“Hoje preciso de Issachar: disciplina.”  
+“Hoje preciso de Naftali: fala mais bela.”  
 
-### 7. Que força em mim precisa de recipiente?  
+7. Que força em mim precisa de recipiente?  
 
 Pense numa energia forte que pode transbordar se não tiver limite.  
 
-- “Minha raiva precisa virar limite claro.”  
-- “Minha ansiedade precisa virar planejamento.”  
-- “Minha vontade de ajudar precisa respeitar limites.”  
-- “Minha ambição precisa servir ao bem.”  
+“Minha raiva precisa virar limite claro.”  
+“Minha ansiedade precisa virar planejamento.”  
+“Minha vontade de ajudar precisa respeitar limites.”  
+“Minha ambição precisa servir ao bem.”  
 
-### 8. Onde preciso falar ao coração?  
+8. Onde preciso falar ao coração?  
 
 Escolha uma conversa ou mensagem em que o objetivo não seja vencer, mas tocar com verdade e cuidado.  
 
-- “Vou pedir desculpa com sinceridade.”  
-- “Vou falar com alguém sem acusar.”  
-- “Vou consolar sem dar sermão.”  
-- “Vou explicar meu limite com respeito.”  
+“Vou pedir desculpa com sinceridade.”  
+“Vou falar com alguém sem acusar.”  
+“Vou consolar sem dar sermão.”  
+“Vou explicar meu limite com respeito.”  
 
-### 9. Onde preciso sair do lugar de juiz?  
+9. Onde preciso sair do lugar de juiz?  
 
 Pense onde você está julgando alguém, ou a si mesmo, de forma absoluta.  
 
-- “Não vou reduzir alguém ao erro que cometeu.”  
-- “Não vou me condenar como se eu não pudesse reparar.”  
-- “Vou colocar limite sem desejar vingança.”  
-- “Vou deixar Deus ser Deus.”  
+“Não vou reduzir alguém ao erro que cometeu.”  
+“Não vou me condenar como se eu não pudesse reparar.”  
+“Vou colocar limite sem desejar vingança.”  
+“Vou deixar Deus ser Deus.”  
 
-### 10. Que dor pode virar sustento?  
+10. Que dor pode virar sustento?  
 
 Escolha uma experiência difícil que pode gerar cuidado, sabedoria ou ajuda.  
 
-- “Minha experiência com rejeição pode me tornar mais sensível.”  
-- “Uma falha minha pode me ensinar responsabilidade.”  
-- “Uma perda pode me ensinar a consolar melhor.”  
-- “Uma luta pode me dar humildade.”  
+“Minha experiência com rejeição pode me tornar mais sensível.”  
+“Uma falha minha pode me ensinar responsabilidade.”  
+“Uma perda pode me ensinar a consolar melhor.”  
+“Uma luta pode me dar humildade.”  
 
-### 11. Que promessa de saída vou guardar?  
+11. Que promessa de saída vou guardar?  
 
 Mesmo se você ainda está num Egito, escolha uma lembrança de que ele não é o fim.  
 
-- “Vou repetir: isso é fase, não identidade.”  
-- “Vou manter uma prática pequena.”  
-- “Vou guardar esperança sem negar a dificuldade.”  
-- “Vou lembrar que Deus pode me fazer subir.”  
+“Vou repetir: isso é fase, não identidade.”  
+“Vou manter uma prática pequena.”  
+“Vou guardar esperança sem negar a dificuldade.”  
+“Vou lembrar que Deus pode me fazer subir.”  
 
-### 12. Que passo de Chazak eu darei hoje?  
+12. Que passo de Chazak eu darei hoje?  
 
 Chazak significa força. Escolha uma ação pequena de fortalecimento.  
 
-- “Vou cumprir uma tarefa difícil.”  
-- “Vou manter minha palavra.”  
-- “Vou estudar um trecho.”  
-- “Vou não desistir da minha rotina.”  
-- “Vou agir com mais coragem.”
+“Vou cumprir uma tarefa difícil.”  
+“Vou manter minha palavra.”  
+“Vou estudar um trecho.”  
+“Vou não desistir da minha rotina.”  
+“Vou agir com mais coragem.”
 ```
 
 ---
@@ -1241,131 +1241,131 @@ Chazak significa força. Escolha uma ação pequena de fortalecimento.
 # 61. Exercício prático da noite
 
 ```
-### 1. Lembrei da minha raiz hoje?  
+1. Lembrei da minha raiz hoje?  
 
 Revise se você se conectou com algo sagrado que sustenta sua identidade.  
 
-- “Estudei e lembrei quem sou.”  
-- “Orei antes de agir.”  
-- “Passei o dia desconectado da minha raiz.”  
-- “Uma memória boa me orientou.”  
+“Estudei e lembrei quem sou.”  
+“Orei antes de agir.”  
+“Passei o dia desconectado da minha raiz.”  
+“Uma memória boa me orientou.”  
 
-### 2. Meu Egito me definiu ou apenas me desafiou?  
+2. Meu Egito me definiu ou apenas me desafiou?  
 
 Veja se a pressão virou sua identidade ou se você manteve algum centro.  
   
-- “A pressão me dominou.”  
-- “Eu estava limitado, mas não perdi meus valores.”  
-- “Quase me tornei o ambiente.”  
-- “Consegui lembrar que era fase.”  
+“A pressão me dominou.”  
+“Eu estava limitado, mas não perdi meus valores.”  
+“Quase me tornei o ambiente.”  
+“Consegui lembrar que era fase.”  
 
-### 3. Vivi no Egito sem me tornar Egito?  
+3. Vivi no Egito sem me tornar Egito?  
 
 Observe se você preservou sua fala, valores e prática dentro do ambiente difícil.  
   
-- “Fui firme com meus valores.”  
-- “Entrei na irritação do ambiente.”  
-- “Guardei um pequeno espaço de santidade.”  
-- “Preciso de limites melhores.”  
+“Fui firme com meus valores.”  
+“Entrei na irritação do ambiente.”  
+“Guardei um pequeno espaço de santidade.”  
+“Preciso de limites melhores.”  
 
-### 4. Transmiti alguma bênção?  
+4. Transmiti alguma bênção?  
 
 Veja se suas palavras ou ações deram vida a alguém.  
   
-- “Encorajei alguém.”  
-- “Minha fala trouxe medo, não bênção.”  
-- “Abençoei uma parte minha com mais misericórdia.”  
-- “Dei uma palavra de esperança.”  
+“Encorajei alguém.”  
+“Minha fala trouxe medo, não bênção.”  
+“Abençoei uma parte minha com mais misericórdia.”  
+“Dei uma palavra de esperança.”  
 
-### 5. Aceitei algum caminho cruzado?  
+5. Aceitei algum caminho cruzado?  
 
 Procure se conseguiu aceitar uma mudança de ordem ou expectativa.  
   
-- “Algo não saiu como planejei, mas não me revoltei.”  
-- “Quis controlar a ordem da bênção.”  
-- “Percebi que um caminho inesperado pode ter sentido.”  
+“Algo não saiu como planejei, mas não me revoltei.”  
+“Quis controlar a ordem da bênção.”  
+“Percebi que um caminho inesperado pode ter sentido.”  
 
-### 6. Minha tribo interior serviu bem?  
+6. Minha tribo interior serviu bem?  
 
 Veja se a força que apareceu em você foi usada corretamente.  
   
-- “Minha liderança ajudou.”  
-- “Minha intensidade passou do limite.”  
-- “Minha disciplina sustentou o dia.”  
-- “Minha fala ficou mais bela.”  
+“Minha liderança ajudou.”  
+“Minha intensidade passou do limite.”  
+“Minha disciplina sustentou o dia.”  
+“Minha fala ficou mais bela.”  
 
-### 7. Dei recipiente à minha força?  
+7. Dei recipiente à minha força?  
 
 Observe se sua energia forte teve limite e direção.  
   
-- “Transformei raiva em limite.”  
-- “Minha ansiedade virou controle.”  
-- “Minha vontade de ajudar passou do ponto.”  
-- “Usei minha força com mais consciência.”  
+“Transformei raiva em limite.”  
+“Minha ansiedade virou controle.”  
+“Minha vontade de ajudar passou do ponto.”  
+“Usei minha força com mais consciência.”  
 
-### 8. Falei ao coração ou apenas venci argumentos?  
+8. Falei ao coração ou apenas venci argumentos?  
 
 Veja se sua fala buscou conexão e verdade ou apenas vitória.  
   
-- “Falei com cuidado.”  
-- “Quis provar que estava certo.”  
-- “Consegui tocar um assunto difícil com respeito.”  
-- “Preciso falar menos com defesa e mais com coração.”  
+“Falei com cuidado.”  
+“Quis provar que estava certo.”  
+“Consegui tocar um assunto difícil com respeito.”  
+“Preciso falar menos com defesa e mais com coração.”  
 
-### 9. Ocupei o lugar de Deus no julgamento?  
+9. Ocupei o lugar de Deus no julgamento?  
 
 Veja se julgou alguém ou a si mesmo como se a história estivesse fechada.  
   
-- “Condenei alguém por inteiro.”  
-- “Coloquei limite sem desejar vingança.”  
-- “Fui duro demais comigo.”  
-- “Lembrei que não sou juiz absoluto.”  
+“Condenei alguém por inteiro.”  
+“Coloquei limite sem desejar vingança.”  
+“Fui duro demais comigo.”  
+“Lembrei que não sou juiz absoluto.”  
 
-### 10. Alguma dor virou sustento?  
+10. Alguma dor virou sustento?  
 
 Procure se uma experiência difícil ajudou você a agir com mais sabedoria.  
   
-- “Minha dor me tornou mais sensível hoje.”  
-- “Usei minha experiência para ajudar alguém.”  
-- “Fiquei preso à dor sem transformá-la.”  
-- “Percebi que ainda preciso curar antes de sustentar.”  
+“Minha dor me tornou mais sensível hoje.”  
+“Usei minha experiência para ajudar alguém.”  
+“Fiquei preso à dor sem transformá-la.”  
+“Percebi que ainda preciso curar antes de sustentar.”  
 
-### 11. Guardei a promessa de saída?  
+11. Guardei a promessa de saída?  
 
 Veja se lembrou que seu Egito não é destino final.  
   
-- “Consegui manter esperança.”  
-- “Esqueci que isso é uma fase.”  
-- “Fiz uma prática pequena como sinal de saída.”  
-- “Lembrei que Deus pode me fazer subir.”  
+“Consegui manter esperança.”  
+“Esqueci que isso é uma fase.”  
+“Fiz uma prática pequena como sinal de saída.”  
+“Lembrei que Deus pode me fazer subir.”  
 
-### 12. Dei um passo de Chazak?  
+12. Dei um passo de Chazak?  
 
 Reconheça um pequeno ato de força.  
   
-- “Cumpri uma responsabilidade.”  
-- “Não desisti de uma prática.”  
-- “Falei com coragem.”  
-- “Hoje me faltou força, mas percebi onde preciso fortalecer.”  
+“Cumpri uma responsabilidade.”  
+“Não desisti de uma prática.”  
+“Falei com coragem.”  
+“Hoje me faltou força, mas percebi onde preciso fortalecer.”  
 
-### 13. Que bênção específica recebi hoje?  
+13. Que bênção específica recebi hoje?  
 
 Não procure uma bênção genérica. Veja algo particular do seu dia.  
 
-- “Recebi clareza.”  
-- “Recebi paciência.”  
-- “Recebi um limite necessário.”  
-- “Recebi uma conversa boa.”  
-- “Recebi força para não reagir.”  
+“Recebi clareza.”  
+“Recebi paciência.”  
+“Recebi um limite necessário.”  
+“Recebi uma conversa boa.”  
+“Recebi força para não reagir.”  
 
-### 14. Que parte de mim não deve ficar no Egito?  
+14. Que parte de mim não deve ficar no Egito?  
 
 Como Yosef pediu que seus ossos não ficassem no Egito, pense na sua essência.  
 
-- “Minha esperança não deve ficar presa aqui.”  
-- “Minha honestidade não deve ser vendida.”  
-- “Minha alma não deve se acostumar com estreiteza.”  
-- “Minha fé precisa seguir comigo para a saída.”
+“Minha esperança não deve ficar presa aqui.”  
+“Minha honestidade não deve ser vendida.”  
+“Minha alma não deve se acostumar com estreiteza.”  
+“Minha fé precisa seguir comigo para a saída.”
 ```
 
 ---
