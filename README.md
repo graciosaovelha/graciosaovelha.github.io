@@ -110,6 +110,10 @@ src/styles/custom.css
 A língua raiz está configurada como `pt-BR`. A estrutura do Starlight permite adicionar outros idiomas posteriormente sem reconstruir o projeto do zero.
 
 <!--
+Prepare a parashá desta semana no padrão Graciosa Ovelha. Se já tiver uma versão dela no nosso acervo original do WordPress, recupe o conteúdo de lá, senão crie do zero.
+-->
+
+<!--
 @I Prepare Bereshit X no padrão Graciosa Ovelha.
 @I Prepare Shemot X no padrão Graciosa Ovelha.
 @I Prepare Vayikra X no padrão Graciosa Ovelha.
