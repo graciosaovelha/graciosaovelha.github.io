@@ -75,7 +75,7 @@ O que será preciso preservar quando faltar aquele em torno de quem a família s
 | 47:27–28 | Israel se multiplica e Yaakov vive dezessete anos no Egito | Como pode haver plenitude no início do exílio? |
 | 47:29–31 | Israel pede a Yossef que o trate com bondade e verdade e lhe faça um juramento | O que nos leva a fazer o bem a quem já não poderá retribuir? |
 
-<!--#### Yesod — Onde termina o trabalho de reunir?
+#### Yesod — Onde termina o trabalho de reunir?
 
 Ao investigar a passagem em que Yossef se revela aos irmãos, o [Zohar, Vayigash, §§62–66](https://www.zohar.com/zohar/Vayigash/verses/62-71) parte de um versículo de Tehilim (112:9) que fala de quem reparte seus bens com os necessitados. Rabi Elazar apresenta o *Tzadik*, o justo, como a coluna que sustenta o mundo, e o comentário que acompanha essa edição associa tal função a **Yesod** (יסוד), fundamento.
 
@@ -155,7 +155,7 @@ Seguiremos a numeração dos parágrafos da edição digital do Zohar, na qual o
 
 Salvo quando citarmos um comentário direto das fontes, as aproximações entre os episódios e as aplicações ao trabalho interior são interpretações que propomos para estudo. Essa distinção será especialmente importante quando examinarmos as consequências da política de Yossef e o sentido da gratidão dos egípcios.
 
----
+<!-----
 
 # 3. Análise cabalística dos versículos
 

@@ -9,6 +9,10 @@ sidebar:
   order: 12
 ---
 
+<a href="https://drive.google.com/file/d/1Zi1UWMgTo_C_iJs10uIFEjkdl18rkldC/view?usp=sharing" target="_blank" rel="noopener noreferrer">🎧 Ouvir áudio</a> | <a href="https://drive.google.com/uc?export=download&id=1Zi1UWMgTo_C_iJs10uIFEjkdl18rkldC" target="_blank" rel="noopener noreferrer">⬇️ Baixar áudio</a>
+
+---
+
 **Parashat Vayechi** está em **Bereshit/Gênesis 47:28–50:26**.
 
 - <a href="/torah/bereshit/capitulo-47/" target="_blank" rel="noopener noreferrer">Bereshit — Capítulo 47</a>

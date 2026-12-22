@@ -42,6 +42,11 @@ export default defineConfig({
         },
       ],
       customCss: ['./src/styles/custom.css'],
+      expressiveCode: {
+        defaultProps: {
+          wrap: true,
+        },
+      },
       components: {
         PageTitle: './src/components/PageTitle.astro',
         Sidebar: './src/components/Sidebar.astro',

@@ -9,6 +9,10 @@ sidebar:
   order: 11
 ---
 
+<a href="https://drive.google.com/file/d/1EcPOiocqxvlEA_u-oV5rETr20Z-Ypc8b/view?usp=sharing" target="_blank" rel="noopener noreferrer">🎧 Ouvir áudio</a> | <a href="https://drive.google.com/uc?export=download&id=1EcPOiocqxvlEA_u-oV5rETr20Z-Ypc8b" target="_blank" rel="noopener noreferrer">⬇️ Baixar áudio</a>
+
+---
+
 **Parashat Vayigash** está em **Bereshit/Gênesis 44:18–47:27**.
 
 - <a href="/torah/bereshit/capitulo-44/" target="_blank" rel="noopener noreferrer">Bereshit — Capítulo 44</a>
