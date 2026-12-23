@@ -1,0 +1,133 @@
+<script is:inline>
+// Graciosa Ovelha — carregar com defer, uma vez por página.
+(() => {
+  if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) return;
+  const synth = window.speechSynthesis;
+  let active = null;
+
+  function stop() {
+    if (!active) return;
+    const old = active;
+    active = null;
+    old.paint(false);
+    synth.cancel();
+  }
+
+  function sectionText(first, next, root) {
+    const range = document.createRange();
+    range.selectNodeContents(root);
+    range.setStartBefore(first);
+    if (next) range.setEndBefore(next);
+    const copy = range.cloneContents();
+    copy.querySelectorAll('script,style,button,svg,[hidden],[aria-hidden="true"],.go-reader,.sl-anchor-link,.copy,.sr-only').forEach(el => el.remove());
+    copy.querySelectorAll('br,p,li,pre,td,th,h1,h2,h3,h4,h5,h6,.ec-line').forEach(el => el.after('\n'));
+    return copy.textContent.trim();
+  }
+
+  // Frases curtas evitam enviar capítulos inteiros ao sintetizador de uma vez.
+  function chunks(text) {
+    const result = [];
+    for (const line of text.split(/\n+|(?<=[.!?])\s+/u)) {
+      let rest = line.trim().replace(/\s+/g, ' ');
+      while (rest.length > 180) {
+        let cut = rest.lastIndexOf(' ', 180);
+        if (cut < 1) cut = 180;
+        result.push(rest.slice(0, cut));
+        rest = rest.slice(cut).trimStart();
+      }
+      if (rest) result.push(rest);
+    }
+    return result;
+  }
+
+  function setup() {
+    if (!/^\/(torah|parashot)\//.test(location.pathname)) return;
+    for (const root of document.querySelectorAll('.sl-markdown-content')) {
+      const headings = [...root.querySelectorAll('h1:not(#_top)')];
+      headings.forEach((h, i) => {
+        if (h.dataset.goReader) return;
+        h.dataset.goReader = '1';
+        const title = h.textContent.trim();
+        const bar = document.createElement('div');
+        bar.className = 'go-reader not-content';
+        bar.setAttribute('data-pagefind-ignore', '');
+        const button = document.createElement('button');
+        button.type = 'button';
+        const note = document.createElement('span');
+        note.setAttribute('role', 'status');
+        function paint(playing) {
+          button.textContent = playing ? '■  Parar leitura' : '▶  Ouvir seção';
+          button.setAttribute('aria-label', (playing ? 'Parar leitura de ' : 'Ouvir seção ') + title);
+        }
+        paint(false);
+        bar.append(button, note);
+        (h.closest('.sl-heading-wrapper') || h).after(bar);
+        button.addEventListener('click', () => {
+          const same = active?.button === button;
+          stop();
+          if (same) return;
+          note.textContent = '';
+          const parts = chunks(sectionText(h, headings[i + 1], root));
+          const voice = synth.getVoices().find(v => /^pt[-_]BR$/i.test(v.lang));
+          const session = { button, paint };
+          active = session;
+          paint(true);
+          let index = 0;
+          function fail() {
+            if (active !== session) return;
+            stop();
+            note.textContent = 'Leitura indisponível. Confira a voz em português no aparelho.';
+          }
+          function speak() {
+            if (active !== session) return;
+            if (index >= parts.length) {
+              active = null;
+              paint(false);
+              return;
+            }
+            try {
+              const u = new SpeechSynthesisUtterance(parts[index++]);
+              u.lang = 'pt-BR';
+              if (voice) u.voice = voice;
+              u.onend = speak;
+              u.onerror = fail;
+              session.utterance = u;
+              synth.speak(u);
+            } catch { fail(); }
+          }
+          speak();
+        });
+      });
+    }
+  }
+  window.addEventListener('pagehide', stop);
+  document.addEventListener('astro:before-swap', stop);
+  document.addEventListener('astro:page-load', setup);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup);
+  else setup();
+})();
+</script>
+
+<style is:global>
+
+.go-reader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem;
+  margin-block: .6rem 1.2rem;
+  font-size: .95rem;
+}
+.go-reader button {
+  cursor: pointer;
+  color: #e0c585;
+  background: #211a13;
+  border: 1px solid #947442;
+  border-radius: 2rem;
+  min-height: 44px;
+  padding: .35rem 1rem;
+  font: inherit;
+}
+.go-reader button:hover { background: #382b19; }
+.go-reader button:focus-visible { outline: 2px solid #e0c585; outline-offset: 3px; }
+</style>

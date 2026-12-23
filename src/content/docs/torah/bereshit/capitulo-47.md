@@ -2,7 +2,7 @@
 title: "Bereshit — Capítulo 47"
 description: "Estudo de Bereshit, capítulo 47, à luz da Cabalá autêntica."
 draft: false
-status: em-andamento
+status: em-revisao
 category: torah
 book: bereshit
 chapter: 47
@@ -155,31 +155,31 @@ Seguiremos a numeração dos parágrafos da edição digital do Zohar, na qual o
 
 Salvo quando citarmos um comentário direto das fontes, as aproximações entre os episódios e as aplicações ao trabalho interior são interpretações que propomos para estudo. Essa distinção será especialmente importante quando examinarmos as consequências da política de Yossef e o sentido da gratidão dos egípcios.
 
-<!-----
+---
 
-# 3. Análise cabalística dos versículos
+# Análise Cabalística dos Versículos
 
-## Parte I — Os irmãos encontram sua voz diante de Faraó
+## Parte I - Os irmãos encontram sua voz diante de Faraó
 
 ### Bereshit 47:1 — Eles chegaram e já estão em Goshen
 
 > וַיָּבֹא יוֹסֵף וַיַּגֵּד לְפַרְעֹה וַיֹּאמֶר אָבִי וְאַחַי וְצֹאנָם וּבְקָרָם וְכָל־אֲשֶׁר לָהֶם בָּאוּ מֵאֶרֶץ כְּנָעַן וְהִנָּם בְּאֶרֶץ גּשֶׁן׃
 
-Yossef comparece diante de Faraó. Comunica que seu pai, seus irmãos, os rebanhos e tudo o que possuem vieram de Canaã. Conclui com *vehinam be’eretz Goshen*, eis que estão na terra de Goshen.
+Yossef comparece diante de Faraó e lhe comunica que seu pai e seus irmãos vieram de Canaã com os rebanhos e tudo o que possuem. Ao concluir, indica onde a família se encontra, *vehinam be’eretz Goshen*, “eis que estão na terra de Goshen”.
 
 #### O que foi dito aos irmãos e o que é dito ao rei?
 
-Em 46:31, Yossef anunciara que diria ao rei que seus irmãos e a casa de seu pai tinham vindo até ele. No relato da audiência, começa por *avi veachai*, meu pai e meus irmãos. O pai, que acabara de ser abraçado em Goshen, ocupa o primeiro lugar.
+Em 46:31, Yossef anunciara que diria ao rei que seus irmãos e a casa de seu pai tinham vindo até ele. No relato da audiência, começa por *avi veachai*, “meu pai e meus irmãos”. O pai, que acabara de ser abraçado em Goshen, ocupa o primeiro lugar.
 
-A seguir, a frase se alonga. Ovelhas, gado e tudo o que lhes pertence. Poderia parecer estranho receber notícias de um pai idoso e de seus animais na mesma comunicação. No entanto, a concessão de uma morada só atenderá à necessidade do pai se houver pasto para o rebanho e trabalho para os filhos.
+A frase se alonga à medida que Yossef enumera as ovelhas, o gado e tudo o que pertence à família. Poderia parecer estranho receber notícias de um pai idoso e de seus animais na mesma comunicação. No entanto, a concessão de uma morada só atenderá à necessidade do pai se houver pasto para o rebanho e trabalho para os filhos.
 
-A fórmula tudo o que lhes pertence atravessou a última parte do capítulo anterior. Veremos uma expressão quase inversa em 47:18, quando os egípcios declararão que já não lhes resta coisa alguma além do corpo e da terra. A Torá prepara a comparação antes de mencionar novamente a fome.
+A expressão “tudo o que lhes pertence” percorre a última parte do capítulo anterior. Veremos uma expressão quase inversa em 47:18, quando os egípcios declararão que já não lhes resta coisa alguma além do corpo e da terra. A Torá prepara a comparação antes de mencionar novamente a fome.
 
 #### Por que informar o lugar antes de pedir autorização para habitá-lo?
 
 O convite já havia partido do próprio Faraó em 45:17–20. Yossef, por sua vez, havia escolhido Goshen ao falar com os irmãos. Yehudá fora enviado adiante para orientar a chegada. O grupo precisa estar em algum lugar enquanto a questão da residência é apresentada ao rei.
 
-*Vehinam*, eis que estão, registra a situação presente. A permissão para fazer daquele lugar uma morada será formulada pelos irmãos em 47:4 e concedida em 47:6. Uma coisa é ter alcançado a região ao fim da viagem. Outra é poder permanecer ali, usar suas pastagens e estabelecer uma casa.
+*Vehinam*, “eis que estão”, registra a situação presente. Em 47:4, os irmãos pedirão permissão para morar ali, e Faraó a concederá em 47:6. Uma coisa é ter alcançado a região ao fim da viagem. Outra é poder permanecer ali, usar suas pastagens e estabelecer uma casa.
 
 O relato acompanha a transformação gradual de uma palavra de hospitalidade em condições de vida. Entre o convite e a morada cabem a escolha do lugar, o transporte, a apresentação dos recém-chegados e o reconhecimento de sua atividade.
 
@@ -187,7 +187,7 @@ O relato acompanha a transformação gradual de uma palavra de hospitalidade em 
 
 Ao falar por alguém que ainda não tem acesso à autoridade, é fácil selecionar apenas as qualidades que tornarão agradável a apresentação. Yossef começa justamente pelo que pode criar dificuldade. A família chega com os animais dos quais a corte poderia querer distância.
 
-Há uma forma de acolhimento que fracassa porque a pessoa foi apresentada sem suas necessidades. Todos ficaram contentes com a chegada de um pai. Ninguém pensou no espaço de que a casa dele precisaria. Ao incluir os rebanhos na primeira frase, Yossef permite que a decisão seja tomada à luz da vida real dos irmãos.
+Há uma forma de acolhimento que fracassa porque a pessoa foi apresentada sem suas necessidades. Todos se alegram com a chegada do pai, mas ninguém pensa no espaço de que sua família precisará. Ao incluir os rebanhos na primeira frase, Yossef permite que a decisão seja tomada à luz da vida real dos irmãos.
 
 ### Bereshit 47:2 — Cinco homens retirados dentre os irmãos
 
@@ -197,11 +197,11 @@ Há uma forma de acolhimento que fracassa porque a pessoa foi apresentada sem su
 
 #### O que significa escolher “da extremidade”?
 
-A expressão *miktzê* permite ouvir a ideia de ponta ou extremo. Na tradução contextual, Yossef toma uma parte do grupo. Na investigação dos sábios, a palavra suscita outra pergunta. De qual extremo teria escolhido os representantes?
+A expressão *miktzê* permite ouvir a ideia de ponta ou extremo. Na tradução contextual, Yossef toma uma parte do grupo. Na investigação dos sábios, a questão é saber de qual dos extremos Yossef teria escolhido os representantes.
 
-Se a finalidade fosse conquistar prestígio, poderíamos esperar que escolhesse os mais impressionantes. Rashi transmite a preocupação oposta. Se Faraó percebesse nos irmãos uma força excepcional, poderia requisitá-los para seu serviço militar. Yossef teria dado preferência aos que pareciam menos fortes.
+Se a finalidade fosse conquistar prestígio, poderíamos esperar que escolhesse os mais impressionantes. Segundo Rashi, Yossef tinha a preocupação oposta, pois, se Faraó percebesse nos irmãos uma força excepcional, poderia requisitá-los para seu serviço militar. Yossef teria dado preferência aos que pareciam menos fortes.
 
-Um detalhe da leitura merece atenção. Uma qualidade desejável pode expor seu portador a um destino que ele não escolheu. A força que auxilia o pastor a cuidar de sua casa poderia ser empregada pela corte a serviço de outra finalidade. A sabedoria de Yossef, segundo essa tradição, inclui prever o que o olhar do rei poderá fazer com aquilo que vê.
+Uma qualidade desejável pode expor seu portador a um destino que ele não escolheu. A força que auxilia o pastor a cuidar de sua casa poderia ser empregada pela corte a serviço de outra finalidade. A sabedoria de Yossef, segundo essa tradição, inclui prever o que o olhar do rei poderá fazer com aquilo que vê.
 
 #### Duas tradições e duas listas de cinco
 
@@ -218,7 +218,7 @@ O que parecia uma simples maneira de descobrir cinco nomes torna-se uma questão
 
 #### Por que justamente cinco?
 
-No capítulo 43, Binyamin recebera uma porção cinco vezes maior. No capítulo 45, recebera cinco mudas de roupa. Nos dois casos, um irmão fora distinguido diante dos demais. Aqui cinco homens são destacados para agir em nome dos demais.
+No capítulo 43, Binyamin recebera uma porção cinco vezes maior e, no capítulo 45, cinco mudas de roupa. Nas duas ocasiões, um irmão se distinguira dos demais. Agora, cinco homens são escolhidos para representar os outros.
 
 A repetição do número oferece uma comparação literária. Não é suficiente para identificar cinco Sefirot ou cinco graus de alma com os representantes, sobretudo quando a própria tradição preserva duas listas diferentes.
 
@@ -246,9 +246,9 @@ Yossef já havia anunciado que ele próprio falaria deles como pastores. As duas
 
 #### Por que “pastor” no singular diante de tantos servos?
 
-O hebraico aproxima *roê tzon*, pastor de rebanho, de *avadecha*, teus servos. A expressão singular caracteriza a ocupação exercida pelo grupo. A frase pode ser vertida naturalmente em português no plural.
+O hebraico aproxima *roê tzon*, “pastor de rebanho”, de *avadecha*, “teus servos”. A expressão singular caracteriza a ocupação exercida pelo grupo. A frase pode ser vertida naturalmente em português no plural.
 
-No capítulo anterior, a Torá reuniu setenta pessoas sob o coletivo *Nefesh*. Aqui os cinco homens respondem com uma profissão comum. A semelhança permite uma reflexão sobre a representação. Cada um deles tem nome, filhos e história. Diante do rei, aquilo que os reúne é uma atividade que sabem exercer e cuja continuidade desejam assegurar.
+No capítulo anterior, a Torá reuniu setenta pessoas sob o coletivo *Nefesh*. Aqui os cinco homens respondem com uma profissão comum. Cada um tem nome, filhos e história, mas, diante do rei, o que os reúne é uma atividade que sabem exercer e cuja continuidade desejam assegurar.
 
 #### “Teus servos” antes e depois da fome
 
@@ -257,6 +257,12 @@ Os irmãos usam a fórmula de deferência comum diante de uma autoridade. Quando
 O leitor precisa aprender a ouvir uma diferença de situação dentro de um vocabulário semelhante. Em uma audiência, alguém se apresenta como servo para pedir licença. Em outra, a palavra descreve o vínculo que condicionará o uso da terra em que ele trabalha.
 
 A mesma cautela vale para o estudo da *Avodá*, serviço. Perguntar a quem sirvo inclui perguntar que liberdade possuo para orientar minhas forças e o que aconteceria se eu desejasse mudar de direção.
+
+#### Quem fala quando alguém nos representa?
+
+Em 47:1, Yossef diz ao rei quem chegou. Em 47:3, os irmãos dizem quem são. Se o relato terminasse com a apresentação feita por Yossef, saberíamos o que ele conhece da família, mas ainda ignoraríamos quais palavras os próprios irmãos escolheriam diante de Faraó.
+
+Podemos reler a cena à luz da relação entre Yesod e Malchut estudada na introdução. Yossef abre aos irmãos o caminho até o rei, e eles se valem dessa abertura para falar, inclusive para formular, no versículo seguinte, um pedido que o irmão ainda não apresentou em nome deles. É nesse acréscimo que percebemos a participação de quem recebe. O que chegou até os irmãos por intermédio de Yossef ganha, na boca deles, uma forma própria.
 
 ### Bereshit 47:4 — Viemos para peregrinar nesta terra
 
@@ -268,7 +274,7 @@ Os irmãos explicam que a fome em Canaã se agravou e já não há pastagem para
 
 O versículo 3 já dizia que os irmãos falaram a Faraó. Agora a fórmula *vayomeru el Paró* recomeça, sem que o rei tenha feito outra pergunta.
 
-A primeira resposta bastava para esclarecer o ofício. A segunda introduz uma iniciativa dos recém-chegados. Eles deixam de apenas responder e apresentam um pedido. A pessoa que permaneceu em silêncio enquanto outro a representava passa a poder dizer de que necessita.
+A primeira resposta bastava para esclarecer o ofício. Na segunda fala, os recém-chegados tomam a iniciativa de apresentar um pedido. A pessoa que permaneceu em silêncio enquanto outro a representava passa a poder dizer de que necessita.
 
 O que pedem? Uma terra apropriada ao pastoreio, com a qual possam conservar os animais e a atividade da família. A fome humana aparece aqui por meio de um problema de alimentação dos animais. A casa reconhece que sua sobrevivência depende da sobrevivência de outros seres vivos.
 
@@ -302,9 +308,9 @@ Faraó responde a Yossef. Em vez de começar pela concessão da terra, diz que o
 
 #### Por que repetir o que acabou de ouvir?
 
-No primeiro versículo, Yossef dissera meu pai e meus irmãos. O rei devolve a mesma relação na segunda pessoa. Teu pai e teus irmãos. E acrescenta *elecha*, a ti.
+No primeiro versículo, Yossef dissera “meu pai e meus irmãos”. Ao retomar a expressão na segunda pessoa, Faraó diz “teu pai e teus irmãos” e acrescenta *elecha*, “a ti”.
 
-A frase retoma quase literalmente a direção que Yossef anunciara em 46:31. Eles vieram até mim. Ao reconhecê-la, Faraó lhe devolve uma responsabilidade pessoal no interior de sua responsabilidade pública.
+Em 46:31, Yossef já havia anunciado aos irmãos como falaria deles a Faraó, dizendo que tinham vindo até ele. Ao retomar essas palavras, o rei lhe recorda a responsabilidade pessoal que acompanha sua função pública.
 
 A repetição faz ainda uma distinção importante. Os recém-chegados entraram no Egito, mas a pessoa que procuraram foi Yossef. A hospitalidade do país passa pela confiança que depositaram nele. O rei lhe dará autoridade para transformar esse vínculo em morada.
 
@@ -312,9 +318,15 @@ A repetição faz ainda uma distinção importante. Os recém-chegados entraram 
 
 O rei acabou de perguntar aos irmãos o que fazem. Eles responderam e formularam o pedido. A resposta será dada ao homem que pode executá-la.
 
-Esse movimento poderia ser lido apenas como protocolo. Há, contudo, um efeito sobre o relato. Desde que Yossef se revelou, a família vem aprendendo a se relacionar com duas posições ocupadas por uma pessoa. Ele é aquele a quem chamam irmão e aquele de cuja assinatura depende uma decisão.
+A mudança de interlocutor faz parte do protocolo da corte e realça uma dificuldade que acompanha a família. Desde que Yossef se revelou, a família vem aprendendo a se relacionar com duas posições ocupadas por uma pessoa. Ele é aquele a quem chamam irmão e aquele de cuja autoridade depende a execução de uma decisão.
 
-O perigo de confundir os papéis está nos dois sentidos. Pode-se usar um cargo para favorecer parentes sem responder a ninguém. Pode-se também usar a impessoalidade do cargo para fingir que os parentes não chegaram em busca de ajuda. Aqui a relação é apresentada ao próprio soberano e a autorização que virá será pública.
+Yossef poderia usar o cargo para favorecer os parentes sem prestar contas a ninguém ou invocar a impessoalidade do cargo para se eximir de ajudá-los. Ao apresentar a família ao soberano, ele torna o parentesco conhecido de quem dará a autorização.
+
+#### Até onde vai a responsabilidade de Yossef?
+
+Faraó diz a Yossef que os irmãos vieram “a ti”, embora eles próprios tenham acabado de dirigir o pedido ao rei. O que ainda cabe a Yossef, agora que os irmãos conseguiram falar por si?
+
+A resposta começa a aparecer em 47:6 e se completa em 47:11–12. Faraó autoriza a instalação da família, Yossef lhe dá uma posse e continua a alimentá-la. Dar voz ao outro exige saber recuar enquanto ele fala e voltar a agir quando chega a hora de cumprir a parte que nos cabe. Às vezes, escutamos com atenção o pedido de um amigo e saímos da conversa aliviados por tê-lo compreendido. Que parte do pedido ainda espera uma ação nossa?
 
 ### Bereshit 47:6 — O melhor da terra e os homens capazes
 
@@ -346,7 +358,7 @@ O texto nos deixa diante de uma tensão social reconhecível. Pode-se depender d
 
 A ironia ficará mais intensa quando os rebanhos dos próprios egípcios passarem para a administração de Faraó. O rei que agora tem *asher li*, o que é meu, logo receberá aquilo que a população inteira tiver de entregar para poder comer.
 
-## Parte II — Um rei pergunta pelos dias de um peregrino
+## Parte II - Um rei pergunta pelos dias de um peregrino
 
 ### Bereshit 47:7 — Quem abençoa quem?
 
@@ -358,7 +370,7 @@ Yossef traz seu pai, Yaakov, e o coloca diante de Faraó. Yaakov abençoa o rei.
 
 Yossef apresenta cinco irmãos juntos. O pai entra em outra cena, sozinho com o filho diante do rei. Aos irmãos, Faraó dirigiu uma pergunta a respeito do trabalho. Antes que possa interrogar Yaakov, acontece algo que não fora mencionado nos preparativos da entrevista.
 
-*Vayevarech Yaakov et Paró*. A iniciativa é de Yaakov. Yossef foi o sujeito dos dois primeiros verbos, trouxe e apresentou. No terceiro, o sujeito passa a ser o pai.
+Em *vayevarech Yaakov et Paró*, “e Yaakov abençoou Faraó”, a iniciativa passa ao pai. Yossef era o sujeito dos dois primeiros verbos, “trouxe” e “apresentou”, mas é Yaakov quem realiza a terceira ação.
 
 É uma mudança discreta de posição. O mesmo homem que precisou do filho para entrar na sala dispõe de algo que o filho não precisa negociar por ele. A primeira intervenção do patriarca dirige um bem ao homem diante de quem poderia ter começado pedindo.
 
@@ -416,13 +428,13 @@ Faraó perguntou pelos anos de vida. Yaakov começa respondendo pelos anos de *m
 
 Rashi lê a frase à luz da condição de quem, ao longo da vida, habitou como estrangeiro. A palavra retoma o *lagur* dos filhos no versículo 4. Eles a empregaram para explicar por que entraram no Egito. O pai a emprega para explicar a própria existência.
 
-Consideremos o alcance da mudança. Os irmãos têm em mente a fome em Canaã. Yaakov passou por deslocamentos muito antes da fome. Saiu de casa por causa da hostilidade de Esav, viveu anos sob as condições impostas por Lavan, voltou temendo o reencontro com o irmão e agora torna a sair da terra para encontrar o filho que julgara morto.
+Os irmãos têm em mente a fome em Canaã, enquanto Yaakov recorda uma vida de deslocamentos iniciada muito antes dessa crise. Saiu de casa por causa da hostilidade de Esav, viveu anos sob as condições impostas por Lavan, voltou temendo o reencontro com o irmão e agora torna a sair da terra para encontrar o filho que julgara morto.
 
 Cada parada continha a esperança de permanecer. Vista de trás para a frente, a vida inteira lhe parece uma sucessão de estadas.
 
 #### Poucos em relação a quem?
 
-Avraham viveu 175 anos (25:7). Yitzchak, 180 (35:28). Yaakov tem agora 130. O leitor saberá, no versículo 28, que chegará a 147.
+Avraham viveu 175 anos (25:7) e Yitzchak, 180 (35:28). Yaakov tem agora 130 anos e, como saberemos em 47:28, chegará aos 147.
 
 | Patriarca | Anos ao fim da vida | Diferença em relação aos 130 de Yaakov na audiência |
 | --- | ---: | ---: |
@@ -438,7 +450,7 @@ Rashi, ao explicar *veló hissigu*, não alcançaram, acrescenta a questão do b
 
 Ramban pergunta pela conveniência de apresentar uma queixa pessoal a Faraó. Sua resposta acompanha a curiosidade que atribuíra ao soberano. Para alguém que parecia tão velho, a idade ainda era relativamente pequena diante da longevidade dos pais. As aflições explicavam o que os anos não explicavam.
 
-A distinção importa. As palavras *me’at vera’im* podem ser ouvidas como uma avaliação ingrata de tudo o que o patriarca recebeu. Podem também ser escutadas como resposta precisa à distância entre sua aparência e sua idade. Ramban nos pede que ouçamos a conversa inteira antes de julgar a frase.
+As palavras *me’at vera’im* podem ser ouvidas como uma avaliação ingrata de tudo o que o patriarca recebeu ou como uma resposta precisa à pergunta que a diferença entre sua aparência e sua idade despertou em Faraó. Ramban nos pede que ouçamos a conversa inteira antes de julgar a frase.
 
 Quem conhece a história dos patriarcas sabe que os pais também atravessaram provas. A comparação de Yaakov é formulada de dentro de sua própria vida. Não precisamos construir uma classificação objetiva do sofrimento dos três para levá-la a sério.
 
@@ -458,7 +470,7 @@ Yaakov volta a abençoar Faraó e deixa sua presença.
 
 #### Por que a bênção aparece duas vezes?
 
-A primeira bênção abriu o encontro. A segunda o encerra. Entre ambas, o rei ouviu uma história de peregrinação. Se retirássemos a segunda, poderíamos imaginar que a recordação das aflições encerrou a conversa. O último gesto de Yaakov é novamente dirigido ao bem do anfitrião.
+A primeira bênção abriu o encontro e a segunda o encerra. Entre ambas, o rei ouviu uma história de peregrinação. Se retirássemos a segunda, poderíamos imaginar que a recordação das aflições encerrou a conversa. O último gesto de Yaakov é novamente dirigido ao bem do anfitrião.
 
 A repetição também estabelece um limite para o poder da corte. Faraó pode oferecer Goshen, determinar encargos e designar administradores. Não dispõe por decreto da água necessária para que a terra frutifique. É a esse ponto que a tradição levará a bênção do patriarca.
 
@@ -468,7 +480,7 @@ Rashi começa pela despedida habitual diante de governantes. Depois pergunta qua
 
 A Torá não registra as palavras da bênção. O Midrash imagina seu conteúdo a partir da necessidade de quem a recebe. Um rei com depósitos de cereal pode adiar o efeito de uma colheita perdida. Para voltar a ter colheitas, precisa de água e de uma terra capaz de produzir.
 
-A imagem ganha força quando lembramos o primeiro sonho de Faraó em 41:1–4. O rei estava junto ao rio. Dele saíram as vacas que anunciavam fartura e fome. Agora os sábios voltam ao mesmo lugar para imaginar o começo da restauração.
+A imagem ganha força quando lembramos o primeiro sonho de Faraó em 41:1–4. O rei estava junto ao rio de onde saíram as vacas que anunciavam fartura e fome. Agora os sábios voltam ao mesmo lugar para imaginar o começo da restauração.
 
 #### O rio de Yaakov e o celeiro de Yossef
 
@@ -490,7 +502,7 @@ O caminho do comentário é inesperado. Começa com uma bênção em Bereshit e 
 
 Na leitura que propomos para a cena, pedir água para o Egito é pedir a continuidade da vida de seus habitantes. Nenhuma aprovação antecipada de tudo o que a realeza fará está contida nessa bênção. É possível desejar que uma terra receba água e sustentar a exigência de justiça para quem vive nela.
 
-## Parte III — A terra concedida e o pão das crianças
+## Parte III - A terra concedida e o pão das crianças
 
 ### Bereshit 47:11 — Um estrangeiro recebe uma *achuzá*
 
@@ -500,7 +512,7 @@ Yossef estabelece o pai e os irmãos no Egito e lhes dá uma propriedade na melh
 
 #### Goshen mudou de nome?
 
-Desde o capítulo 45 ouvimos falar de Goshen. Agora o texto especifica *eretz Ra’meses*. Rashi situa Ramessés dentro da terra de Goshen. A indicação aproxima o leitor de uma localização mais delimitada para o que acaba de ser concedido.
+Desde o capítulo 45 ouvimos falar de Goshen, mas só agora a Torá especifica *eretz Ra’meses*, “a terra de Ramessés”. Rashi situa Ramessés dentro de Goshen, o que nos permite identificar com mais precisão a região concedida à família.
 
 O nome voltará em Shemot 1:11 em ligação com uma cidade de depósitos construída sob trabalho opressivo. Em Shemot 12:37, os filhos de Israel partirão de Ramessés em direção a Sucot.
 
@@ -530,7 +542,7 @@ Yossef sustenta o pai, os irmãos e toda a casa de seu pai. A medida do pão é 
 
 Em 45:11, Yossef enviara ao pai a promessa *vechilkalti otchá sham*, eu te sustentarei ali. O verbo reaparece agora em *vayechalkel Yossef*. A palavra que o pai precisou aceitar antes de viajar se tornou uma ação que o narrador pode registrar.
 
-Em sua mensagem, Yossef mencionara o risco de o pai e a casa empobrecerem. Agora que a família está instalada, o cuidado não se limita a dar terra. Entre a chegada a uma boa terra e a primeira produção que ela poderá oferecer há um intervalo. A casa precisa de pão durante esse intervalo.
+Em sua mensagem ao pai, Yossef mencionara o risco de que ele e sua família empobrecessem. Agora que todos estão instalados, compreendemos por que o cuidado de Yossef precisa ir além da concessão da terra. Por mais fértil que seja o solo, a família precisa de pão até a primeira colheita.
 
 Há promessas sinceras que falham justamente por esquecer esse tempo. Alguém oferece uma oportunidade de trabalho e supõe que a pessoa já poderá sustentar-se no dia em que começar. Entre a oportunidade e o primeiro sustento pode faltar o necessário para continuar.
 
@@ -560,7 +572,7 @@ Em 50:21, diante de irmãos que voltam a temê-lo, Yossef dirá que os sustentar
 
 A continuidade é importante para o estudo de uma bondade sem expectativa de recompensa. Enquanto Yaakov vive, os irmãos podem imaginar que recebem alimento por causa dele. Depois de sua morte, precisarão descobrir se ainda ocupam um lugar próprio no compromisso de Yossef.
 
-## Parte IV — O caminho do dinheiro e dos rebanhos
+## Parte IV - O caminho do dinheiro e dos rebanhos
 
 ### Bereshit 47:13 — O pão da casa e a exaustão de duas terras
 
@@ -598,7 +610,7 @@ Yossef recolhe o dinheiro encontrado no Egito e em Canaã em troca do cereal com
 
 #### O que aconteceu com o verbo “recolher”?
 
-Em 41:48, Yossef recolheu o alimento dos anos de fartura. Aqui, *vayelaket Yossef*, o que ele recolhe é o dinheiro. O grão que se movia dos campos aos depósitos agora sai dos depósitos. A prata faz o percurso inverso.
+Em 41:48, Yossef recolheu o alimento dos anos de fartura. Aqui, o verbo de *vayelaket Yossef*, “e Yossef recolheu”, tem por objeto o dinheiro. Enquanto o grão que viera dos campos deixa os depósitos, a prata faz o percurso inverso.
 
 O [Or HaChaim, conforme apresentado no estudo de 47:14 em *The Gatherer*](https://www.chabad.org/kabbalah/article_cdo/aid/1721554/jewish/The-Gatherer.htm), chama a atenção para a completude da coleta. O próximo versículo verificará do ponto de vista de quem compra aquilo que aqui foi dito do ponto de vista de quem recolhe. Toda a prata entrou. A prata acabou.
 
@@ -638,7 +650,7 @@ Na exposição dos ensinamentos do Ari traduzida e adaptada por Moshe Yaakov Wis
 
 **Nitzotzot** (ניצוצות), centelhas, designam aspectos de vitalidade santa presentes na mistura. **Birur** (בירור) é o discernimento que separa e permite restituir à santidade o que estava submetido a outra finalidade. O ensino luriânico trata de uma ordem espiritual mais ampla que a circulação de bens.
 
-Em uma aplicação a este versículo, convém distinguir três movimentos. A riqueza pode estar dispersa. Em seguida, pode ser reunida. Ainda resta perguntar em que serviço será empregada. **Reunir um recurso não completa sua retificação.**
+Em uma aplicação a este versículo, convém distinguir três movimentos. A riqueza que estava dispersa passa a se concentrar em um só lugar, mas ainda resta decidir a que finalidade servirá. **Reunir um recurso não completa sua retificação.**
 
 O livro de Shemot fará essa pergunta de maneira dramática. Haverá ouro entregue para a fabricação do bezerro em Shemot 32 e ouro oferecido para a construção do Mishkan em Shemot 35. A posse do metal depois da saída não decide sozinha o uso que lhe será dado. Não precisamos supor que cada peça tenha a mesma origem para perceber a oposição das duas finalidades.
 
@@ -654,13 +666,13 @@ O dinheiro se esgota no Egito e em Canaã. Os egípcios se dirigem a Yossef, ped
 
 A prata que desapareceu dos bolsos dos compradores acaba de ser entregue ao rei. O leitor sabe onde ela se encontra. Para quem precisa voltar ao mercado, porém, ela chegou ao fim.
 
-A Torá troca o sujeito da frase. Em 47:14, Yossef reúne. Aqui o dinheiro se esgota e os egípcios vêm. A mudança de ponto de vista nos obriga a examinar o que o êxito de uma coleta significa do lado de quem já entregou tudo.
+Em 47:14, Yossef reúne o dinheiro. Agora, o dinheiro se esgota e os egípcios vêm até ele. Ao mudar o sujeito da frase, a Torá nos convida a examinar o resultado da arrecadação do ponto de vista de quem já entregou tudo.
 
-A fome não espera que a família reconstrua sua capacidade de pagamento. O pão de ontem cumpriu sua função e foi consumido. O dinheiro que o comprou continua no palácio. Amanhã a necessidade de pão voltará ao mesmo corpo.
+A fome não espera que a família reconstrua sua capacidade de pagamento. O pão de ontem já foi consumido, enquanto o dinheiro usado para comprá-lo continua no palácio. Amanhã a necessidade de pão voltará ao mesmo corpo.
 
 #### “Diante de ti” acrescenta o quê?
 
-*Velamá namut negdecha*. Os homens poderiam simplesmente dizer que morrerão de fome. A expressão acrescenta uma testemunha. Diante dos olhos do homem que tem condições de lhes fornecer pão, a morte seria visível.
+*Velamá namut negdecha*, “por que morreríamos diante de ti?” Os homens poderiam simplesmente dizer que morrerão de fome. A expressão acrescenta uma testemunha. Diante dos olhos do homem que tem condições de lhes fornecer pão, a morte seria visível.
 
 Em 42:21, os irmãos de Yossef recordaram que viram a angústia de quem lhes suplicava e não o escutaram. Agora Yossef está na posição de quem vê e recebe uma súplica.
 
@@ -668,11 +680,17 @@ Essa aproximação não iguala a intenção dos irmãos na venda à administraç
 
 #### Uma falta que se torna palavra
 
-Na linguagem do trabalho interior, um **Chissaron** (חיסרון) é uma carência. A falta de alguma coisa pode ser experimentada de maneira confusa antes que ganhe a forma de um pedido. Aqui os egípcios distinguem o bem de que necessitam do meio que perderam. Precisam de pão. O que falta, além do pão, é a possibilidade de comprá-lo como antes.
+Na linguagem do trabalho interior, um **Chissaron** (חיסרון) é uma carência. A falta de alguma coisa pode ser experimentada de maneira confusa antes que ganhe a forma de um pedido. Os egípcios distinguem com precisão aquilo de que precisam, o pão, daquilo que perderam, a possibilidade de comprá-lo como antes.
 
 Podemos aprender dessa precisão quando formulamos um pedido em um grupo. Dizer que perdi o interesse talvez esconda que continuo interessado, mas já não consigo acompanhar o ritmo. A ajuda muda quando a pessoa identifica o ponto em que a relação com aquilo que deseja foi interrompida.
 
 A cena permanece, antes de tudo, uma súplica por alimento. A primeira resposta devida a quem tem fome continua sendo uma resposta à fome.
+
+##### O que muda no pedido quando a falta se torna mais clara?
+
+Se acompanharmos a mesma pergunta até 47:19, ouviremos os egípcios acrescentarem à própria vida a vida da terra. O pão que pedem agora pode sustentá-los até amanhã, mas de que viverão quando o consumirem? Ao pedirem também sementes, eles dão nome a uma segunda necessidade, a de voltar a produzir.
+
+No trabalho interior, podemos reconhecer esse amadurecimento do *Chissaron* quando passamos de “explique-me esta passagem” a “mostre-me como você chegou a essa pergunta”. Ainda precisamos da explicação, mas já discernimos o que desejamos poder fazer quando voltarmos a abrir o livro sozinhos. Quem escuta apenas o primeiro pedido corre o risco de continuar oferecendo respostas depois que o amigo já começou a pedir meios para investigar.
 
 ### Bereshit 47:16 — Deem seus rebanhos
 
@@ -682,7 +700,7 @@ Yossef propõe a entrega dos animais. Se já não há prata, ele dará alimento 
 
 #### Duas formas do verbo dar
 
-Os egípcios disseram *havá lanu lechem*, dá-nos pão. Yossef responde *havu mikneichem*, deem os seus rebanhos, e acrescenta *ve’etná lachem*, e darei a vocês.
+Ao pedido dos egípcios, *havá lanu lechem*, “dá-nos pão”, Yossef responde com *havu mikneichem*, “deem os seus rebanhos”, e acrescenta *ve’etná lachem*, “e darei a vocês”.
 
 Na boca de quem pede, a frase começa pela necessidade. Na resposta de quem administra, começa pelo que os requerentes ainda podem entregar. O movimento é recíproco, mas as duas partes não dispõem do mesmo tempo para decidir.
 
@@ -698,7 +716,7 @@ No começo do capítulo, conservar o rebanho foi o motivo pelo qual os irmãos p
 
 #### O rigor precisa de memória
 
-A medida que se estabeleceu para uma primeira situação pode produzir outro efeito quando as circunstâncias mudam. Cobrar por um saco de cereal a uma casa com dinheiro e cobrá-lo mediante a entrega do último animal de trabalho têm consequências futuras diferentes.
+A medida que se estabeleceu para uma primeira situação pode produzir outro efeito quando as circunstâncias mudam. Para uma família, pagar pelo cereal com o dinheiro disponível tem consequências bem diferentes das de entregar em troca seu último animal de trabalho.
 
 Se quisermos estudar **Din**, juízo, nesta cena, precisaremos incluir no discernimento a história do que já foi entregue. Uma decisão que começa a conta do zero a cada pedido pode ignorar que foi a sucessão de decisões anteriores que trouxe a pessoa até ali.
 
@@ -712,7 +730,7 @@ Os egípcios trazem os animais. Yossef lhes dá pão e os conduz ao longo daquel
 
 O versículo abre com *miknêhem*, o patrimônio animal deles, e depois nos faz passar por cavalos, rebanho miúdo, gado maior e jumentos. Ao fim volta à totalidade, *bechol miknêhem*.
 
-A abertura e o fechamento nos dão a categoria. A lista intermediária devolve a ela uma realidade visível. É possível ouvir a expressão todos os animais sem imaginar o que desaparece do pátio de uma casa. A enumeração torna difícil esquecer a variedade de funções que compunham aquela economia.
+O versículo começa e termina com uma designação coletiva. Entre essas duas ocorrências, a enumeração das espécies nos faz imaginar o que desaparece do pátio de cada casa e quantas tarefas dependiam dos animais entregues.
 
 O leitor de Bereshit conhece especialmente os jumentos. Neles os irmãos carregaram os sacos que os mantiveram vivos. Em 45:23, dez jumentos e dez jumentas transportaram presentes e provisões para o pai. Até os meios de levar o pão entram agora na troca por pão.
 
@@ -722,17 +740,23 @@ A Torá começa dizendo que Yossef deu pão. Em seguida escolhe outro verbo, *va
 
 Voltamos, por um caminho inesperado, ao ofício dos irmãos. O dirigente que os apresentou como pastores aparece em uma linguagem que pode evocar a tarefa de conduzir um rebanho até aquilo de que precisa para sobreviver.
 
-O salmo, entretanto, nos permite perceber o que ainda falta à cena. O pastor conduz a um lugar onde a vida encontra descanso e alimento. Os egípcios chegarão ao fim do ano vivos. No primeiro momento do ano seguinte, estarão de novo diante do provedor, com menos recursos que antes.
+O salmo, entretanto, nos permite perceber o que ainda falta à cena. O pastor conduz a um lugar onde a vida encontra descanso e alimento. Os egípcios chegarão ao fim do ano vivos, mas, logo no início do ano seguinte, estarão de novo diante do provedor, com menos recursos que antes.
 
 #### Quanto tempo dura uma salvação?
 
-*Bashaná hahi*, naquele ano. A localização temporal impede que se tome o êxito de ter atravessado aquele período como solução definitiva.
+A expressão *bashaná hahi*, “naquele ano”, delimita o alcance da ajuda. A provisão permitiu que os egípcios atravessassem aquele ano, mas o que teriam para oferecer no ano seguinte?
 
 É uma distinção importante no trabalho de Chessed. Existem atos cujo valor está em permitir à pessoa atravessar o dia. Exigir que cada gesto de socorro resolva a vida inteira seria uma maneira de nunca começar. Quando assumimos a responsabilidade por uma provisão prolongada, contudo, precisamos perguntar também em que condições a pessoa chegará ao dia seguinte.
 
-O versículo 18 começa justamente com o fim da duração que o versículo 17 acaba de estabelecer.
+O limite dessa provisão aparece já nas primeiras palavras de 47:18, quando aquele ano chega ao fim.
 
-## Parte V — O corpo, o campo e a pergunta pela liberdade
+#### Que limite a própria Gevurá precisa reconhecer?
+
+Voltemos ao pão dos pequenos em 47:12. Na casa de Yaakov, a necessidade de quem come orienta a medida da provisão. Na negociação com os egípcios, entra em cena outra medida, a dos bens que ainda podem oferecer. Uma criança precisará de menos pão amanhã porque hoje a família entregou o último animal?
+
+Ao aproximarmos essa questão de Gevurá, podemos examinar também os limites de quem administra. Se tenho autoridade para estabelecer quanto o outro deve entregar, o exercício do rigor começa por perguntar até onde posso ir na cobrança. É fácil reconhecer a disciplina de quem raciona um estoque. Mais difícil é reconhecer a disciplina necessária para conter o próprio poder de exigir, sobretudo quando quem está diante de mim aceitaria quase qualquer condição para alimentar os filhos.
+
+## Parte V - O corpo, o campo e a pergunta pela liberdade
 
 ### Bereshit 47:18 — No segundo ano, o que ainda nos resta?
 
@@ -758,7 +782,7 @@ A questão espiritual que se abre é a relação entre um juízo anunciado e a p
 
 [Ramban sobre Bereshit 47:18](https://www.sefaria.org/Ramban_on_Genesis.47.18) pergunta como todo o dinheiro e todos os animais poderiam se esgotar em um único ano. Propõe uma distribuição temporal diferente para o sentido contextual.
 
-O dinheiro teria servido durante cinco anos. Como ao longo desse período não houve mudança no meio de pagamento, a Torá reuniu as transações em poucas palavras. No sexto ano os egípcios entregaram os animais. O ano seguinte, segundo em relação a essa nova etapa, seria o sétimo da fome.
+O dinheiro teria servido durante cinco anos. Como ao longo desse período não houve mudança no meio de pagamento, a Torá reuniu as transações em poucas palavras. No sexto ano, os egípcios teriam entregado os animais. O ano seguinte, segundo em relação a essa nova etapa, seria o sétimo da fome.
 
 Nessa interpretação, pedem grão para atravessar o último ano e semente para o momento em que será possível plantar de novo. O horizonte dos sonhos se conserva em sua duração.
 
@@ -783,7 +807,7 @@ O leitor que ainda recorda a reação de Yossef aos irmãos começa a perguntar 
 
 #### O que resta quando se diz que nada resta?
 
-*Gueviyatenu ve’admatenu*, nossos corpos e nossa terra. De um lado, a força física de quem trabalha. De outro, a matéria que recebe seu trabalho. São as condições das quais toda produção futura poderá nascer.
+*Gueviyatenu ve’admatenu*, “nossos corpos e nossa terra”, reúne numa só expressão a força de quem trabalha e o solo que recebe seu trabalho. Da união de ambos depende a próxima colheita.
 
 Até aqui se trocaram bens acumulados e animais. Agora a negociação chega à própria possibilidade de cada família decidir como empregará seu corpo e onde cultivará. O peso espiritual da passagem está em não deixar que a familiaridade com a palavra compra nos faça perder de vista a mudança do que está sendo oferecido.
 
@@ -807,7 +831,7 @@ Agora ouvimos homens dizerem que a morte deles e a de sua terra pertencem ao mes
 
 A iniciativa verbal parte dos egípcios. A Torá lhes dá espaço para explicar o que esperam conseguir. Eles sabem que o rei dispõe de reservas e desejam uma relação que lhes garanta continuidade depois de esgotados os pagamentos anteriores.
 
-Esse dado merece respeito. Pessoas em dificuldade continuam capazes de pensar, propor e buscar caminhos para conservar a vida. Também merece respeito o que acabam de declarar sobre a margem de escolha que lhes resta. Uma proposta apresentada sob ameaça de morte não revela quanto da mesma proposta aceitariam em condições de fartura.
+Mesmo em meio à fome, os egípcios conservam a capacidade de pensar e propor caminhos para sobreviver. Para avaliar a liberdade com que fazem a proposta, porém, precisamos levar a sério o que acabam de dizer sobre as alternativas que lhes restam. Quanto estariam dispostos a entregar se tivessem outra maneira de alimentar os filhos?
 
 É aqui que uma leitura apressada pode produzir dois erros. Podemos ouvir apenas a oferta de servidão e esquecer o pedido urgente por vida. Ou podemos ouvir apenas o pedido e perder a gravidade do preço que estão dispostos a pagar. O próprio versículo conserva ambos.
 
@@ -835,7 +859,7 @@ Yossef compra para Faraó a terra cultivável do Egito. A fome pesa sobre os eg�
 
 #### Do singular de cada campo ao singular de um dono
 
-O versículo começa com toda a terra do Egito. No meio, estreita o olhar até *ish sadehu*, cada homem, seu campo. Ao fim, volta a reunir a terra em uma frase curta, *vatehi haáretz leFaró*, a terra tornou-se de Faraó.
+O versículo começa com “toda a terra do Egito”, detém-se em *ish sadehu*, “cada homem, seu campo”, e volta a reunir as propriedades numa só frase, *vatehi haáretz leFaró*, “e a terra tornou-se de Faraó”.
 
 No primeiro movimento, o leitor vê a dimensão do resultado. No segundo, vê como se chegou a ele. Houve um campo diante de cada homem, uma casa a alimentar e um momento em que o peso da fome venceu a possibilidade de conservar o campo.
 
@@ -843,7 +867,7 @@ Esse pequeno retorno ao singular é indispensável. Uma grande mudança de propr
 
 #### Por que o narrador registra a compra da terra sem mencionar aqui a compra das pessoas?
 
-Em 47:19, ofereceram-se pessoas e terra. Aqui a Torá diz que Yossef comprou a terra. Em 47:23, ele próprio declarará ter adquirido as pessoas e a terra. O que aconteceu no intervalo?
+Em 47:19, os egípcios ofereceram a si mesmos e suas terras. Aqui a Torá menciona apenas a compra da terra, embora em 47:23 o próprio Yossef declare ter adquirido tanto as pessoas quanto a terra. O que explica essa diferença?
 
 O [comentário de Ramban a 47:19, reproduzido com o hebraico e a tradução nesta seleção](https://voices.sefaria.org/sheets/210247), faz da diferença uma chave. Na proposta inicial, o rei poderia dispor das pessoas para o trabalho que desejasse. Na leitura de Ramban, Yossef as vinculou ao serviço das terras adquiridas, como cultivadores com obrigação duradoura de permanecer nelas.
 
@@ -860,6 +884,14 @@ Leiam-se as duas formulações lado a lado. Em Bereshit, a fome conduz cada camp
 O segundo texto se dirige a Israel em outro contexto de aliança e legislação. Não estamos aplicando retroativamente as regras do Yovel aos negócios do Egito. Estamos acompanhando duas respostas da Torá à pergunta sobre o que pode acontecer quando uma família empobrece e precisa vender sua propriedade.
 
 A diferença ilumina um aspecto de Malchut. Uma autoridade pode reunir todos os direitos em suas mãos. Pode também reconhecer acima dela uma soberania perante a qual seu próprio direito de reter encontra limite.
+
+#### O que a fome permite ver sobre a liberdade de quem dá?
+
+Em 47:19, os egípcios dizem a Yossef o que estão dispostos a entregar. Em 47:20, cada um vende o próprio campo. Entre o pedido coletivo e a venda de cada propriedade, o narrador indica o peso da fome. A urgência que restringe a escolha de uma das partes amplia o poder de decisão da outra.
+
+Ao examinarmos o desejo de receber, é tentador procurá-lo primeiro em quem estende a mão para pedir pão. Experimentemos dirigir a pergunta a quem tem o pão para distribuir. Que satisfação encontro no fato de que só eu possa atender ao pedido? Se amanhã aquela pessoa dispuser de outros meios de se sustentar, conseguirei alegrar-me com a liberdade que ela conquistou?
+
+Essa é uma pergunta que dirigimos à nossa intenção. O versículo nos permite observar a concentração da propriedade nas mãos de Faraó, mas não nos dá acesso aos motivos íntimos de cada pessoa envolvida na venda.
 
 ### Bereshit 47:21 — Um povo deslocado de uma extremidade à outra
 
@@ -909,7 +941,7 @@ O versículo começa pela decisão de Yossef, que não adquiriu as terras dos sa
 
 De um lado, o relato poderia dar a impressão de uma escolha unilateral do comprador. Do outro, mostra a condição de quem tinha a possibilidade de recusar a venda. A porção de alimento cria uma liberdade de que os demais habitantes já não dispunham.
 
-Essa é uma das explicações causais mais claras de todo o capítulo. Os sacerdotes comeram o que lhes fora destinado. **Por isso** não venderam suas terras. A Torá nos permite ver quanto da decisão de vender, nos demais casos, dependia da falta de outra provisão.
+Os sacerdotes comeram o que lhes fora destinado e **por isso** conservaram suas terras. Ao explicitar essa relação, a Torá nos permite avaliar quanto pesou, na decisão dos demais agricultores, a falta de outra fonte de sustento.
 
 #### O sentido de *chok*
 
@@ -927,7 +959,7 @@ Em Bamidbar 18:20–24, a Torá discutirá o sustento de Aharon e dos levitas em
 
 A comparação não transforma os dois sacerdócios em instituições idênticas. Permite distinguir o que uma provisão regular está protegendo em cada situação. O destino da terra é precisamente o ponto em que os arranjos diferem.
 
-## Parte VI — A semente que volta às mãos e a quinta parte de Faraó
+## Parte VI - A semente que volta às mãos e a quinta parte de Faraó
 
 ### Bereshit 47:23 — Eis para vocês a semente
 
@@ -937,23 +969,23 @@ Yossef se dirige ao povo. Declara que adquiriu naquele dia, para Faraó, as pess
 
 #### Dois chamados à atenção no mesmo versículo
 
-*Hen kaniti*, eis que adquiri. Poucas palavras depois, *hê lachem zera*, eis para vocês semente. Rashi aproxima *hê* de *hinê*, expressão que dirige a atenção para algo que se apresenta.
+Yossef começa com *hen kaniti*, “eis que adquiri”, e, poucas palavras depois, diz *hê lachem zera*, “eis para vocês a semente”. Rashi aproxima *hê* de *hinê*, expressão que dirige a atenção para algo que se apresenta.
 
-A primeira frase torna conhecida uma alteração de condição. A segunda põe nas mãos dos agricultores o meio de agir dentro dessa condição. Entre as duas, o texto conserva *hayom*, hoje. O que aconteceu hoje terá consequências sempre que houver nova colheita.
+A primeira frase anuncia a mudança de condição dos agricultores e a segunda põe nas mãos dos agricultores o meio de agir dentro dessa condição. Entre as duas, o texto conserva *hayom*, “hoje”. O que aconteceu hoje terá consequências sempre que houver nova colheita.
 
-Imaginemos a posição dos ouvintes. Há alívio em receber a semente pedida. Ao mesmo tempo, a próxima vez que entrarem no campo, entrarão em uma terra que acabaram de ouvir ser de Faraó. A ação que exercerão com a enxada pode ser a mesma. A relação entre o trabalho e o fruto mudou.
+Imaginemos a posição dos ouvintes. Há alívio em receber a semente pedida. Ao voltarem ao campo, porém, cultivarão uma terra que, como acabam de ouvir, pertence a Faraó. A ação que exercerão com a enxada pode ser a mesma. A relação entre o trabalho e o fruto mudou.
 
 #### Por que “comprei vocês” se o versículo 20 mencionara apenas a terra?
 
 Voltemos à explicação de Ramban. O vínculo com Faraó se realiza, nessa leitura, por meio do trabalho agrícola. A ordem que aparece imediatamente depois da declaração de compra é coerente com esse entendimento. Yossef lhes entrega a semente e os manda trabalhar a terra.
 
-A leitura contextual precisa, entretanto, conservar a força de *kaniti etchem*, adquiri vocês. Seria insuficiente traduzir a cena como se o único acontecimento novo fosse uma taxa sobre a colheita. Existe uma afirmação de autoridade sobre pessoas, e o comentário de Ramban procura determinar até onde ela vai.
+A leitura contextual precisa, entretanto, conservar a força de *kaniti etchem*, “adquiri vocês”. Seria insuficiente traduzir a cena como se o único acontecimento novo fosse uma taxa sobre a colheita. Existe uma afirmação de autoridade sobre pessoas, e o comentário de Ramban procura determinar até onde ela vai.
 
 Quase no fim do livro, os irmãos de Yossef se oferecerão a ele como servos por receio de que, depois da morte de Yaakov, o irmão se vingue (50:18). A resposta de Yossef então será assegurar sustento. A repetição dessa linguagem dentro da história familiar torna necessário perguntar, em cada caso, qual espécie de dependência está sendo estabelecida.
 
 #### Por que a frase termina com uma ação dos receptores?
 
-O povo pedira *veten zera*, dá semente. Yossef responde dando a semente e acrescentando *uzratem*, vocês semearão. O primeiro verbo decisivo depois da entrega pertence a quem recebeu.
+O povo pedira *veten zera*, “dá semente”. Yossef responde dando a semente e acrescentando *uzratem*, “vocês semearão”. O primeiro verbo decisivo depois da entrega pertence a quem recebeu.
 
 Na relação entre Yesod e Malchut, a influência transmitida se torna fecunda quando encontra um recipiente capaz de desenvolvê-la. A atividade do receptor aparece aqui com toda a clareza que uma imagem agrícola permite. O grão só se multiplicará depois de confiado à terra e ao trabalho de outras mãos.
 
@@ -967,7 +999,7 @@ Da produção, uma quinta parte caberá a Faraó. As quatro partes restantes ser
 
 #### O que quer dizer “quatro mãos”?
 
-*Ve’arba hayadot*. A palavra *yad*, mão, aparece aqui no sentido de parte ou porção. A tradução habitual como quatro partes permite entender a divisão. A forma hebraica conserva a imagem concreta daquilo que pode ser destinado ou entregue.
+Na expressão *ve’arba hayadot*, “as quatro partes”, a palavra *yad*, “mão”, assume o sentido de “parte” ou “porção”. A tradução esclarece a divisão, enquanto o hebraico conserva a imagem concreta da mão que recebe ou entrega alguma coisa.
 
 Há uma assimetria na explicação. Sobre a parte de Faraó, basta dizer a quem pertence. Sobre as outras quatro, a Torá especifica para que deverão servir.
 
@@ -984,23 +1016,23 @@ A frase convida a uma divisão visual. Há quatro porções e podemos reconhecer
 | Pessoas da casa | Segundo Rashi, também os servos e as servas |
 | Alimento dos pequenos | A vida dos que dependem do cuidado dos demais |
 
-Tomemos uma colheita imaginária de cem medidas. Vinte irão para Faraó. Oitenta permanecerão com a casa agrícola. Se o próximo plantio exigir quinze dessas medidas, restarão sessenta e cinco para as demais necessidades. O quinze é apenas um exemplo para visualizar o cálculo. O versículo não estipula a quantidade da reserva.
+Imaginemos uma colheita de cem medidas, das quais vinte caberão a Faraó e oitenta ficarão com a família. Se o próximo plantio exigir quinze medidas, restarão sessenta e cinco para as demais necessidades. Escolhemos quinze apenas para ilustrar o cálculo, pois o versículo não determina o tamanho da reserva.
 
 Uma família numerosa e uma pequena podem entregar a mesma proporção e experimentar o restante de maneiras diferentes. Aqui retorna a pergunta de Baal HaSulam sobre a dificuldade de realizar a verdade na distribuição entre pessoas cujas condições não são idênticas.
 
 #### Por que reservar semente antes de enumerar a comida?
 
-Rashi explica que a reserva para a semeadura se refere a cada ano. O primeiro plantio começa com grão entregue por Yossef. Nos anos seguintes, a própria colheita deverá conter o começo do ciclo seguinte.
+Rashi explica que a reserva para a semeadura se refere a cada ano. Yossef fornece os grãos para o primeiro plantio, mas, a partir da primeira colheita, os agricultores deverão reservar sementes para a próxima semeadura.
 
 É um detalhe que muda a função dos depósitos. Durante a crise, a continuidade das casas vinha de uma reserva exterior. Agora a casa volta a produzir dentro do próprio campo uma parte do que lhe garantirá continuidade.
 
-Na reflexão sobre o trabalho espiritual, vale perguntar o que, dentro do alimento de hoje, guardamos para que possa continuar havendo alimento. Depois de compreender uma passagem difícil, posso guardar a pergunta que me ajudou a compreendê-la. Amanhã ela poderá abrir o texto para outra pessoa. O que recebi como pão talvez possa voltar a circular como semente.
+Na reflexão sobre o trabalho espiritual, vale perguntar que parte do alimento de hoje guardamos para a semeadura de amanhã. Depois de compreender uma passagem difícil, posso guardar a pergunta que me ajudou a compreendê-la. Amanhã ela poderá abrir o texto para outra pessoa. O que recebi como pão talvez possa voltar a circular como semente.
 
 #### O quinto de 47:24 é o mesmo de 41:34?
 
 Ao aconselhar Faraó antes dos anos de fartura, Yossef empregou o verbo *vechimesh*. [Rashi sobre 41:34](https://www.sefaria.org/Rashi_on_Genesis.41.34.1) segue o Targum e lê uma orientação de preparo e organização. [Rashbam](https://www.sefaria.org/Rashbam_on_Genesis.41.34.1?lang=bi) entende uma arrecadação de um quinto e a aproxima expressamente da medida estabelecida no fim da crise.
 
-Em 47:24, o sentido de quinta parte é explícito. Há uma parte para o rei e quatro restantes. Se acompanharmos Rashbam no capítulo 41, emerge uma distinção de finalidade. A primeira medida se relaciona à formação de reservas antes da fome. A segunda regula a partilha das colheitas em terras que passaram a pertencer a Faraó.
+Em 47:24, a divisão é explícita, com uma parte para o rei e quatro para os agricultores. Se acompanharmos a leitura de Rashbam sobre o capítulo 41, perceberemos uma diferença de finalidade entre as duas medidas. A primeira visava formar reservas antes da fome, enquanto a segunda regula a divisão das colheitas nas terras que passaram a pertencer a Faraó.
 
 O mesmo percentual pode servir a relações muito diferentes. Para julgar uma medida, é necessário perguntar por sua duração, pela finalidade do que é recolhido e por quem dispõe da terra da qual a parcela sai.
 
@@ -1016,13 +1048,13 @@ O leitor pode ainda comparar esse acordo com a situação anterior à crise, qua
 
 > וַיֹּאמְרוּ הֶחֱיִתָנוּ נִמְצָא־חֵן בְּעֵינֵי אֲדֹנִי וְהָיִינוּ עֲבָדִים לְפַרְעֹה׃
 
-Os egípcios respondem *hecheyitanu*, tu nos fizeste viver. Pedem encontrar favor aos olhos de seu senhor e aceitam servir a Faraó.
+Os egípcios respondem *hecheyitanu*, “tu nos fizeste viver”. Esperam encontrar favor aos olhos de seu senhor e aceitam servir a Faraó.
 
 #### A resposta que o próprio povo dá à missão de Yossef
 
 Ao se revelar aos irmãos em 45:5, Yossef interpretara seu envio como *lemichyá*, para sustento e preservação da vida. Em 45:7, falara de conservar vidas para uma grande sobrevivência. Agora o testemunho vem de pessoas que não pertencem à sua família.
 
-Em 47:19, o povo dissera *venichyeh*, viveremos. Aqui, o desejo expresso naquela súplica se transforma em reconhecimento da ação de outro. Tu nos fizeste viver.
+Em 47:19, o povo dissera *venichyeh*, “viveremos”. Aqui, o desejo expresso naquela súplica se transforma em reconhecimento do que Yossef fez por eles.
 
 A Torá não coloca a última avaliação da entrega das sementes apenas na boca do administrador. Permite que os beneficiários digam o que significou para eles. Uma leitura crítica que lhes retirasse o direito de nomear o alívio também deixaria de escutar uma parte do relato.
 
@@ -1030,7 +1062,7 @@ A Torá não coloca a última avaliação da entrega das sementes apenas na boca
 
 *Nimtzá chen be’einei adoni*, que encontremos favor aos olhos de meu senhor. Rashi entende a expressão como um pedido de que Yossef proceda com eles conforme acabou de dizer.
 
-Os egípcios têm em mãos a semente. Ainda não viram a primeira colheita sob o novo acordo. A segurança futura depende de que a proporção prometida seja respeitada. Há uma diferença entre ouvir condições favoráveis durante uma negociação e poder contar com elas quando chegar o momento de entregar o fruto.
+Os egípcios têm em mãos a semente, mas ainda não viram a primeira colheita sob o novo acordo. A segurança futura depende de que a proporção prometida seja respeitada. Há uma diferença entre ouvir condições favoráveis durante uma negociação e poder contar com elas quando chegar o momento de entregar o fruto.
 
 A frase reaparecerá no pedido de Israel em 47:29. O pai do governante, assim como os habitantes do Egito, desejará encontrar favor aos olhos de Yossef. Em ambos os casos, alguém pede ao homem que poderá agir no futuro que permaneça fiel à palavra dada agora.
 
@@ -1050,11 +1082,11 @@ Yossef estabelece a quinta parte devida a Faraó como norma sobre as terras do E
 
 #### Até este dia — O tempo de quem narra
 
-*Ad hayom hazeh*, até este dia. A expressão interrompe por um instante o tempo dos acontecimentos. O narrador olha de um momento posterior para a permanência da medida que acaba de descrever.
+A expressão *ad hayom hazeh*, “até este dia”, interrompe por um instante o tempo dos acontecimentos. O narrador olha de um momento posterior para a permanência da medida que acaba de descrever.
 
 A afirmação pertence ao horizonte do texto. Não é uma declaração sobre a legislação do Egito em nossos dias. Sua função narrativa é mostrar que a solução sobreviverá à ocasião que lhe deu origem.
 
-O leitor pode observar agora três durações. O pão de uma refeição. A provisão que sustentou as pessoas por um ano. E uma obrigação que continuará sendo cobrada depois que a fome tiver terminado.
+O pão basta para uma refeição, a provisão recebida em troca dos rebanhos sustenta o povo por um ano e a obrigação de entregar a quinta parte da colheita continua em vigor depois que a fome termina.
 
 #### O que a repetição sobre os sacerdotes impede esquecer?
 
@@ -1072,7 +1104,15 @@ O que pode significar, no trabalho interior, passar do serviço de Faraó ao ser
 
 A pergunta não apaga a grandeza de preservar vidas durante uma fome. Ela acompanha o texto até a hora em que termina a distribuição de emergência e começa a vigência de uma regra.
 
-## Parte VII — Onde Vayigash termina e Vayechi começa
+#### O que permanece quando a fome passa?
+
+Em 47:17, o narrador delimita o tempo do sustento com a expressão “naquele ano”. Em 47:26, ao falar da quinta parte, alarga o horizonte até o seu próprio tempo. Se o capítulo terminasse com o agradecimento do povo em 47:25, a última palavra sobre a medida de Yossef caberia a quem acabava de receber a semente. O versículo seguinte nos pede que consideremos também os que nascerão sob a vigência dessa medida.
+
+Pensemos em alguém que, durante uma dificuldade, nos pediu que tomássemos certas decisões em seu lugar. Quando chega o dia de devolver a essa pessoa a responsabilidade pelas escolhas, talvez ainda nos lembremos com alegria de quanto ela agradeceu nossa intervenção. Conseguimos perceber quando a lembrança daquela gratidão começa a nos servir de autorização para continuar decidindo?
+
+É aqui que a pergunta sobre o serviço de Faraó se torna íntima. Posso desejar sinceramente que o sofrimento do amigo termine e, ao mesmo tempo, querer conservar a autoridade que recebi durante a crise. Quando esses desejos se separam, descubro qual deles orienta meu próximo gesto.
+
+## Parte VII - Onde Vayigash termina e Vayechi começa
 
 ### Bereshit 47:27 — Israel se estabelece e os filhos se multiplicam
 
@@ -1082,11 +1122,11 @@ Israel habita no Egito, na terra de Goshen. Os membros da casa adquirem posse al
 
 #### Por que o versículo começa no singular e continua no plural?
 
-*Vayeshev Yisrael*, Israel habitou. Em seguida, *vaye’achazu*, adquiriram posse, *vayifru*, frutificaram, *vayirbu*, multiplicaram-se. O nome Israel permite ao leitor ver o patriarca e a casa reunida. Os verbos seguintes abrem essa unidade em muitas vidas.
+A expressão *vayeshev Yisrael*, “Israel habitou”, está no singular. Seguem-se três verbos no plural, *vaye’achazu*, “adquiriram posse”, *vayifru*, “frutificaram”, e *vayirbu*, “multiplicaram-se”. O nome Israel reúne o patriarca e sua casa, enquanto os verbos seguintes nos deixam entrever, nessa unidade, a vida de cada membro da família.
 
 No capítulo anterior, a genealogia saiu dos nomes individuais e chegou à expressão de uma só *Nefesh*. Aqui fazemos o caminho inverso. De Israel chegamos à fecundidade dos que o compõem.
 
-A promessa de Beer Sheva começa a realizar-se. *Ali* farei de ti uma grande nação, ouvira o pai em 46:3. A Torá repete a localização, na terra do Egito, na terra de Goshen. O lugar que precisava ser confirmado por Faraó é agora a terra em que nascem os filhos.
+Em Beer Sheva, Yaakov ouvira a promessa de que ali o Criador faria dele uma grande nação (46:3). Agora a Torá menciona duas vezes a terra, primeiro a do Egito e depois a de Goshen. A região onde os irmãos precisaram de autorização para permanecer é o lugar onde a família começa a se multiplicar.
 
 #### O que os egípcios perdem e Israel adquire?
 
@@ -1094,7 +1134,7 @@ No versículo 11, Yossef concedeu uma *achuzá*. Aqui, Rashi aproxima *vaye’ac
 
 A proximidade das frases impede uma leitura isolada da prosperidade de Israel. A fome que levou os irmãos a pedir uma residência levou outras famílias a perder o domínio sobre a residência que já possuíam.
 
-O texto não descreve os registros de cada propriedade nem identifica que campo teria mudado de mãos em benefício de qual família de Israel. Também não afirma uma isenção tributária geral dos filhos de Yaakov. Seria imprudente completar essas lacunas. O contraste que podemos sustentar é o que os verbos narram. Uns venderam seus campos. Outros adquiriram posse e cresceram.
+O texto não descreve os registros de cada propriedade nem identifica que campo teria mudado de mãos em benefício de qual família de Israel. Também não afirma uma isenção tributária geral dos filhos de Yaakov. Os verbos, porém, deixam claro o contraste entre os que venderam seus campos e os que adquiriram uma posse e se multiplicaram.
 
 #### Duas leituras da estabilidade em Goshen
 
@@ -1110,7 +1150,7 @@ No fim do capítulo, Yaakov marcará um limite muito pessoal. Ele aceita viver a
 
 Em Shemot 1:7, os verbos de fecundidade e multiplicação reaparecerão e se ampliarão. Para o novo Faraó, o crescimento de Israel será motivo para reunir seu povo e discutir como impedi-lo.
 
-O fato observado é o mesmo. Para Yaakov, filhos nascendo confirmam a promessa. Para o rei que virá, a mesma realidade parecerá uma ameaça ao seu domínio. A passagem de Bereshit a Shemot exigirá perguntar que intenção governa os olhos com que olhamos a vida dos outros.
+O nascimento dos filhos, que para Yaakov confirma a promessa, parecerá ao futuro rei uma ameaça ao seu domínio. Na passagem de Bereshit a Shemot, teremos de perguntar como a intenção de quem observa pode mudar tanto o sentido que atribui à vida dos outros.
 
 O próximo versículo está tão próximo deste na escrita da Torá que os sábios nos pedirão que o leiamos de novo antes de continuar.
 
@@ -1126,7 +1166,7 @@ O primeiro verbo da nova parashá, *vayechi*, anuncia vida. A ausência do inter
 
 Rashi transmite duas explicações. Com a morte de Yaakov, os olhos e o coração de Israel se fecharam diante da aflição da sujeição. Em outra leitura, o patriarca desejou revelar aos filhos o fim do exílio e esse conhecimento lhe foi fechado.
 
-Uma explicação se coloca do lado dos filhos. A outra, do lado do pai. Para os primeiros, a pressão do presente estreitará a percepção. Para o segundo, o futuro que desejaria tornar conhecido não se deixa transmitir.
+Uma explicação acompanha a experiência dos filhos, cuja percepção se estreitará sob a pressão do presente. A outra acompanha o pai, que deseja revelar aos filhos o futuro e se vê impedido de fazê-lo.
 
 A relação entre as duas leituras é delicada. Como preparar os filhos para um tempo em que terão dificuldade de enxergar, se não se pode entregar a eles a data em que esse tempo terminará?
 
@@ -1191,7 +1231,7 @@ Rabi Shimon chama ainda Yirmeyahu 31:3 para a discussão. A distância torna-se 
 
 A aproximação com o juramento ainda prepara nossa escuta para a palavra que o pai dirigirá a Yossef no versículo 31.
 
-## Parte VIII — A bondade, a verdade e o último compromisso
+## Parte VIII - A bondade, a verdade e o último compromisso
 
 ### Bereshit 47:29 — Os dias de Israel se aproximam
 
@@ -1201,7 +1241,7 @@ Israel chama Yossef. Pede encontrar favor aos olhos do filho, que coloque a mão
 
 #### O que se aproxima quando a vida chega ao fim?
 
-*Vayikrevu yemei Yisrael lamut*. O sujeito do verbo está no plural. Aproximam-se os dias de Israel. A expressão habitual de aproximação da morte recebe dos sábios uma leitura que nos faz rever a pergunta de Faraó.
+Em *vayikrevu yemei Yisrael lamut*, “aproximaram-se os dias de Israel para morrer”, o sujeito está no plural. São os dias de Israel que se aproximam. A expressão habitual de aproximação da morte recebe dos sábios uma leitura que nos faz rever a pergunta de Faraó.
 
 Rashi observa a relação entre essa fórmula e uma duração de vida que não alcança a dos antepassados. Yaakov viveu menos que Yitzchak. O que havia sido uma comparação ainda aberta na audiência de 47:9 torna-se aqui um dado de sua vida completa.
 
@@ -1213,7 +1253,7 @@ A imagem pertence ao ensinamento do Zohar sobre a vida e o juízo. Para o exerc�
 
 #### Por que vive Yaakov e morre Israel?
 
-O texto acaba de dizer *vayechi Yaakov*, e Yaakov viveu. Agora são os dias de Israel que se aproximam. O §249 se detém na diferença e relaciona o nome Israel a uma plenitude superior.
+O texto acaba de dizer *vayechi Yaakov*, “e Yaakov viveu”. Agora são os dias de Israel que se aproximam. O §249 se detém na diferença e relaciona o nome Israel a uma plenitude superior.
 
 O próprio comentário antecipa uma objeção. Yaakov também foi chamado *ish tam*, homem íntegro, em 25:27. Como se poderia falar de uma plenitude que lhe faltasse? O Zohar distingue graus de inteireza. É possível haver integridade em um grau e uma integração mais ampla em outro.
 
@@ -1263,7 +1303,7 @@ Ao trazer o ensinamento para esta cena, podemos compreender por que a responsabi
 
 #### Por que Yaakov não aceita ser sepultado no Egito?
 
-Rashi conserva três motivos transmitidos pelos sábios. O solo do Egito estaria destinado à praga dos piolhos. A tradição acerca da ressurreição atribui uma dificuldade particular aos sepultados fora da terra. Há ainda o receio de que os egípcios façam do patriarca um objeto de culto.
+Rashi reúne três motivos transmitidos pelos sábios. O primeiro diz respeito à praga dos piolhos, que atingiria o solo do Egito, e o segundo, à dificuldade que a tradição sobre a ressurreição atribui aos sepultados fora da terra de Israel. O terceiro é o receio de que os egípcios façam do patriarca um objeto de culto.
 
 Essas explicações pertencem ao universo do Midrash e da crença tradicional. A última delas ganha uma ressonância especial depois da bênção do Nilo. Se os habitantes associassem o retorno das águas ao patriarca, poderiam procurar fixar em seu túmulo o poder de que acreditavam ter recebido a bênção.
 
@@ -1287,11 +1327,11 @@ Yaakov fala de deitar-se com os pais, de ser levado para fora do Egito e de ser 
 
 #### Se já repousa com os pais, por que ainda precisa ser levado?
 
-Rashi distingue a expressão *veshachavti im avotai*, deitar-me-ei com meus pais, do ato de sepultar. A primeira indica a morte. O transporte e o sepultamento ainda virão em seguida.
+Rashi distingue a expressão *veshachavti im avotai*, “deitar-me-ei com meus pais”, do ato de sepultar. A primeira indica a morte. O transporte e o sepultamento ainda virão em seguida.
 
 O comentarista observa que a leitura contrária inverteria a sequência. Se a primeira expressão já significasse colocar o corpo na caverna, por que o pai pediria depois que o retirassem do Egito? Como paralelo, lembra Melachim I 2:10. David repousa com os pais e em seguida o texto informa onde foi sepultado.
 
-A distinção preserva três momentos de uma passagem que a linguagem habitual costuma fundir. A vida chega ao fim. Alguém assume o encargo de transportar. Uma família o recebe em um lugar de sepultura.
+A distinção preserva três momentos que a linguagem cotidiana costuma reunir numa única expressão. Quando a vida de Yaakov chegar ao fim, caberá a Yossef levar o corpo do pai para fora do Egito e sepultá-lo junto aos antepassados.
 
 #### A promessa de Beer Sheva volta a ser ouvida
 
@@ -1305,11 +1345,11 @@ A confiança na promessa divina e a solicitação de um compromisso ao filho con
 
 #### O “eu” de Yossef
 
-O filho responde com *Anochi*. O pronome dá presença pessoal à resposta. Yaakov não recebe apenas a informação de que o assunto será resolvido. Escuta a pessoa que aceita realizá-lo.
+Ao responder com *Anochi*, “eu”, Yossef assume pessoalmente o encargo. Yaakov ouve, na voz do filho, quem se responsabiliza pelo cumprimento de sua vontade.
 
 Em 46:4, duas vezes o pronome *Anochi* introduziu a promessa divina de descer e fazer subir. Agora, dentro dos limites da ação de um filho, a mesma palavra introduz um compromisso humano.
 
-A aproximação é literária. O filho participa do cumprimento de uma promessa que não teve origem nele. Esse é um dos sentidos mais belos que podemos conferir ao trabalho de transmissão. A pessoa recebe uma responsabilidade cujo alcance a antecede e diz em primeira pessoa o que fará com ela.
+O paralelo literário nos ajuda a perceber como o filho participa do cumprimento de uma promessa que não teve origem nele. Esse é um dos sentidos mais belos que podemos conferir ao trabalho de transmissão. A pessoa recebe uma responsabilidade cujo alcance a antecede e diz em primeira pessoa o que fará com ela.
 
 #### Rabash — Da doação ao recebimento com intenção de doar
 
@@ -1319,7 +1359,7 @@ Voltemos à porção adicional de 48:22. Na leitura de Rabash, a ordem do trabal
 2. **A aceitação do encargo.** Yossef assume o pedido do pai antes de a porção adicional entrar na conversa. O que dirige sua resposta é a palavra do pai.
 3. **A possibilidade de receber.** Quando a dádiva aparece, a intenção já estabelecida permite examinar se também o recebimento pode servir à doação. Na leitura do artigo, receber com essa finalidade não destrói a verdade da decisão anterior.
 
-O desejo de receber continua sendo a matéria com que o trabalho é feito. A correção incide sobre a intenção que determina seu uso. Quem dependia de receber para aceitar a obrigação estava realizando uma troca. Quem já se dispôs a doar pode chegar à pergunta seguinte. Ao aceitar o que o outro deseja dar, a que intenção estarei servindo?
+O desejo de receber continua sendo a matéria com que o trabalho é feito. A correção incide sobre a intenção que orienta esse desejo. Quem dependia de receber para aceitar a obrigação estava realizando uma troca. Quem já se dispôs a doar pode agora se perguntar a que intenção servirá ao aceitar o que o outro deseja lhe dar.
 
 Suponhamos que alguém acompanhe um amigo durante um período de grande dificuldade. Depois, o amigo deseja convidá-lo para uma refeição. Recusar pode ser apropriado em certas circunstâncias. Em outras, aceitar permite que aquele que por muito tempo só pôde receber experimente também a alegria de oferecer.
 
@@ -1337,7 +1377,7 @@ Há uma unidade profunda entre os dois atos. O filho deve fazer o bem ao pai qua
 
 > וַיֹּאמֶר הִשָּׁבְעָה לִי וַיִּשָּׁבַע לוֹ וַיִּשְׁתַּחוּ יִשְׂרָאֵל עַל־רֹאשׁ הַמִּטָּה׃
 
-Israel pede *hishav’á li*, jura-me. Yossef jura. Israel se inclina junto à cabeceira do leito.
+Ao ouvir o pedido de Israel, *hishav’á li*, “jura-me”, Yossef presta o juramento. Israel então se inclina junto à cabeceira do leito.
 
 #### A palavra de Yossef não era suficiente?
 
@@ -1351,7 +1391,7 @@ O pai conhece o limite da posição do filho. Yossef tem poder para realizar a m
 
 #### A quem se inclina Israel?
 
-Rashi reúne várias leituras. Uma recorda o provérbio segundo o qual até o leão se inclina diante da raposa quando chega a vez dela. O pai reconhece a posição que o filho ocupa naquele momento. Outra entende que Yaakov se voltou para a Shechiná, associada à cabeceira de quem está enfermo.
+Uma das leituras reunidas por Rashi recorda o provérbio segundo o qual até o leão se inclina diante da raposa quando chega a vez dela. O pai reconhece a posição que o filho ocupa naquele momento. Outra entende que Yaakov se voltou para a Shechiná, associada à cabeceira de quem está enfermo.
 
 Há ainda a interpretação da integridade do leito. O patriarca agradece por sua descendência. Mesmo Yossef, separado da casa, levado ao meio de outros povos e investido de autoridade, permaneceu justo.
 
@@ -1387,21 +1427,23 @@ A passagem de Yeshayahu fala também do fruto do trabalho, do grão e do vinho q
 
 Em Bereshit, o homem que reuniu o grão do Egito acaba de jurar que levará o pai de volta. Na visão da redenção, o povo poderá participar do fruto de sua própria semeadura. A fidelidade ao destino de um corpo e a fidelidade ao destino de um povo encontram-se na linguagem do juramento.
 
-# 4. Síntese dos ensinamentos cabalísticos
+---
 
-## Duas vezes Yossef ouve o mesmo pedido
+# Síntese dos ensinamentos cabalísticos
+
+### Duas vezes Yossef ouve o mesmo pedido
 
 Há um pequeno fio que une a praça do Egito ao quarto de Yaakov. No versículo 25, os egípcios desejam encontrar graça aos olhos de Yossef. Quatro versículos depois, o próprio pai começa seu pedido com palavras quase idênticas.
 
 Quem acaba de dizer a Yossef que foi salvo por ele oferece servir a Faraó. Quem lhe deu a vida pede que ele se coloque a seu serviço.
 
-O que acontece dentro de mim quando alguém procura encontrar graça aos meus olhos? Por um instante, o outro precisa saber como vou recebê-lo. Posso prolongar esse instante. Posso gostar de vê-lo escolher as palavras com cuidado, demonstrar gratidão e reconhecer quanto depende de mim. Posso até atender ao pedido e continuar me alimentando dessa posição.
+O que acontece dentro de mim quando alguém procura encontrar graça aos meus olhos? Por um instante, o outro precisa saber como vou recebê-lo. Talvez eu prolongue esse instante pelo prazer de vê-lo escolher as palavras com cuidado, demonstrar gratidão e reconhecer quanto depende de mim. Posso até atender ao pedido e continuar me alimentando dessa posição.
 
 Aqui se revela uma forma particularmente delicada do desejo de receber para si. **É possível dar o pão e receber, em troca, o prazer de ser indispensável.**
 
-A Torá nos permite ouvir a resposta de Yossef ao pai. Ele se compromete a agir conforme a palavra de Yaakov. Para compreender o alcance dessa resposta, precisamos lembrar quem é o homem que está falando. É aquele cuja palavra determinou as condições em que toda uma população voltaria a semear. Agora ele escuta de outra pessoa o que deve fazer com a autoridade que recebeu.
+Ao responder ao pai, Yossef se compromete a agir conforme a palavra de Yaakov. Para compreender o alcance dessa resposta, lembremos que estamos ouvindo o homem cuja palavra determinou as condições em que todo um povo voltaria a semear. Agora é ele quem escuta de outra pessoa como deverá usar a autoridade que recebeu.
 
-## O que chega às mãos de quem recebe?
+### O que chega às mãos de quem recebe?
 
 Podemos retomar três cenas do capítulo como um exercício de discernimento sobre a doação.
 
@@ -1413,9 +1455,9 @@ Podemos retomar três cenas do capítulo como um exercício de discernimento sob
 
 Na linguagem das Sefirot, acompanhamos Yossef como Yesod, que reúne e transmite. Para conhecer o efeito dessa transmissão, precisamos acompanhar também o que se passa em Malchut, o lugar da recepção. É ali que o pão será repartido, que a reserva de sementes poderá ser consumida por necessidade e que a família terá de organizar o ano seguinte.
 
-Essa mudança de ponto de vista impede que encerremos a leitura com uma avaliação das boas intenções de quem distribuiu o grão. A pergunta sobre o destino de quem o recebeu permanece aberta. O próprio texto lhe concede voz. Os egípcios dizem que Yossef lhes conservou a vida. A Torá registra também a quem passou a pertencer o solo.
+Se encerrássemos a leitura com uma avaliação das intenções de quem distribuiu o grão, o que saberíamos do destino de quem o recebeu? A Torá dá voz aos egípcios, que reconhecem que Yossef lhes salvou a vida, e registra também a quem passou a pertencer o solo que eles cultivam.
 
-## O que Yaakov conseguiu levar do Egito?
+### O que Yaakov conseguiu levar do Egito?
 
 Voltemos à pergunta inicial. Se Yaakov viveu tão bem no Egito, por que fez o filho jurar que o tiraria dali?
 
@@ -1423,11 +1465,11 @@ Imaginemos por um momento que os dezessete anos tivessem sido tão amargos quant
 
 Há ocasiões em que a falta nos faz lembrar depressa do Criador. Sentimos que os recursos disponíveis chegaram ao fim e dirigimos a Ele um pedido. O que acontece com a direção desse pedido quando o filho voltou, a casa está alimentada e até Faraó nos recebeu bem?
 
-Yaakov pôde desfrutar a presença de Yossef até o fim. E foi justamente a esse filho, de quem recebeu tamanho bem no Egito, que confiou a continuidade do vínculo com Avraham e Yitzchak. A alegria que viveu ali passou a fazer parte da história da aliança. O lugar de sepultamento continuou sendo a terra dos pais.
+Yaakov pôde desfrutar a presença de Yossef até o fim, e foi justamente a esse filho, de quem recebeu tamanho bem no Egito, que confiou a continuidade do vínculo com Avraham e Yitzchak. A alegria que viveu ali passou a fazer parte da história da aliança. O lugar de sepultamento continuou sendo a terra dos pais.
 
 Há, portanto, um trabalho espiritual próprio da fartura. Enquanto desfruto o que recebi, posso perguntar a que desejo estou entregando o governo da minha vida. É uma pergunta difícil de fazer quando tudo vai bem.
 
-## Referências para aprofundamento
+### Referências para aprofundamento
 
 - [Bereshit 47 com o comentário de Rashi](https://www.chabad.org/library/bible_cdo/aid/8242/jewish/Chapter-47.htm) e [comentários reunidos na Sefaria](https://www.sefaria.org/Genesis.47?with=Commentary). Comparem-se as explicações sobre a alimentação da família, a duração da fome e o pedido de sepultamento.
 - Ramban sobre [os anos de Yaakov](https://www.sefaria.org/Ramban_on_Genesis.47.9), [a sequência dos anos de fome](https://www.sefaria.org/Ramban_on_Genesis.47.18) e [a necessidade do juramento](https://www.sefaria.org/Ramban_on_Genesis.47.31).
@@ -1436,43 +1478,44 @@ Há, portanto, um trabalho espiritual próprio da fartura. Enquanto desfruto o q
 - Baal HaSulam, [*A paz no mundo*](https://kabbalahmedia.info/en/sources/hqUTKcZz), para estudar a dificuldade de estabelecer uma medida justa entre pessoas diferentes.
 - Rabash, [artigo 8 de 1987](https://kabbalahmedia.info/pt/sources/D1iuY5Cm), para aprofundar a intenção de Yossef diante do pedido do pai e da porção adicional que receberia.
 
-# 5. Conclusão
+---
+
+# Conclusão
 
 No início do capítulo, Yossef entra na presença de Faraó para conseguir um lugar onde seu pai possa viver. No fim, sai da presença do pai com uma palavra que terá de levar ao mesmo Faraó para que seu pai possa partir.
 
 Entre essas duas audiências, quase tudo no Egito passou às mãos do rei. A última cena nos mostra algo sobre o qual o próprio Yossef, com toda a autoridade que recebeu, reconhece que cabe a Yaakov decidir.
 
-O rapaz que um dia sonhou com os feixes inclinados diante do seu cresceu. Agora pode usar a posição que alcançou para cumprir a palavra de um homem inclinado à cabeceira de um leito.
+Na juventude, Yossef sonhou que os feixes dos irmãos se inclinavam diante do seu. Agora, já adulto, usa a autoridade que conquistou para cumprir a vontade do pai, que se inclina à cabeceira do leito.
 
-# 6. Lição espiritual do capítulo para a vida
+### Lição espiritual do capítulo para a vida
 
 **Que parte da minha ajuda continua pertencendo a mim depois que a entrego?**
 
-Imagine que alguém do grupo de estudos lhe peça ajuda para acompanhar um trecho em hebraico. Você preparou uma explicação cuidadosa. Na hora do encontro, a pessoa lhe pede apenas que leia devagar e indique onde termina cada palavra. Ela quer tentar descobrir o sentido por conta própria.
+Imagine que alguém do grupo de estudos lhe peça ajuda para acompanhar um trecho em hebraico. Você preparou uma explicação cuidadosa, mas, na hora do encontro, a pessoa lhe pede apenas que leia devagar e indique onde termina cada palavra. Ela quer tentar descobrir o sentido por conta própria.
 
 Talvez você sinta uma pontada de desapontamento. Tinha encontrado uma interpretação belíssima e imaginou a alegria de compartilhá-la. Agora, para fazer o que a pessoa pediu, precisa deixar sua melhor explicação guardada por alguns minutos.
 
-É um bom momento para observar dois desejos que até então pareciam um só. Quero que meu amigo compreenda a passagem. Quero também ter a alegria de ser aquele que a explicou. Que faço quando esses desejos apontam em direções diferentes?
+É um bom momento para observar dois desejos que até então pareciam um só. Quero que meu amigo compreenda a passagem e quero também ter a alegria de ser aquele que a explicou. Que faço quando esses desejos apontam em direções diferentes?
 
-## Pela manhã, antes de oferecer ajuda
+#### Pela manhã, antes de oferecer ajuda
 
 Escolha uma situação real em que alguém contará com você hoje. Procure formular, com as palavras dessa pessoa, o que ela lhe pediu. Se perceber que só consegue descrever o que você gostaria de fazer por ela, comece perguntando.
 
 No exemplo do estudo, seria tão simples quanto dizer “Você quer que eu leia de novo ou prefere tentar sozinho desta vez?”
 
-## Durante o dia, observe o que acontece quando você recua
+#### Durante o dia, observe o que acontece quando você recua
 
-Ofereça o que combinaram. Deixe que a outra pessoa escolha o próximo passo. Se ela pedir mais ajuda, permaneça disponível. Se quiser tentar por conta própria, repare no que acontece em você enquanto espera.
+Ofereça o que combinaram e deixe que a outra pessoa escolha o próximo passo. Se ela pedir mais ajuda, permaneça disponível. Se quiser tentar por conta própria, repare no que acontece em você enquanto espera.
 
-Talvez o silêncio dure apenas alguns segundos. Às vezes é nesse intervalo que descobrimos quanto custa permitir que a semente germine nas mãos de outra pessoa.
+Talvez o silêncio dure apenas alguns segundos. Às vezes, é nesse intervalo que descobrimos quanto custa permitir que a semente germine nas mãos de outra pessoa.
 
-## À noite, volte à cena sem se julgar
+#### À noite, volte à cena sem se julgar
 
 1. **O que a pessoa conseguiu receber?** Recorde um gesto ou uma palavra dela que ajude a responder. Se você não sabe, deixe a pergunta aberta.
 2. **Que retorno eu esperava?** Procure identificar o instante em que desejou agradecimento, concordância ou uma nova oportunidade de mostrar o que sabia.
 3. **Que compromisso continua comigo?** Talvez você tenha prometido enviar o texto, voltar a ler amanhã ou simplesmente dar tempo à pessoa. Escolha uma maneira de honrar essa palavra mesmo que ela não volte a pedir.
 
-Se perceber que esperava reconhecimento, leve esse desejo à oração. Você pode começar assim.
+Se perceber que esperava reconhecimento, você pode levar esse desejo à oração com estas palavras.
 
 *Criador, Tu conheces a alegria que sinto quando alguém precisa de mim. Ajuda-me a perceber também a alegria do meu amigo quando ele consegue ler, com a própria voz, a palavra diante da qual ontem precisou da minha ajuda.*
--->

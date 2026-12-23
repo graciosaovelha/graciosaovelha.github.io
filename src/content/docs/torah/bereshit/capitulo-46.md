@@ -2,7 +2,7 @@
 title: "Bereshit — Capítulo 46"
 description: "Estudo de Bereshit, capítulo 46, à luz da Cabalá autêntica."
 draft: false
-status: em-andamento
+status: em-revisao
 category: torah
 book: bereshit
 chapter: 46
@@ -10,7 +10,7 @@ chapter: 46
 
 # Introdução
 
-Depois de nos contar que Yaakov decidiu ir ao encontro de Yossef, a Torá nos surpreende com uma parada no caminho para o Egito. Ao chegar a Beer Sheva, Yaakov interrompe a viagem.
+Depois de nos contar que Yaakov decidiu ir ao encontro de Yossef, a Torá nos surpreende com uma pausa. A caminho do Egito, Yaakov se detém em Beer Sheva.
 
 Yossef havia pedido ao pai que se apressasse, pois já se haviam passado dois anos de fome e ainda restavam outros cinco. As carroças estavam à porta, as provisões para a viagem já haviam chegado e, em Goshen, havia lugar para toda a família. Yaakov, que até pouco tempo antes julgava que jamais voltaria a ver o rosto do filho, poderia enfim abraçá-lo.
 
@@ -149,11 +149,11 @@ Por meio do *Remez*, acompanharemos as alusões presentes no texto e, no *Derash
 
 Para alguns nomes, encontraremos interpretações tradicionais detalhadas, enquanto, em outros casos, as perguntas de ordem espiritual surgirão ao observarmos a posição de alguém na família, notarmos uma ausência na lista ou compararmos o relato com outra passagem. Sempre que não indicarmos um comentário direto sobre a passagem, a aplicação ao trabalho interior deverá ser entendida como uma proposta de reflexão.
 
-<!-----
+---
 
-# 3. Análise cabalística dos versículos
+# Análise Cabalística dos Versículos
 
-## Parte I — A noite de Beer Sheva e a promessa de acompanhamento
+## Parte I - A noite de Beer Sheva e a promessa de acompanhamento
 
 ### Bereshit 46:1 — Por que Israel oferece sacrifícios ao Deus de Yitzchak?
 
@@ -175,7 +175,7 @@ Em Beer Sheva, Avraham e Avimelech trataram da propriedade de um poço e estabel
 
 O leitor pode reconhecer na visita de Yaakov uma sequência familiar. O lugar, a noite, a orientação para que não tema e a promessa de multiplicação estiveram antes na história de Yitzchak. A orientação concreta que virá agora será diferente.
 
-Até a forma *Beêra Shava* chama a atenção de Rashi. A letra Hei no fim do primeiro termo indica o movimento em direção ao lugar. A narrativa ainda está em deslocamento quando nos apresenta a parada. Beer Sheva é parte do caminho para o Egito.
+Até a forma *Beêra Shava* chama a atenção de Rashi. A letra Hei no fim do primeiro termo indica movimento em direção a um lugar. Assim, mesmo ao narrar a parada, a Torá conserva na expressão a ideia de movimento. Beer Sheva faz parte do caminho para o Egito.
 
 #### Por que a Torá não menciona Avraham?
 
@@ -185,7 +185,7 @@ O [Ramban sobre Bereshit 46:1](https://www.sefaria.org/Ramban_on_Genesis.46?no_a
 
 Ramban também se detém em *zevachim*, sacrifícios. Diferencia-os das ofertas inteiramente elevadas sobre o altar e aproxima a expressão das ofertas de paz. O tipo de linguagem sacrificial importa quando se investiga o desejo de entrar em paz em uma situação que desperta temor.
 
-Rashi acompanha a ordem da honra. Ramban escuta a inquietação de quem reconhece o começo de um exílio. O Zohar acrescentará uma pergunta talvez inesperada. Que relação existe entre o lado do temor e o despertar do amor?
+Enquanto Rashi examina a quem Yaakov deve honrar em primeiro lugar, Ramban escuta a inquietação de quem reconhece o começo de um exílio. O Zohar acrescentará uma pergunta talvez inesperada. Que relação existe entre o lado do temor e o despertar do amor?
 
 #### Sod — O amor que procede da esquerda
 
@@ -203,7 +203,7 @@ Em Beer Sheva, Yaakov não procura simplesmente livrar-se da inquietação. Ele 
 
 > וַיֹּאמֶר אֱלֹהִים לְיִשְׂרָאֵל בְּמַרְאֹת הַלַּיְלָה וַיֹּאמֶר יַעֲקֹב יַעֲקֹב וַיֹּאמֶר הִנֵּנִי׃
 
-Elohim fala a Israel em visões noturnas. Chama duas vezes o nome Yaakov. Ele responde *hineni*, aqui estou.
+Nas visões da noite, Elohim fala a Israel e o chama duas vezes pelo nome de Yaakov. Ele responde *hineni*, “aqui estou”.
 
 #### Quem escuta e quem é chamado?
 
@@ -217,7 +217,7 @@ Podemos contemplar aqui uma inclusão. O chamado alcança também aquele que tem
 
 #### Por que repetir o nome?
 
-Em 22:11, Avraham é chamado duas vezes e responde *hineni*. Em Shemot 3:4, Moshê também ouvirá seu nome repetido e dará a mesma resposta. Os momentos são distintos. Um pai será interrompido diante do filho, outro pai receberá permissão para descer, e um pastor será chamado para fazer subir os descendentes daquele que desceu.
+Em Bereshit 22:11, Avraham ouve seu nome duas vezes e responde *hineni*. Em Shemot 3:4, Moshê ouvirá o mesmo chamado duplo e dará a mesma resposta. As três cenas iluminam momentos distintos. Um pai é detido antes de sacrificar o filho, outro recebe a promessa de que será acompanhado na descida ao Egito e um pastor será chamado para fazer subir os descendentes daquele que desceu.
 
 Rashi lê a repetição como expressão de carinho. O que isso acrescenta à cena? A orientação para não temer será recebida depois de o destinatário ter sido reconhecido pessoalmente. A primeira palavra que Yaakov ouve na noite é o próprio nome.
 
@@ -282,7 +282,7 @@ A promessa reúne três movimentos. Elohim descerá com Yaakov, o fará subir e 
 
 *Anochi ered imchá* e *veAnochi a’alchá*. O sujeito é reafirmado no início das duas ações. A descida não é entregue a uma potência independente da que conduzirá a subida.
 
-Há também uma diferença entre os verbos. Na descida, aquele que fala se faz companheiro de viagem. Na subida, apresenta-se como aquele que fará Yaakov subir. A primeira formulação responde à solidão do percurso. A segunda responde à pergunta sobre quem poderá tirá-lo de lá.
+A escolha dos verbos também merece atenção. Na descida, quem fala se apresenta como companheiro de viagem e, na subida, assume a responsabilidade de fazer Yaakov subir. A primeira promessa responde à solidão do percurso, enquanto a segunda esclarece quem poderá tirá-lo de lá.
 
 Quando alguém teme perder-se em uma condição que não sabe se conseguirá superar, receber a garantia de companhia tem valor próprio. Não precisa aguardar o fim da dificuldade para começar a experimentá-la.
 
@@ -290,7 +290,7 @@ Quando alguém teme perder-se em uma condição que não sabe se conseguirá sup
 
 A expressão *gam aló* reforça a subida. Rashi a relaciona à promessa de que Yaakov será sepultado na Terra de Israel. Em 47:29–31 ele pedirá a Yossef que não o sepulte no Egito. Em 50:13, os filhos o levarão à caverna de Machpelá.
 
-O leitor que acompanha a promessa nacional do versículo anterior ouve também o futuro da descendência. Em Shemot 3:8, a linguagem de descer para livrar e fazer subir reaparece quando Moshê é chamado. O pai volta levado pelos filhos. O povo sairá muitas gerações depois.
+À luz da promessa de uma grande nação no versículo anterior, podemos ouvir também uma referência ao futuro dos descendentes de Yaakov. Quando Moshê é chamado, em Shemot 3:8, reaparecem os verbos que descrevem a descida do Criador para libertar o povo e fazê-lo subir. Os filhos levarão o pai de volta a Canaã, mas o povo só sairá do Egito muitas gerações depois.
 
 A intensidade da construção hebraica abre espaço à reflexão sobre os dois horizontes. Convém distingui-los. O comentário de Rashi responde ao destino pessoal de Yaakov. A comparação com Shemot permite observar a continuidade das palavras no destino coletivo.
 
@@ -310,11 +310,11 @@ O gesto de fechar os olhos do pai no momento da morte pressupõe algo que Yaakov
 
 Durante anos, o pai teve de imaginar a morte do filho a partir de uma veste. Agora recebe a promessa de que o próprio filho estará junto dele ao fim de sua vida. A ordem natural das gerações, que parecia ter sido rompida, volta a ser possível.
 
-Há um percurso dos olhos entre os dois capítulos. Em 45:27, Yaakov viu as carroças. Em 45:28, desejou ver o filho. Em 46:4, ouve falar do dia em que os olhos se fecharão. Em 46:30, dirá que viu o rosto de Yossef.
+O olhar de Yaakov liga os dois capítulos. Em 45:27, ele vê as carroças e, em 45:28, expressa o desejo de ver o filho. Agora, em 46:4, ouve falar do dia em que seus olhos se fecharão. Quando voltarmos a ouvi-lo em 46:30, ele dirá que viu o rosto de Yossef.
 
 A visão noturna chega ao seu ponto de maior intimidade em um gesto de cuidado que um filho pode oferecer a um pai. A mesma frase que abraça a história de um povo alcança as pálpebras de um homem.
 
-## Parte II — Os filhos levam aquele que os conduz
+## Parte II - Os filhos levam aquele que os conduz
 
 ### Bereshit 46:5 — As carroças de Yossef ou as carroças de Faraó?
 
@@ -328,13 +328,13 @@ Yaakov se levanta de Beer Sheva. Os filhos de Israel transportam seu pai, as cri
 
 A primeira ação pertence ao patriarca. A segunda depende dos filhos. O homem que se levanta para obedecer à orientação recebida é o mesmo que precisa aceitar um lugar entre os passageiros.
 
-No fim do capítulo 45, coube a Yaakov dizer que iria. Os filhos podiam apresentar evidências e trazer os meios da viagem. Não podiam pronunciar aquela decisão em seu lugar. Agora, tendo decidido, ele lhes confia a execução.
+No fim do capítulo 45, coube a Yaakov dizer que iria. Os filhos podiam apresentar provas e providenciar os meios para a viagem, mas só o pai podia tomar a decisão. Agora que decidiu partir, Yaakov se deixa conduzir pelos filhos.
 
 Existe uma forma de respeito que oferece ao outro a decisão e, depois de ouvir sua resposta, assume o trabalho de tornar a decisão praticável. Os dois verbos do começo deste versículo guardam essas duas dignidades.
 
 #### A mesma dádiva pode ter dois remetentes?
 
-Em 45:19, Faraó autorizou as carroças. Em 45:21, Yossef as entregou conforme a ordem recebida. Quando Yaakov levantou os olhos, viu as carroças que Yossef enviara (45:27). Agora a Torá atribui o envio a Faraó.
+Faraó autorizou o envio das carroças em 45:19, e Yossef as entregou aos irmãos em cumprimento da ordem recebida (45:21). Quando Yaakov ergueu os olhos, viu as carroças que Yossef enviara (45:27). Por que a Torá atribui agora o envio a Faraó?
 
 No sentido contextual, basta acompanhar as etapas da decisão. Para a corte, trata-se de um recurso autorizado pelo rei. Para o pai, trata-se da iniciativa do filho que deseja tê-lo por perto.
 
@@ -348,7 +348,7 @@ A primeira resposta do §121 remete às seis carroças cobertas oferecidas pelos
 
 A explicação desenvolve o princípio de **Hitkalelut** (התכללות), inclusão recíproca. Consideradas segundo suas funções principais, temos seis Sefirot, de Chessed a Yesod. Quando examinamos a estrutura interna de cada uma nas dez Sefirot que inclui, seis vezes dez resulta em sessenta.
 
-Para compreender a inclusão, tomemos Chessed. Há bondade no próprio desejo de dar. Há Gevurá dentro da bondade quando o doador conhece a medida que preserva o beneficiário. Há Yesod dentro da bondade quando o bem encontra o meio de alcançar a pessoa certa. Continuamos examinando um ato de Chessed, mas já podemos discernir funções internas que o tornam realizável.
+Para compreender o que significa a inclusão de uma Sefirá em outra, tomemos como exemplo Chessed. A bondade já se manifesta no desejo de dar. Quando quem dá reconhece a medida que protege quem recebe, podemos discernir Gevurá em Chessed. Quando encontra o meio de fazer o bem chegar à pessoa certa, percebemos Yesod em Chessed. Continuamos a examinar um único ato de bondade, mas já distinguimos as forças que permitem realizá-lo.
 
 Por outro lado, também é possível investigar Chessed dentro de Gevurá. Ao estabelecer um limite, alguém pode fazê-lo visando preservar uma vida. A função predominante é o limite. A bondade participa da finalidade daquele limite. A ordem dos termos muda a pergunta que fazemos.
 
@@ -412,7 +412,7 @@ No trabalho de transmissão, essa diferença é decisiva. Aquilo que o avô pode
 
 Diná é nomeada no versículo 15. Sêrach, filha de Asher, é nomeada no 17. Rashi, ao explicar as netas, acrescenta Yocheved, filha de Levi, cuja entrada na contagem será examinada no versículo 15.
 
-O plural das categorias é mais amplo que o conjunto de nomes explicitados. Em 45:19, as mulheres precisaram de lugar nas carroças. Em 46:26, as esposas dos filhos são excluídas daquele total específico. O relato já deixou claro que a comunidade viajante é maior do que a relação genealógica que será apresentada.
+As categorias mencionadas no plural abrangem mais pessoas do que a lista identifica pelo nome. Em 45:19, as mulheres precisavam de lugar nas carroças, embora, como veremos em 46:26, as esposas dos filhos fiquem de fora daquela contagem específica. Já sabemos, portanto, que a caravana é maior do que a genealogia poderia sugerir.
 
 Precisamos conservar essa distinção para estudar o número setenta. A lista escolhe um critério de pertencimento à linha de descendência. Não oferece o número de assentos ocupados na viagem.
 
@@ -424,7 +424,7 @@ No versículo 5, os filhos carregaram o pai. No 7, *hevi itó*, ele trouxe consi
 
 A reciprocidade que a Torá mostrou em três versículos ajudará a compreender o sentido de uma só *Nefesh* composta de tantas vidas.
 
-## Parte III — A casa de Leá e a pessoa que falta na conta
+## Parte III - A casa de Leá e a pessoa que falta na conta
 
 ### Bereshit 46:8 — Estes são os nomes dos filhos de Israel
 
@@ -434,9 +434,9 @@ A reciprocidade que a Torá mostrou em três versículos ajudará a compreender 
 
 #### Por que uma nova abertura no meio da viagem?
 
-O versículo 6 já havia dito que chegaram ao Egito. O versículo 8 os apresenta como aqueles que estão vindo. Rashi chama a atenção para o tempo de *habaím*, os que vêm. O narrador nos coloca no momento de sua entrada.
+O versículo 6 já havia narrado a chegada da família ao Egito. Por que o versículo 8 volta a apresentar os membros da família como viajantes a caminho do país? Rashi chama a atenção para o tempo indicado por *habaím*, “os que vêm”. O narrador nos coloca no instante em que eles entram.
 
-A diferença pode ser sentida se imaginarmos duas maneiras de receber uma família numerosa. Alguém anuncia que todos chegaram. Depois, permanecendo junto à porta, chama cada um pelo nome à medida que passa. A segunda experiência revela aquilo que a notícia coletiva não permitia ver.
+Imaginemos que alguém nos anuncie a chegada de uma família numerosa. Agora imaginemos que essa mesma pessoa permaneça junto à porta e chame cada um pelo nome à medida que entra. O que passamos a perceber quando ouvimos os nomes que a palavra “todos” reuniu?
 
 A expressão com que se abre a lista reaparecerá quase inteira em Shemot 1:1. Ali, depois de repetir os nomes, o livro registrará a morte de Yossef, dos irmãos e de toda aquela geração. O povo que se multiplicará no Egito é apresentado ao leitor duas vezes a partir das pessoas que chegaram.
 
@@ -448,7 +448,7 @@ Para [Ibn Ezra sobre 46:27](https://www.sefaria.org/Ibn_Ezra_on_Genesis.46.27.1)
 
 #### Reuven ainda é o primogênito
 
-A liderança da viagem não respeita uma ordem simples de nascimento. Yossef governa o Egito. Yehudá assumiu a garantia por Binyamin e será enviado adiante. A oração de 49:3–4 ainda confrontará Reuven com a instabilidade que comprometeu sua precedência. Mesmo assim, ele abre a lista como *bechor Yaakov*.
+A ordem de nascimento, por si só, não determina quem conduz a família. Yossef governa o Egito, enquanto Yehudá, que se responsabilizou por Binyamin, será enviado à frente dos demais. Em 49:3–4, Yaakov ainda confrontará Reuven com a instabilidade que comprometeu sua precedência. Mesmo assim, é Reuven quem abre a lista como *bechor Yaakov*, “primogênito de Yaakov”.
 
 Uma genealogia precisa conservar a verdade de como cada um entrou na família. O fato de outra pessoa assumir uma função de liderança não permite reescrever o nascimento do primeiro filho de Leá. A Torá distingue origem, responsabilidade adquirida e exercício de autoridade.
 
@@ -498,7 +498,7 @@ Uma leitura responsável não deduz da violência sofrida por Diná uma culpa ou
 
 #### A memória de Shimon no Egito
 
-Em 42:24, Shimon fora separado dos demais e preso diante de seus olhos. A primeira caravana regressou a Canaã sem ele. Agora é possível contar Shimon junto de seus seis filhos. A restauração da casa se torna perceptível também nos nomes cuja ausência já poderíamos ter aprendido a esperar.
+Em 42:24, Shimon foi separado dos irmãos e preso diante deles, de modo que a primeira caravana regressou a Canaã sem ele. Agora podemos contá-lo ao lado de seus seis filhos. Às vezes, percebemos que a família voltou a se reunir ao ouvir um nome cuja ausência já nos habituáramos a esperar.
 
 ### Bereshit 46:11 — Levi, Guershon, Kehat e Merari
 
@@ -534,7 +534,7 @@ Por ora, registremos quatro pessoas explicitamente nomeadas nesta linha, Levi e 
 
 > וּבְנֵי יְהוּדָה עֵר וְאוֹנָן וְשֵׁלָה וָפֶרֶץ וָזָרַח וַיָּמָת עֵר וְאוֹנָן בְּאֶרֶץ כְּנַעַן וַיִּהְיוּ בְנֵי־פֶרֶץ חֶצְרֹן וְחָמוּל׃
 
-A Torá enumera Er, Onan, Shelá, Peretz e Zerach. Informa que Er e Onan morreram em Canaã. Em seguida, menciona Chetzron e Chamul, filhos de Peretz.
+Ao enumerar Er, Onan, Shelá, Peretz e Zerach, a Torá informa que Er e Onan morreram em Canaã. Em seguida, menciona Chetzron e Chamul, filhos de Peretz.
 
 #### Por que nomear quem não veio?
 
@@ -550,13 +550,13 @@ O nome de Tamar não aparece em 46:12. Os nomes de Peretz e Zerach, porém, obri
 
 Yehudá teve a possibilidade de negar. Ao reconhecer que Tamar tinha razão diante dele, abriu um caminho para que a vida dos dois filhos fosse preservada. Mais tarde, no Egito, empregaria a própria voz para defender Binyamin.
 
-Existe uma continuidade entre esses episódios. Em um, ele precisa reconhecer sua parte no sofrimento de alguém que estava sob sua responsabilidade. No outro, dispõe-se a sofrer para que o pai não perca mais um filho. Agora a genealogia mostra que a possibilidade de reconhecer a verdade já traz consigo uma posteridade.
+Nos dois episódios, Yehudá se vê diante do sofrimento de alguém por quem é responsável. No primeiro, precisa reconhecer a própria participação nesse sofrimento. No segundo, dispõe-se a sofrer para que o pai não perca mais um filho. Agora, ao lermos os nomes dos descendentes de Yehudá, vemos até onde chegaram as consequências daquele primeiro reconhecimento.
 
 #### Por que os filhos de Peretz entram na mesma linha?
 
 A lista já chegou à geração dos bisnetos de Yaakov. Peretz está vivo e também são contados os filhos dele. A expressão filhos de Leá, que encerrará o grupo, precisa ser suficientemente ampla para incluir pessoas que ela não deu à luz pessoalmente.
 
-Façamos a conta. Yehudá, Shelá, Peretz e Zerach somam quatro. Chetzron e Chamul elevam a seis. Er e Onan foram lembrados e não entram nesse subtotal.
+Yehudá, Shelá, Peretz e Zerach somam quatro pessoas. Com Chetzron e Chamul, chegamos a seis. A Torá conserva os nomes de Er e Onan na memória da família, embora ambos fiquem fora desse subtotal.
 
 A correspondência entre duas mortes e dois nascimentos pode chamar a atenção do leitor. A igualdade numérica, sozinha, nada prova sobre a identidade das almas. O ensinamento de *Gilgul*, transmigração das almas, exige uma fonte específica para qualquer identificação. Aqui a Torá nos permite afirmar que a linhagem continua sem apagar a memória das perdas.
 
@@ -592,7 +592,7 @@ Sered, Elon e Yachleel são os três filhos de Zevulun. Ao lado dele, formam um 
 
 Aqui Yissachar vem antes de Zevulun, conforme a sequência dos nascimentos em 30:18–20. Em Devarim 33:18, a alegria de Zevulun em suas saídas precede a de Yissachar nas tendas. Rashi explica a precedência pela contribuição de Zevulun para a Torá estudada por Yissachar.
 
-A ordem de nascimento não mudou. O que muda é o ponto a partir do qual se reconhece a origem de uma ação. Quando perguntamos quem nasceu primeiro, a resposta é Yissachar. Quando perguntamos o que tornou possível a dedicação ao estudo na leitura desses sábios, precisamos começar pela saída de Zevulun.
+A ordem de nascimento permanece a mesma, mas a resposta depende da pergunta que fazemos. Se perguntarmos quem nasceu primeiro, a resposta será Yissachar. Se quisermos saber o que tornou possível sua dedicação ao estudo, na leitura desses sábios teremos de começar pela saída de Zevulun.
 
 #### O trabalho invisível dentro do que se torna visível
 
@@ -633,7 +633,7 @@ O vínculo com o pai é explicitado no ponto em que os filhos e as filhas são c
 | Diná | A filha de Yaakov e Leá | 1 |
 | **Total dos descendentes vivos nomeados** | | **32** |
 
-A diferença permanece mesmo depois de incluir Diná e os bisnetos. A Torá informa trinta e três. Os sábios não passam por cima da dificuldade. Fazem dela uma pergunta sobre o instante em que alguém começa a pertencer à casa que chegou.
+Mesmo depois de incluirmos Diná e os bisnetos, contamos trinta e duas pessoas, enquanto a Torá declara trinta e três. A diferença de uma pessoa leva os sábios a investigar em que momento alguém passa a integrar a casa que chegou ao Egito.
 
 #### Yocheved nasce entre as muralhas
 
@@ -651,7 +651,7 @@ Ibn Ezra inclui o próprio Yaakov no cômputo global. Nessa leitura, o nome que 
 
 As duas propostas respondem de maneiras distintas à mesma dificuldade. Se acrescentássemos ao mesmo total Yaakov e Yocheved, obteríamos uma pessoa a mais. Conservaremos separadas as contas até 46:27.
 
-## Parte IV — Zilpá e a memória que atravessa o exílio
+## Parte IV - Zilpá e a memória que atravessa o exílio
 
 ### Bereshit 46:16 — Gad e seus sete filhos
 
@@ -685,15 +685,15 @@ Asher tem quatro filhos aqui enumerados, Yimná, Yishvá, Yishvi e Beriá. A Tor
 
 A expressão *veSêrach achotam*, e Sêrach, irmã deles, suspende por um instante o movimento de pai para filho. Precisamos olhar para o lado, para a relação entre pessoas da mesma geração.
 
-Diná foi nomeada como filha de Yaakov. Sêrach é apresentada por seu vínculo com os irmãos. Em Bamidbar 26:46, a mesma mulher será lembrada como filha de Asher. No primeiro texto, vemos onde está dentro da fraternidade. No segundo, quem é seu pai.
+Enquanto a Torá nomeia Diná como filha de Yaakov, apresenta Sêrach por sua relação com os irmãos. Em Bamidbar 26:46, voltaremos a encontrá-la, dessa vez como filha de Asher. A mesma mulher aparece em duas relações familiares, primeiro como irmã e depois como filha.
 
-A linha tem oito pessoas quando incluímos Asher. O pai, seus quatro filhos e a filha somam seis. Os dois filhos de Beriá completam oito. Chever e Malkiel, assim como os filhos de Peretz, pertencem à geração dos bisnetos de Yaakov.
+Asher, seus quatro filhos e sua filha somam seis pessoas. Com Chever e Malkiel, os dois filhos de Beriá, chegamos a oito. Assim como os filhos de Peretz, os dois pertencem à geração dos bisnetos de Yaakov.
 
 #### Quem saberá encontrar Yossef quando chegar o momento de partir?
 
 A tradição de [Sotá 13a](https://www.sefaria.org/Sotah.13a.13?lang=bi&with=all) coloca Sêrach diante de Moshê na hora da saída do Egito. Ele procura os restos de Yossef para cumprir o juramento feito aos filhos de Israel. Sêrach sabe onde os egípcios depositaram o caixão, no Nilo.
 
-Escutemos a inversão que se produz entre os dois extremos da história. Na entrada, todos sabem onde encontrar Yossef. Ele tem autoridade sobre a terra e dirige a distribuição de alimento. Quando Israel se prepara para sair, seu paradeiro precisa ser procurado. A mulher que ocupava duas palavras em nossa lista guarda a informação de que Moshê precisa.
+Quando a família entra no Egito, todos sabem onde encontrar Yossef, que governa a terra e dirige a distribuição de alimento. Quando Israel se prepara para sair, é preciso descobrir onde estão seus restos mortais. Segundo essa tradição, é Sêrach, a mulher a quem a lista dedica apenas duas palavras, quem guarda a informação de que Moshê precisa.
 
 A abertura de Shemot conta que se levantou um rei que não conhecia Yossef. A tradição de Sêrach apresenta a resistência da memória familiar ao esquecimento da corte. A autoridade pública pode deixar de reconhecer uma pessoa. Uma testemunha pode conservar o caminho até ela.
 
@@ -715,9 +715,9 @@ O texto recorda que Lavan deu Zilpá a Leá, sua filha, e atribui a Zilpá dezes
 
 A expressão nos leva à casa em que Yaakov trabalhou e onde Leá recebeu Zilpá como serva (29:24). Naquele momento, Lavan era o sujeito que dava, Leá era a destinatária e Zilpá aparecia na condição de quem era dada.
 
-Agora o versículo começa identificando os filhos de Zilpá. Volta à condição social em que ela entrou na história e termina reconhecendo a descendência que veio por meio dela. O leitor sabe que a relação de poder existia. Sabe também que nenhum cômputo da casa inteira poderá ser feito se sua linhagem deixar de ser reconhecida.
+O versículo começa por identificar os filhos de Zilpá, recorda a condição social em que ela entrou na história e termina por reconhecer toda a sua descendência. A relação de poder permanece visível no relato, assim como o fato de que, sem a linhagem de Zilpá, a contagem da casa inteira ficaria incompleta.
 
-Há uma mudança semelhante na escala da maternidade. Zilpá deu à luz Gad e Asher. A Torá lhe atribui dezesseis pessoas quando acompanha tudo o que veio deles. A fecundidade de uma vida é contemplada além do que ela realizou diretamente.
+Zilpá deu à luz Gad e Asher, mas a Torá lhe atribui dezesseis pessoas ao incluir os descendentes de ambos. A mudança de escala nos convida a contemplar a fecundidade de uma vida para além do que a própria pessoa realizou.
 
 #### Duas casas de oito, com composições diferentes
 
@@ -727,7 +727,7 @@ Gad mais sete filhos formam oito. Asher mais quatro filhos, uma filha e dois net
 
 O conjunto agora soma quarenta e nove pelo critério dos subtotais declarados, trinta e três e dezesseis. Faltam as casas de Rachel e Bilhá.
 
-## Parte V — Rachel, Bilhá e os filhos que já estavam no Egito
+## Parte V - Rachel, Bilhá e os filhos que já estavam no Egito
 
 ### Bereshit 46:19 — Rachel, esposa de Yaakov
 
@@ -777,7 +777,7 @@ Quem trabalha com a transmissão de uma tradição pode reconhecer uma pergunta 
 
 Em 41:51–52, Yossef explicou os nomes dos filhos. Menashê guardava a memória do alívio em relação à fadiga e à casa paterna. Efraim exprimia a fecundidade alcançada na terra de sua aflição.
 
-Há um paradoxo no primeiro nome. Cada vez que Yossef o explica, precisa recordar justamente aquilo que diz ter conseguido esquecer. O nascimento do filho lhe permitiu viver no presente sem que a dor antiga ocupasse todo o espaço. A chegada do pai mostrará quanto da relação ainda permanecia vivo.
+O primeiro nome encerra um paradoxo. Para explicar por que chamou o filho de Menashê, Yossef precisa recordar justamente aquilo que diz ter conseguido esquecer. O nascimento do menino lhe permitiu viver o presente sem que a antiga dor ocupasse todo o espaço. A chegada de Yaakov mostrará quanto do vínculo entre pai e filho permanecia vivo.
 
 O segundo nome conserva dois fatos na mesma frase. O Egito tornou-se terra de fecundidade e continuou sendo chamado terra de aflição. É difícil encontrar uma preparação mais precisa para a história coletiva que começa neste capítulo.
 
@@ -793,7 +793,7 @@ A defesa de Yehudá insiste na juventude e vulnerabilidade de Binyamin diante do
 
 A proximidade dos relatos corrige uma imagem que poderíamos ter formado. Ser o filho mais novo, o irmão que o pai não consegue deixar partir, não impede Binyamin de ter pessoas que dependem dele.
 
-Se a taça o tivesse retido no Egito, o sofrimento alcançaria duas direções. O pai perderia o filho e os filhos perderiam a presença do pai. O discurso de Yehudá nos fez sentir a primeira perda. A genealogia torna possível imaginar a segunda.
+Se Binyamin tivesse ficado retido no Egito por causa da taça, Yaakov teria perdido a companhia do filho, e os filhos de Binyamin teriam crescido longe do pai. O discurso de Yehudá nos fez sentir a primeira perda, enquanto a genealogia nos permite imaginar a segunda.
 
 #### Derash — Uma conversa que a Torá não registrou na refeição
 
@@ -840,7 +840,7 @@ A Torá encerra a relação da descendência de Rachel com quatorze pessoas.
 
 #### Dois ramos de tamanhos diferentes
 
-O ramo de Yossef inclui três pessoas, ele e os dois filhos. O ramo de Binyamin inclui onze, ele e os dez filhos. Somados, são quatorze. Apenas estes últimos onze precisam tomar parte na viagem de Canaã.
+Yossef e seus dois filhos somam três pessoas, enquanto Binyamin e seus dez filhos somam onze. Dos quatorze descendentes de Rachel, apenas os onze do ramo de Binyamin precisam fazer a viagem de Canaã ao Egito.
 
 Esse detalhe resolve antecipadamente uma parte da diferença entre 66 e 70. Os três membros da casa de Yossef já pertencem ao subtotal de Rachel. Ao somar os quatro subtotais maternos, não devemos acrescentá-los outra vez.
 
@@ -856,7 +856,7 @@ O outro ramo, o de Binyamin, desenvolve-se na abundância de nomes. O leitor que
 
 > וּבְנֵי־דָן חֻשִׁים׃
 
-*Uvnei Dan Chushim*. Três palavras hebraicas. Uma expressão no plural, um pai e um único nome de filho.
+Em apenas três palavras, *uvnei Dan Chushim*, “e os filhos de Dan, Chushim”, encontramos uma expressão no plural e o nome de um único filho.
 
 #### O que os sábios fazem com o plural?
 
@@ -868,7 +868,7 @@ A riqueza dessa discussão está em que o primeiro versículo sugerido não prec
 
 #### Quanto vale uma linha de três palavras?
 
-Na conta da casa de Bilhá, Dan e Chushim somam dois. O leitor acaba de percorrer dez nomes de Binyamin. A linha de Dan parece pequena. Em Bamidbar 26:42–43, porém, a família danita de Shucham reúne uma tribo numerosa.
+Na contagem da casa de Bilhá, Dan e Chushim somam duas pessoas. Depois dos dez nomes dos filhos de Binyamin, o ramo de Dan pode parecer pequeno. Em Bamidbar 26:42–43, porém, a família de Shucham já constitui uma tribo numerosa.
 
 A quantidade inicial de ramos não determina a extensão posterior da descendência. O filho que ocupa uma única palavra participa da promessa de uma grande nação tanto quanto os dez que acabamos de conhecer.
 
@@ -898,11 +898,11 @@ O encontro com uma palavra familiar pode ser o começo de uma pergunta. Para atr
 
 > אֵלֶּה בְּנֵי בִלְהָה אֲשֶׁר־נָתַן לָבָן לְרָחֵל בִּתּוֹ וַתֵּלֶד אֶת־אֵלֶּה לְיַעֲקֹב כָּל־נֶפֶשׁ שִׁבְעָה׃
 
-A Torá recorda que Lavan deu Bilhá a Rachel e declara o total de sete pessoas. Dan e Chushim somam dois. Naftali e seus quatro filhos somam cinco.
+A Torá recorda que Lavan deu Bilhá a Rachel e declara um total de sete pessoas. Dan e Chushim somam duas, às quais se juntam Naftali e seus quatro filhos.
 
 #### Bilhá e Zilpá fecham duas metades
 
-A fórmula sobre Bilhá retoma a de Zilpá em 46:18. Leá é seguida pela mulher que Lavan lhe deu. Rachel é seguida pela mulher que recebeu de seu pai. A divisão preserva os vínculos da casa de origem ao mesmo tempo que confere a cada mãe seu próprio subtotal.
+A fórmula usada para Bilhá retoma a de Zilpá em 46:18. Depois de Leá, aparece a mulher que Lavan lhe deu, e o mesmo acontece com Rachel. A divisão preserva os vínculos da casa de origem e, ao mesmo tempo, reserva a cada mãe um subtotal próprio.
 
 É possível perceber agora uma segunda maneira de agrupar os números.
 
@@ -920,7 +920,7 @@ Em Bereshit 30, os nascimentos foram narrados no ambiente de uma disputa por fec
 
 Há uma forma de unidade que só se alcança quando se pode agradecer pelo fruto de alguém cujo crescimento um dia foi sentido como ameaça. A genealogia não conta tudo o que as mães sentiram. Ela mostra ao leitor algo que aquelas mulheres ainda não podiam ver enquanto disputavam seu lugar. A história que levará o nome de Israel precisará de todas elas.
 
-## Parte VI — Sessenta e seis viajantes, setenta almas e uma casa
+## Parte VI - Sessenta e seis viajantes, setenta almas e uma casa
 
 ### Bereshit 46:26 — Quem entrou na contagem dos sessenta e seis?
 
@@ -940,9 +940,9 @@ Até o versículo 25, a pergunta era a que casa cada pessoa pertencia. Para resp
 | Bilhá | Dan e Naftali com os respectivos filhos | 7 |
 | **Total** | **32 + 16 + 11 + 7** | **66** |
 
-Yaakov está na viagem, mas não procede de si mesmo. Yossef descende dele, mas não vem com a caravana. Os dois filhos de Yossef nasceram no Egito. Na leitura de Rashi, Yocheved só poderá ser contada como nascida na chegada.
+Yaakov viaja com a família, mas a conta abrange apenas os seus descendentes. Yossef já estava no Egito, onde nasceram seus dois filhos, e por isso os três ficam fora do grupo que partiu com o patriarca. Na leitura de Rashi, Yocheved nasce justamente na entrada do Egito.
 
-É possível, portanto, conferir o sessenta e seis sem precisar decidir antecipadamente entre as duas interpretações da pessoa que completa setenta.
+Podemos, assim, conferir o total de sessenta e seis sem decidir de antemão qual das duas interpretações seguiremos ao identificar quem completa o grupo de setenta.
 
 #### Uma palavra, duas posições do acento
 
@@ -975,7 +975,7 @@ O versículo menciona os dois filhos nascidos a Yossef no Egito e conclui que to
 
 #### Onde estão as quatro pessoas entre 66 e 70?
 
-A frase inicial fala de dois. A diferença é de quatro. O leitor precisa retornar ao começo da lista e à informação de que Yossef já estava no país.
+O versículo começa por mencionar os dois filhos de Yossef, mas, de sessenta e seis para setenta, a diferença é de quatro pessoas. Para saber quem mais entra na conta, precisamos voltar ao início da lista e lembrar que o próprio Yossef já estava no Egito.
 
 | Etapa | Rashi e a tradição de Bava Batra | Ibn Ezra |
 | --- | ---: | ---: |
@@ -986,7 +986,7 @@ A frase inicial fala de dois. A diferença é de quatro. O leitor precisa retorn
 | Yaakov, nomeado no início da relação | — | +1 |
 | **Total da casa** | **70** | **70** |
 
-O travessão na coluna de cada leitura significa apenas que ela não é a unidade adicional naquela explicação. As duas contas não divergem sobre a presença física de Yaakov no Egito.
+Nas duas leituras, somamos Yossef, Menashê e Efraim aos sessenta e seis e chegamos a sessenta e nove. O travessão indica quem fica fora da contagem em cada interpretação. Para Rashi, Yocheved completa o total de setenta. Para Ibn Ezra, é o próprio Yaakov. A divergência diz respeito ao critério da contagem, pois ambos reconhecem que Yaakov entrou no Egito.
 
 [Ibn Ezra](https://www.sefaria.org/Ibn_Ezra_on_Genesis.46.27.1) enfrenta uma objeção à sua própria leitura. Shemot 1:5 associa as setenta pessoas aos que procederam de Yaakov. Como incluir nessa expressão o próprio patriarca?
 
@@ -1002,9 +1002,9 @@ No comentário a 46:26, Rashi traz Vayikrá Rabbá 4:6 e compara a linguagem da 
 
 A comparação é uma leitura espiritual de uma escolha de linguagem. O singular coletivo também funciona no hebraico como maneira de contar pessoas. A contribuição do Midrash é perguntar a que unidade de direção pode corresponder essa unidade de expressão.
 
-Voltemos à história que acabamos de ler. Nenhuma família poderia parecer menos uniforme. As mães disputaram lugar. Os irmãos fizeram planos contra um deles. Reuven, Yehudá e Yossef responderam de maneiras diferentes ao perigo. A unidade reconhecida pelo Midrash não depende de um passado sem ruptura.
+As mães disputaram seu lugar na família, os irmãos fizeram planos contra um deles e Reuven, Yehudá e Yossef reagiram de maneiras diferentes ao perigo. Como compreender, então, a unidade que o Midrash reconhece numa família marcada por tantas rupturas?
 
-O que começa a reuni-los é uma finalidade que cada um pode servir com o que recebeu. Em um momento, a palavra de Yehudá preservou Binyamin. Em outro, a autoridade de Yossef sustentará toda a casa. Mais adiante, segundo a tradição, a memória de Sêrach ajudará a assegurar que o próprio Yossef não seja deixado para trás.
+O que começa a reuni-los é uma finalidade comum, para a qual cada um contribui com o que recebeu. A palavra de Yehudá protegeu Binyamin, e a autoridade de Yossef servirá ao sustento de toda a casa. Mais adiante, segundo a tradição, a memória de Sêrach ajudará a garantir que o próprio Yossef não seja deixado para trás.
 
 #### Doze e setenta no Zohar
 
@@ -1012,7 +1012,7 @@ No [Zohar, Shemot, §65](https://www.zohar.com/zohar/Shemot/verses/65-66), Rabi 
 
 O [§286 de Shemot](https://www.zohar.com/zohar/Shemot/chapters/38) retorna a 46:27 e amplia a correspondência. Aquilo que acontece a Israel é contemplado em relação à totalidade representada pelas nações. Entramos aqui no universo simbólico da tradição que lê em Bereshit 10 uma distribuição da humanidade em setenta nações.
 
-O doze e o setenta respondem a perguntas diferentes. Doze designa as raízes tribais. Setenta permite ao Zohar contemplar, dentro da casa, uma relação com a multiplicidade humana que a cerca. A família que entrará no país como estrangeira carrega uma imagem da totalidade das nações.
+Os números doze e setenta respondem a perguntas diferentes. O doze designa as raízes tribais, enquanto o setenta permite ao Zohar contemplar, dentro da casa de Yaakov, a multiplicidade humana que a cerca. A família que entra no país como estrangeira carrega uma imagem da totalidade das nações.
 
 Essa leitura é particularmente exigente. Ao se tornar povo, Israel terá de aprender de sua própria experiência de estrangeiro como tratar o estrangeiro que morar entre ele. A memória do Egito encontrará expressão em Shemot 22:20 e Vayikrá 19:33–34.
 
@@ -1046,7 +1046,7 @@ A pergunta que testa a garantia é concreta. Se Yossef deixar de distribuir, que
 
 Ao dizer *Nefesh* depois de pronunciar os nomes, o texto nos oferece uma imagem de responsabilidade em que a unidade exige que se saiba de quem se está cuidando.
 
-## Parte VII — O caminho preparado e o rosto reencontrado
+## Parte VII - O caminho preparado e o rosto reencontrado
 
 ### Bereshit 46:28 — Por que Yehudá precisa chegar primeiro?
 
@@ -1058,7 +1058,7 @@ Yaakov envia Yehudá à frente, até Yossef, para orientar a chegada a Goshen. A
 
 Em 44:34, Yehudá perguntara como poderia subir ao pai sem o rapaz. Sua maior preocupação era a possibilidade de chegar primeiro trazendo outra notícia de perda. Agora o pai lhe confia precisamente a tarefa de se adiantar ao grupo.
 
-Em Bereshit 37, Yaakov enviara Yossef à procura dos irmãos. A viagem terminou com a separação entre o enviado e a casa de quem o enviou. Aqui Yaakov envia um dos irmãos à procura de Yossef. O objetivo será tornar possível que a casa inteira permaneça reunida.
+Em Bereshit 37, Yaakov enviou Yossef à procura dos irmãos, e aquela viagem acabou por separar o filho de sua família. Agora o pai envia um dos irmãos à procura de Yossef para que a família inteira possa permanecer reunida.
 
 É difícil encontrar imagem mais precisa de *Tikun* (תיקון), retificação, do que a transformação dessa incumbência. O mesmo tipo de oportunidade retorna. Um pai confia a um filho o caminho até o irmão. O que aquele que chega primeiro fará com a vantagem de chegar antes?
 
@@ -1068,13 +1068,13 @@ A palavra *lefanav* aparece no envio e reaparece junto a *lehorot*. Yehudá prec
 
 Rashi explica, com o Targum, a necessidade de providenciar o lugar e mostrar como se instalar. O objetivo concreto que ouvimos de Yossef em 45:10 exige trabalho prévio de alguém que conheça as necessidades da família e saiba conversar com o administrador do Egito.
 
-O próprio Yaakov poderia indicar o que a casa precisa. Yossef conhece o que é possível oferecer. Yehudá se desloca entre os dois. O homem que tão bem soube descrever a vida de seu pai diante do governante agora usará esse conhecimento para preparar uma morada.
+Yaakov sabe de que a família precisa, e Yossef conhece os recursos de que dispõe no Egito. Entre os dois viaja Yehudá. O homem que tão bem soube descrever a vida do pai diante do governante usará agora esse conhecimento para preparar uma morada.
 
 #### Antes da casa, uma casa de estudo
 
 Na leitura da Agadá que Rashi transmite a partir de Tanchuma, Vayigash 11, *lehorot* abre também o sentido de ensinar. Yehudá é enviado para estabelecer uma casa de estudo de onde sairá orientação.
 
-Por que preparar o ensino antes de chegar? O alimento já estava armazenado. A profissão já era conhecida. A família podia viver durante algum tempo com o que trouxera. A atenção das primeiras semanas seria facilmente absorvida pelos animais, pelas moradias e pelas exigências da corte.
+Por que preparar o ensino antes mesmo de chegar? O alimento já estava armazenado, todos conheciam o ofício da família e, por algum tempo, seria possível viver com o que haviam trazido. Nas primeiras semanas, porém, o cuidado com os animais, a instalação nas novas moradias e as exigências da corte poderiam facilmente absorver toda a atenção da família.
 
 Ao começar a vida nova, quem decidirá quais perguntas merecem o tempo da casa? Se todas as condições do estudo forem deixadas para depois de tudo o mais estar resolvido, o Egito poderá estabelecer sozinho a ordem das prioridades.
 
@@ -1106,7 +1106,7 @@ Yossef emprega o veículo que assinala sua posição no Egito para diminuir a di
 
 *Vayáal likrat Yisrael aviv*, subiu ao encontro de Israel, seu pai. Até aqui acompanhamos a descida da caravana. Pela primeira vez o olhar se desloca para quem vem recebê-la.
 
-No movimento do pai, o Egito é o lugar para onde se desce. No movimento do filho, ir ao encontro de Israel é apresentado como subida. Os dois movimentos podem terminar no mesmo lugar. Para o Zohar, a mudança de direção é parte do mistério da aproximação.
+Enquanto o pai desce ao Egito, o filho sobe ao encontro de Israel. Como podem dois movimentos em direções opostas terminar no mesmo lugar? Para o Zohar, essa mudança de direção faz parte do mistério da aproximação.
 
 #### Sod — Da carruagem de Goshen à visão de Yechezkel
 
@@ -1188,7 +1188,7 @@ Israel diz a Yossef que, tendo visto seu rosto e sabendo que ainda vive, pode mo
 
 #### O que mudou entre ouvir, ver e falar?
 
-Em 45:26, os filhos lhe disseram que Yossef vivia. Em 45:28, Israel repetiu a notícia acrescentando meu filho. Aqui ele fala diretamente a Yossef. A terceira pessoa, ele, dá lugar à segunda, tu.
+Em 45:26, os filhos anunciaram a Yaakov que Yossef vivia. Em 45:28, Israel repetiu a notícia, acrescentando “meu filho”. Agora, diante de Yossef, pode dirigir a palavra ao próprio filho. O “ele” dá lugar ao “tu”.
 
 Há uma diferença entre saber que alguém existe em algum lugar e estar diante dele de modo que se possa lhe dizer o que sua existência significa. A palavra *panecha*, teu rosto, marca essa passagem.
 
@@ -1200,7 +1200,7 @@ Rashi distingue o sentido contextual, em que o pai está consolado se agora lhe 
 
 A palavra *hapáam*, desta vez, ganha uma força especial nessa explicação. A perda de Yossef pesava sobre a compreensão que Yaakov fazia de sua própria vida diante do Criador. O reencontro o libera de uma condenação que temia.
 
-O relato prossegue e lhe concede ainda dezessete anos no Egito (47:28). Em 37:2, Yossef tinha dezessete anos quando o leitor o conheceu apascentando o rebanho com os irmãos. No princípio, o pai acompanhou os primeiros dezessete anos do filho. No fim, o filho poderá sustentar os últimos dezessete anos do pai.
+Yaakov ainda viverá dezessete anos no Egito (47:28), exatamente a idade que Yossef tinha quando o conhecemos apascentando o rebanho com os irmãos (37:2). Yaakov acompanhou os primeiros dezessete anos de Yossef, e agora Yossef poderá sustentar o pai durante os últimos dezessete anos de Yaakov.
 
 #### Sod — A vida da aliança
 
@@ -1210,7 +1210,7 @@ O mesmo parágrafo retoma a declaração de 45:28 e lê a vida de Yossef em rela
 
 Quando Yaakov olha Yossef, encontra um filho cuja capacidade de ligar e sustentar sobreviveu à separação. A prova dessa vida se estende além do corpo de Yossef. Pode ser vista nos netos que o pai ainda conhecerá, no alimento de toda a casa e na morada preparada para os irmãos.
 
-## Parte VIII — O que vocês fazem?
+## Parte VIII - O que vocês fazem?
 
 ### Bereshit 46:31 — O que Yossef contará a Faraó?
 
@@ -1220,7 +1220,7 @@ Yossef se dirige aos irmãos e à casa do pai. Anuncia que subirá para comunica
 
 #### Por que reunir a família antes de falar com o rei?
 
-A ordem da comunicação é importante. Yossef conhece a corte. Tem acesso ao rei e sabe como formular o pedido. Poderia ir diretamente ao palácio e voltar com uma decisão tomada.
+A ordem em que Yossef se dirige a cada um merece atenção. Como conhece a corte, tem acesso ao rei e sabe formular o pedido, ele poderia ir diretamente ao palácio e voltar com a decisão tomada.
 
 Em vez disso, conta aos interessados o que pretende dizer a respeito deles. Também os prepara para falar em nome próprio. Por alguns versículos, a família que depende de seu acesso ao palácio passa a conhecer a conversa antes que ela aconteça.
 
@@ -1266,7 +1266,7 @@ Para uma reflexão sobre Yesod, esse detalhe é precioso. Aquele que transmite b
 
 Em 47:3, Faraó fará a pergunta aos irmãos. Se o narrador quisesse apenas informar o conteúdo da audiência, poderia tê-la guardado para o capítulo seguinte. Ao nos mostrar o preparo, permite observar quanto da resposta foi pensado antes de os homens entrarem no palácio.
 
-A pergunta é breve. O risco está em quem a faz. O interlocutor tem poder para conceder morada, oferecer trabalho e definir condições de permanência. Diante dele, pode surgir a vontade de apresentar a versão de si que pareça mais aceitável.
+A pergunta é breve, mas quem a faz tem poder para conceder moradia, oferecer trabalho e definir em que condições a família poderá permanecer no país. Diante de alguém com tamanha autoridade, podemos sentir a tentação de dizer apenas o que imaginamos que ele gostaria de ouvir.
 
 Yossef os prepara para falar da ocupação que chegaram exercendo. Conhecer a provável reação do rei permitirá que respondam sem improvisar uma identidade ditada pelo medo.
 
@@ -1314,17 +1314,19 @@ Justamente por isso precisamos conservar a promessa da noite de Beer Sheva. A pa
 
 O último versículo nos deixa diante de uma questão que atravessará Shemot. Como receber do Egito aquilo de que se precisa para viver, trabalhar e crescer, conservando a liberdade de reconhecer quando chegar o tempo de sair?
 
-# 4. Síntese dos ensinamentos cabalísticos
+---
 
-## Três formas de acompanhar
+# Síntese dos ensinamentos cabalísticos
 
-A primeira é a companhia prometida na noite. *Ered imchá*, descerei contigo. Na leitura do Zohar, a Shechiná participa do destino da casa. A descida que os filhos sofrerão depois da morte de Yossef também será acompanhada.
+### Três formas de acompanhar
+
+A primeira forma de companhia está na promessa que Yaakov ouve à noite, *ered imchá*, “descerei contigo”. Na leitura do Zohar, a Shechiná participa do destino da casa e acompanhará também os filhos de Israel na descida que experimentarão depois da morte de Yossef.
 
 A segunda é a companhia dos que transportam. O pai recebe a palavra e os filhos recebem o peso de conduzir o pai. A promessa se faz reconhecível dentro da vida da família quando alguém se ocupa de preparar os meios pelos quais os demais poderão chegar.
 
-A terceira é a companhia dos que guardam a memória. Sêrach sabe onde está Yossef. Yehudá prepara o lugar do ensino. Os irmãos aprendem a falar de uma ocupação que começou antes de sua entrada no Egito. Há mais de uma maneira de permitir que uma geração leve consigo aquilo que recebeu da anterior.
+A terceira forma de companhia é a daqueles que guardam a memória. Na tradição dos sábios, Sêrach sabe onde encontrar Yossef e Yehudá prepara um lugar para o ensino. Os irmãos, por sua vez, aprendem a falar de um ofício que já exerciam antes de entrar no Egito. Há mais de uma maneira de ajudar uma geração a levar consigo o que recebeu da anterior.
 
-## O que os números ensinam quando se preservam os nomes
+### O que os números ensinam quando se preservam os nomes
 
 | Número | O que reúne | Chave de leitura |
 | --- | --- | --- |
@@ -1335,13 +1337,13 @@ A terceira é a companhia dos que guardam a memória. Sêrach sabe onde está Yo
 | 70 | Toda a casa de Yaakov | O Zohar contempla nela uma correspondência com as nações |
 | Uma Nefesh | A direção comum de muitas vidas | A ligação com o Criador pode reunir pessoas de histórias distintas |
 
-## O que a família leva e o que encontra
+### O que a família leva e o que encontra
 
-A casa leva consigo rebanhos, nomes, vínculos e a lembrança da terra. Encontra alimento, condições de trabalho e filhos que já nasceram no Egito. O movimento é recíproco. A casa que chega será ampliada por aqueles que a recebem.
+A família leva consigo os rebanhos, os nomes, os vínculos e a lembrança da terra de origem. No Egito, encontra alimento, condições de trabalho e os filhos de Yossef, nascidos ali. Os que recebem os viajantes também fazem parte da casa que, enfim, se reúne.
 
 Esse detalhe aprofunda a noção de Birur. O discernimento não consiste apenas em examinar os perigos do novo ambiente. Exige também reconhecer o bem que já existe ali e a parte da própria casa que só será encontrada depois da descida.
 
-## Referências para aprofundamento
+### Referências para aprofundamento
 
 - **Torá e Rashi** — [Bereshit 46:1–34](https://www.chabad.org/library/bible_cdo/showrashi/true/aid/8241/jewish/Chapter-46.htm), [Bamidbar 4](https://www.chabad.org/library/bible_cdo/aid/9932/jewish/Chapter-4.htm), [Bamidbar 7](https://www.chabad.org/library/bible_cdo/aid/9935), [Bamidbar 26](https://www.chabad.org/library/bible_cdo/aid/9954/jewish/Chapter-26.htm) e [Devarim 33:18](https://www.chabad.org/library/bible_cdo/aid/9997/showrashi/true/jewish/Chapter-33.htm).
 - **Comentaristas** — [Ramban sobre Bereshit 46:1](https://www.sefaria.org/Ramban_on_Genesis.46?no_applink=1), [Ibn Ezra sobre 46:27](https://www.sefaria.org/Ibn_Ezra_on_Genesis.46.27.1) e [a leitura de Ramban sobre 46:29 preservada em Tze’enah Ure’enah](https://www.sefaria.org/Genesis.46?with=Tze%27enah+Ure%27enah).
@@ -1350,37 +1352,38 @@ Esse detalhe aprofunda a noção de Birur. O discernimento não consiste apenas 
 - **Ensinamentos do Ari** — [*The Jew and Egypt*](https://www.chabad.org/kabbalah/article_cdo/aid/1805428/jewish/The-Jew-and-Egypt.htm), tradução e adaptação de Moshe Yaakov Wisnefsky a partir de *Likutei Torá* e *Sefer HaLikutim*, Ki Tetzê.
 - **Baal HaSulam e Rabash** — [*A Arvut*, trecho do item 17](https://kabbalahmedia.info/en/likutim/MFCm8hIL) e [*O significado do exílio*, anotação 71](https://kabbalahmedia.info/en/sources/uW00y0KS).
 
-# 5. Conclusão
+---
+
+# Conclusão
 
 Yaakov saiu para ver um filho. Ao longo do caminho, a Torá nos fez pronunciar os nomes de uma casa inteira.
 
 Quando finalmente encontramos o pai diante de Yossef, compreendemos por que o abraço precisou esperar. Na carruagem daquele filho vinha a possibilidade de sustentar todas as pessoas que acabamos de conhecer.
 
-O Egito ainda terá muitas faces para Israel. Antes de atravessar sua fronteira, o patriarca recebeu uma palavra que poderá transmitir aos que nascerem ali. O Criador que acompanha a descida também se comprometeu com a subida.
+O Egito ainda terá muitas faces para Israel. Antes de atravessar a fronteira, o patriarca ouviu uma promessa que poderá transmitir aos que nascerem ali. O Criador que o acompanha na descida também se comprometeu a fazê-lo subir.
 
-# 6. Lição espiritual do capítulo para a vida
+### Lição espiritual do capítulo para a vida
 
 **Quem precisa chegar comigo para que eu possa dizer que chegamos?**
 
 Pense em uma mudança que você esteja vivendo. Pode ser a entrada em um grupo, a reorganização de uma rotina ou uma nova responsabilidade em casa. Escolha uma situação em que a sua decisão também altere o caminho de outra pessoa.
 
-### Antes de partir — Onde fica minha Beer Sheva?
+#### Antes de partir — Onde fica minha Beer Sheva?
 
-Reserve um momento para nomear a preocupação que a pressa deixou de lado. Talvez você já saiba o que deseja e ainda precise compreender o que teme perder. Tente colocar os dois em palavras, sem exigir que um deles desapareça para que o outro possa ser ouvido.
+Reserve um momento para nomear a preocupação que a pressa deixou de lado. Talvez você já saiba o que deseja e ainda precise compreender o que teme perder. Tente expressar tanto o desejo quanto o receio, dando a cada um o tempo de ser ouvido.
 
-### Durante o caminho — Quem precisa de uma carroça?
+#### Durante o caminho — Quem precisa de uma carroça?
 
 Lembre-se de alguém que concordou com a mudança, mas talvez ainda não tenha como participar dela. Pergunte o que facilitaria sua chegada. Pode ser uma explicação, companhia no primeiro encontro, um horário diferente ou tempo para pensar.
 
 Se a pessoa preferir não vir, respeite a resposta. A disposição de acompanhar começa por escutar a direção que o outro deseja seguir.
 
-### Na chegada — Que lugar preparei para o que quero conservar?
+#### Na chegada — Que lugar preparei para o que quero conservar?
 
 Yehudá foi à frente para que a casa encontrasse onde viver e, segundo os sábios, também onde estudar. Escolha uma prática que você deseja conservar na nova situação. Dê a ela um lugar concreto na agenda ou na casa antes que todas as horas estejam ocupadas.
 
-### Ao fim do dia — Que nome ficou fora da minha conta?
+#### Ao fim do dia — Que nome ficou fora da minha conta?
 
-Volte à frase “todos chegaram”. Procure lembrar uma pessoa que ajudou sem aparecer, alguém que tentou acompanhar e ficou para trás ou alguém cuja necessidade você ainda não perguntou.
+Volte à frase “todos chegaram”. Tente se lembrar de alguém que ajudou sem ser visto, de quem tentou acompanhar o grupo e ficou para trás ou de uma pessoa a quem você ainda não perguntou do que precisa.
 
 Talvez, por hoje, a maneira mais fiel de estudar as setenta almas seja chamar uma delas pelo nome e escutar sua resposta.
--->

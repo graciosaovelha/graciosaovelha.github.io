@@ -1,4 +1,6 @@
 ---
+import LeitorSecoes from './LeitorSecoes.astro';
+
 type ExtraData = {
   category?:
     | 'torah'
@@ -86,6 +88,8 @@ const category =
     </div>
   )
 }
+
+<LeitorSecoes />
 
 <style>
   .content-status {

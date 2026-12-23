@@ -2,7 +2,7 @@
 title: "Bereshit — Capítulo 45"
 description: "Estudo de Bereshit, capítulo 45, à luz da Cabalá autêntica."
 draft: false
-status: em-andamento
+status: em-revisao
 category: torah
 book: bereshit
 chapter: 45
@@ -22,7 +22,7 @@ Na primeira ocasião, os irmãos ouviram o governante do Egito perguntar por **�
 
 Até então, podiam contar essa história como a conheciam ou como desejavam que o governante a conhecesse. Daqui em diante, terão de contá-la **na presença daquele que venderam**, e ele também tem algo a dizer sobre o que aconteceu.
 
-Como falar aos irmãos depois de tantos anos? A princípio, Yossef se apresenta pelo nome e, diante do silêncio deles, pede que se aproximem. Só então volta a se apresentar, reunindo numa mesma frase duas afirmações que, à primeira vista, parecem difíceis de conciliar. Ele é irmão deles e foi a ele que venderam para o Egito (Bereshit 45:4).
+Como falar aos irmãos depois de tantos anos? A princípio, Yossef se apresenta pelo nome e, diante do silêncio deles, pede que se aproximem. Só então volta a se apresentar, reunindo numa mesma frase duas afirmações que, à primeira vista, parecem difíceis de conciliar. Yossef é irmão deles e é também aquele que venderam para o Egito (Bereshit 45:4).
 
 Se Yossef falasse apenas do laço que os une, talvez os irmãos entendessem que, para voltarem a conviver, teriam de guardar silêncio sobre a venda. Se falasse apenas da venda, que futuro poderiam imaginar juntos?
 
@@ -154,11 +154,11 @@ Como a edição do Zohar que utilizamos traz explicações junto ao texto aramai
 
 Quando não houver indicação de um comentário cabalístico direto, os paralelos que traçarmos e as perguntas voltadas ao trabalho interior devem ser entendidos como propostas de leitura. Convém, por isso, observar o contexto em que cada palavra aparece, pois seu papel pode mudar até mesmo no decorrer de uma única passagem.
 
-<!-----
+---
 
-# 3. Análise cabalística dos versículos
+# Análise Cabalística dos Versículos
 
-## Parte I — Aquele que se revela e aqueles que não conseguem responder
+## Parte I - Aquele que se revela e aqueles que não conseguem responder
 
 ### Bereshit 45:1 — Por que todos precisam sair?
 
@@ -180,7 +180,7 @@ A Torá não põe na boca de Yossef uma explicação para seu limite. A justapos
 
 [Rashi sobre 45:1](https://www.chabad.org/library/bible_cdo/aid/8240/jewish/showrashi/trueChapter-45.htm) entende que se tornara insuportável para Yossef a presença de egípcios que escutariam a exposição da vergonha dos irmãos.
 
-Para esconder o próprio choro, ele já sabia o que fazer. Bastava retirar-se, como fizera antes. Desta vez, fica. Manda os outros saírem. A diferença entre as duas soluções revela a quem o cuidado se dirige.
+Se quisesse esconder o próprio choro, Yossef já saberia o que fazer. Bastaria retirar-se, como fizera antes. Desta vez, porém, ele fica e manda os outros saírem. A diferença entre esses dois gestos revela a quem se dirige seu cuidado.
 
 Há uma consequência inesperada. Ao dispensar os assistentes, Yossef renuncia também à plateia diante da qual poderia demonstrar que tinha razão. Nenhum cortesão escutará a versão de sua história que mais poderia justificar sua conduta. O primeiro uso que faz da autoridade nesse momento é delimitar quem tem direito de assistir à fragilidade dos irmãos.
 
@@ -218,7 +218,7 @@ O ponto de aproximação é a ausência de um terceiro no momento decisivo. Na s
 
 > וַיִּתֵּן אֶת־קֹלוֹ בִּבְכִי וַיִּשְׁמְעוּ מִצְרַיִם וַיִּשְׁמַע בֵּית פַּרְעֹה׃
 
-*Vayitên et koló bivchi* — ele ergue a voz em pranto. Os egípcios ouvem. A casa de Faraó também ouve.
+*Vayitên et koló bivchi*, “ele ergue a voz em pranto”. Tanto os egípcios quanto a casa de Faraó ouvem o choro de Yossef.
 
 #### A ordem anterior fracassou?
 
@@ -226,13 +226,13 @@ O primeiro versículo delimitou quem podia estar presente. O segundo descreve at
 
 É possível ouvir um homem chorar sem saber de que chora. O texto preserva rigorosamente essa distância. A venda será mencionada no versículo 4, quando Yossef pedir que os irmãos se aproximem ainda mais.
 
-Há, portanto, duas maneiras de guardar uma confidência. Uma consistiria em fazer desaparecer qualquer vestígio de que algo aconteceu. Outra, a que vemos aqui, consiste em guardar as palavras cuja divulgação exporia alguém. A emoção de Yossef pode ser ouvida. A história dos irmãos continua protegida.
+Há, portanto, duas maneiras de guardar uma confidência. Uma delas seria apagar qualquer vestígio do que aconteceu. A outra, que vemos aqui, consiste em resguardar as palavras cuja divulgação exporia alguém. Todos podem ouvir o choro de Yossef, enquanto a história dos irmãos permanece protegida.
 
 #### Quem ouviu primeiro e quem ouviu depois?
 
 O hebraico passa de *vayishme’u*, ouviram, a *vayishmá*, ouviu. Rashi explica que a casa de Faraó representa aqui os servidores e membros da casa. Uma pluralidade de pessoas aparece como um sujeito coletivo.
 
-O relato voltará aos ouvidos dessa casa em 45:16. Ali haverá uma notícia com conteúdo preciso. Os irmãos de Yossef vieram. Observemos a discrição da notícia. Nada se diz a Faraó sobre o preço da venda, a cisterna ou a túnica.
+Em 45:16, a casa de Faraó voltará a ouvir algo, desta vez uma notícia precisa sobre a chegada dos irmãos de Yossef. Observemos a discrição com que ela é transmitida. Nada se diz a Faraó sobre o preço da venda, a cisterna ou a túnica.
 
 O capítulo nos dá assim duas oportunidades de acompanhar uma informação que se espalha. Primeiro viaja a intensidade de uma experiência. Depois viaja o mínimo indispensável para que outros possam participar do bem que dela resultará.
 
@@ -260,7 +260,7 @@ Esse é um modo de estudar a diferença entre **Hester**, ocultação, e **Guilu
 
 #### Que pai é esse de quem Yossef pergunta?
 
-Na refeição anterior, o governante perguntara pelo pai deles. Agora diz *avi*, meu pai. O homem de quem falaram longamente pertence também a quem os ouviu.
+Na refeição anterior, o governante perguntara pelo pai deles. Agora diz *avi*, “meu pai”. O homem de quem falaram longamente pertence também a quem os ouviu.
 
 Há pelo menos duas dimensões nessa pergunta. Um filho separado por tantos anos pode desejar escutar de novo, já como filho, que seu pai vive. E os irmãos acabam de descrever um pai cuja vida estaria em perigo se perdesse Binyamin. Como terá sobrevivido à perda de Yossef?
 
@@ -278,7 +278,7 @@ O Talmud faz uma comparação entre dois juízos. A pergunta sobre a sobrevivên
 
 #### Duas incapacidades diante uma da outra
 
-O capítulo começou com *veló yachol*, ele não pôde. Agora lemos *veló yachlu*, eles não puderam. Um perdeu a capacidade de conter a expressão. Os outros perderam a capacidade de se expressar.
+O capítulo começou com *veló yachol*, “ele não pôde”. Agora lemos *veló yachlu*, “eles não puderam”. Yossef já não consegue conter a emoção, enquanto os irmãos não encontram palavras para expressar o que sentem.
 
 A verdade já chegou aos ouvidos de todos. Falta ainda constituir um espaço em que aqueles que a ouviram possam responder. O que Yossef fará em seguida nos ensina a distinguir a revelação de uma verdade da capacidade de recebê-la.
 
@@ -286,19 +286,19 @@ A verdade já chegou aos ouvidos de todos. Falta ainda constituir um espaço em 
 
 > וַיֹּאמֶר יוֹסֵף אֶל־אֶחָיו גְּשׁוּ־נָא אֵלַי וַיִּגָּשׁוּ וַיֹּאמֶר אֲנִי יוֹסֵף אֲחִיכֶם אֲשֶׁר־מְכַרְתֶּם אֹתִי מִצְרָיְמָה׃
 
-*Gueshu ná elai*. Eles se aproximam. Yossef se apresenta de novo como o irmão que venderam para o Egito.
+Ao ouvirem *gueshu ná elai*, “aproximem-se de mim, por favor”, os irmãos se aproximam. Yossef volta a se apresentar, agora como o irmão que venderam para o Egito.
 
 #### Quem dá agora o passo de Vayigash?
 
 Em 44:18, *vayigash elav Yehudá*, um homem se aproximou dele. Agora ouvimos, no plural, *gueshu*. O que Yehudá fez por iniciativa própria torna-se possível para todos por convite de Yossef.
 
-A pequena palavra *ná* dá ao chamado a forma de pedido. No início da cena, o governante dera uma ordem aos servidores para que saíssem. Diante dos irmãos, solicita uma aproximação. O espaço esvaziado pela ordem é ocupado em resposta ao pedido.
+A pequena palavra *ná* dá ao chamado a forma de um pedido. No início da cena, o governante ordenara aos servidores que saíssem. Agora pede aos irmãos que se aproximem. O espaço que uma ordem deixou vazio se enche em resposta a um pedido.
 
-Rashi, recorrendo ao Midrash, imagina os irmãos recuando de vergonha. Yossef responde com delicadeza. O recuo pertence à interpretação de Rashi. A Torá registra explicitamente a aproximação. Entre o silêncio e a primeira conversa há uma resposta que o corpo já consegue dar.
+Ao recorrer ao Midrash, Rashi imagina que os irmãos recuaram de vergonha e que Yossef lhes respondeu com delicadeza. O recuo faz parte dessa interpretação, enquanto a aproximação está explícita na Torá. Entre o silêncio e a primeira conversa, há uma resposta que o corpo já consegue dar.
 
 #### Por que acrescentar a palavra “irmão”?
 
-*Ani Yossef achichem*. Agora Yossef lhes diz quem é em relação a eles. Um nome permite identificar uma pessoa. A palavra *achichem*, irmão de vocês, devolve aos ouvintes um lugar diante dela.
+Ao dizer *ani Yossef achichem*, “eu sou Yossef, irmão de vocês”, ele esclarece o que os une. Se o nome permite aos irmãos reconhecer quem está diante deles, a palavra *achichem* lhes devolve um lugar na vida de Yossef.
 
 Em 37:27, Yehudá havia usado o parentesco como razão para vender Yossef em vez de tirar sua vida. Era seu irmão, sua própria carne. A palavra que deveria ter impedido a venda fora usada para justificá-la como alternativa menos cruel.
 
@@ -319,7 +319,7 @@ Poderíamos esperar que Yossef mencionasse a venda de longe e os chamasse para p
 Há uma diferença entre aproximar-se para esconder um fato e aproximar-se para poder dizê-lo com precisão. A primeira opção conservaria a família em torno de um silêncio. A segunda permite iniciar uma história comum em que o ferido também participa da escolha das palavras.
 
 
-## Parte II — Quem vendeu e quem enviou?
+## Parte II - Quem vendeu e quem enviou?
 
 ### Bereshit 45:5 — Duas intenções na mesma história
 
@@ -331,15 +331,15 @@ Há uma diferença entre aproximar-se para esconder um fato e aproximar-se para 
 
 A venda ocorreu muitos anos antes. A tristeza e a indignação a que Yossef se dirige acontecem agora. Também agora há pessoas em Canaã esperando que os viajantes tragam alimento. O advérbio separa o que já não pode ser alterado daquilo que ainda depende da resposta dos irmãos.
 
-Eles já tinham falado de culpa em 42:21. Reuven lhes recordara que os havia advertido. Poderiam repetir essa conversa com uma diferença terrível. Desta vez Yossef estaria diante deles para confirmar cada acusação.
+Em 42:21, eles já haviam falado da própria culpa, e Reuven lhes lembrara que os havia advertido. Poderiam repetir aquela conversa, mas agora com uma diferença terrível. O próprio Yossef estaria diante deles para confirmar cada acusação.
 
 Yossef antecipa o risco de a dor se voltar contra quem a sente ou contra os demais. Em 45:24, voltará ao assunto quando eles estiverem prestes a viajar sem sua presença.
 
 #### “Vocês me venderam” e “Elohim me enviou”
 
-O hebraico conserva os dois verbos. *Mechartem*, vocês venderam. *Shelachani*, enviou-me. A primeira palavra descreve o que os irmãos decidiram fazer com Yossef. A segunda exprime o sentido que ele veio a discernir para sua presença ali.
+O hebraico conserva os dois verbos, *mechartem*, “vocês venderam”, e *shelachani*, “enviou-me”. O primeiro descreve o que os irmãos decidiram fazer com Yossef, enquanto o segundo exprime o sentido que ele veio a discernir para sua presença no Egito.
 
-A distinção fica ainda mais clara se voltarmos a 37:14. Yaakov também enviou Yossef. O pai queria saber como estavam seus filhos. Os filhos quiseram se livrar do irmão. Anos depois, Yossef compreende o caminho inteiro à luz da vida que pode preservar.
+A distinção fica ainda mais clara quando voltamos a 37:14. Yaakov enviou Yossef porque queria saber como estavam os filhos, e estes quiseram se livrar do irmão. Anos depois, Yossef compreende o caminho inteiro à luz das vidas que pode preservar.
 
 | Quem age | O que procura | O que não domina |
 | --- | --- | --- |
@@ -370,7 +370,7 @@ Até aqui alguém poderia entender que a família já havia sido salva. Os irmã
 
 Yossef possui uma informação que altera essa conclusão. Os dois anos de sofrimento representam apenas uma parte do período previsto. Quem vê a reserva familiar diminuir sabe que deve conseguir comida. Quem conhece a duração da crise sabe que precisa reorganizar o modo de sustentar a casa.
 
-A aritmética de 45:6 é o encontro de dois tempos de Bereshit 41. O sonho mostrou sete anos de fome como um todo. Agora dois já se tornaram memória e cinco ainda exigem preparação. É dentro dessa diferença que se pode agir.
+O sonho de Faraó, narrado em Bereshit 41, apresentou os sete anos de fome como um todo. Em 45:6, Yossef distingue os dois anos que já se tornaram memória dos cinco para os quais ainda é preciso se preparar. O que ainda pode fazer pela família depende de como se preparar para esses cinco anos.
 
 #### Por que mencionar primeiro o arado?
 
@@ -382,7 +382,7 @@ Aqui a relação entre **Chessed** e **Gevurá** ganha uma dificuldade real. A v
 
 #### É possível ler espiritualmente os números?
 
-O sete do sonho, o dois transcorrido e o cinco restante já estabelecem uma relação verificável. Mais adiante, Binyamin receberá cinco mudas de roupa. Em 43:34, recebera uma porção cinco vezes maior. A repetição convida à comparação, mas as funções são diferentes. Aqui se mede duração. À mesa e no presente, mede-se uma distinção entre irmãos.
+Dos sete anos de fome anunciados no sonho, dois já se passaram e cinco ainda estão por vir. Em 43:34, Binyamin recebera uma porção cinco vezes maior que a dos demais e, mais adiante, receberá cinco mudas de roupa. A repetição do número convida à comparação, mas seu sentido muda conforme a cena. Aqui, o cinco indica quanto tempo falta para a fome terminar. À mesa e na distribuição dos presentes, ele assinala uma distinção entre os irmãos.
 
 Uma leitura espiritual dos anos começa pela responsabilidade de lembrar, no segundo ano, aquele que terá fome no sétimo. Ele ainda não está à porta. Sua parte precisa ser considerada desde já.
 
@@ -422,7 +422,7 @@ A resposta da narrativa está na lista de 45:10. Ali aparecem até os filhos dos
 
 #### O versículo 8 contradiz o versículo 5?
 
-No versículo 5, Yossef afirma a venda. No 8, retira dos irmãos a autoria do envio. Se trocássemos os verbos, criaríamos uma contradição que o hebraico permite evitar. Yossef não afirma que os irmãos tinham a intenção de enviá-lo como provedor.
+No versículo 5, Yossef afirma que os irmãos o venderam e, no versículo 8, atribui a Elohim a iniciativa de enviá-lo. Se trocássemos os verbos, criaríamos uma contradição que o hebraico permite evitar. Yossef não afirma que os irmãos tinham a intenção de enviá-lo como provedor.
 
 Podemos seguir a progressão do argumento.
 
@@ -443,14 +443,14 @@ Essa posição terá uma consequência íntima. Yossef pode prestar a Faraó ser
 
 #### Pai, senhor e governante
 
-A primeira expressão põe Yossef diante de uma pessoa. A segunda o situa diante de uma casa. A terceira amplia sua responsabilidade à terra inteira. O mesmo poder se exerce por proximidade, administração e alcance territorial.
+A primeira expressão situa Yossef diante de uma pessoa, a segunda lhe confia uma casa e a terceira estende sua responsabilidade à terra inteira. O mesmo poder se manifesta na proximidade com o rei, na administração da casa e no governo do território.
 
 Podemos ler essa sequência à luz do desejo de receber honra. Se alguém dissesse apenas que Yossef domina o Egito, seria fácil reconhecer o cumprimento exterior dos sonhos de grandeza. A expressão pai introduz uma exigência de cuidado no coração desse domínio.
 
 A questão permanecerá aberta no capítulo 47, quando a concentração de bens e terras nas mãos de Faraó mostrará a gravidade do poder de administrar uma fome. Este versículo apresenta a posição a partir da qual Yossef fala. Cada exercício dessa autoridade ainda merece ser examinado em seu próprio contexto.
 
 
-## Parte III — A mensagem que o pai precisa receber
+## Parte III - A mensagem que o pai precisa receber
 
 ### Bereshit 45:9 — Subam depressa e digam a meu pai que desça
 
@@ -462,7 +462,7 @@ A questão permanecerá aberta no capítulo 47, quando a concentração de bens 
 
 A narrativa demorou vários capítulos entre a primeira chegada dos irmãos e a ordem de buscar o pai. Yossef teve à sua disposição mensageiros, autoridade e recursos. Por que não enviou antes a notícia de que estava vivo?
 
-O texto permite identificar as condições que agora se reuniram. Binyamin está presente. Yehudá demonstrou que o protegeria. Todos sabem quem é o governante. Os mensageiros poderão voltar juntos e relatar o que viram. A mensagem poderá trazer o pai a uma família reunida.
+Agora Binyamin está presente, Yehudá demonstrou que o protegeria e todos sabem quem é o governante. Os irmãos poderão voltar juntos, contar ao pai o que viram e convidá-lo a se juntar à família reunida.
 
 Essas condições ajudam a compreender a diferença entre enviar uma notícia antes e enviá-la agora. A Torá deixa em aberto quanto Yossef sabia a respeito da dor de Yaakov durante os anos anteriores e por que guardou silêncio por tanto tempo. Convém conservar o incômodo da pergunta. A pressa de hoje dá ao leitor a medida do tempo que o pai já perdeu.
 
@@ -498,7 +498,7 @@ A frase perto de mim ganha, assim, uma medida surpreendente. O pai estará perto
 
 #### Por que a lista vai até os animais?
 
-Observemos sua ordem. Primeiro Yaakov. Depois os filhos e os filhos dos filhos. Em seguida, o rebanho menor, o gado e tudo o que lhe pertence. O círculo se alarga até abranger as condições materiais de continuidade da casa.
+Observemos a ordem da enumeração. Yossef começa por Yaakov, passa aos filhos e aos netos e, por fim, inclui o rebanho menor, o gado e tudo o que pertence ao pai. O círculo se alarga até abranger as condições materiais de que a família precisa para se manter.
 
 Em 37:14, o pai pedira notícias do bem-estar dos irmãos e do rebanho. O filho finalmente pode responder cuidando de ambos. O que começou como uma incumbência de verificar como estavam transforma-se na capacidade de lhes oferecer morada.
 
@@ -542,7 +542,7 @@ Ao discutir Eliyahu e a viúva que o sustentou, o [Zohar, Vayigash, §74](https:
 
 No episódio de Eliyahu, quem oferece alimento é uma viúva com poucos recursos. Aqui é o administrador dos celeiros. Essa distância impede que se confunda adesão com grandeza da quantia distribuída. O que os aproxima é a decisão de incluir a vida de outro naquilo que se faz com o alimento disponível.
 
-O paralelo também nos faz pensar no pai que recebe. Aceitar o pão do filho pode exigir que Yaakov consinta em uma inversão de papéis. No início da história, era ele quem mandava o filho levar notícias. Agora poderá deixar que o filho cuide dele.
+O paralelo também nos faz pensar no pai que recebe. Aceitar o pão do filho pode exigir que Yaakov consinta em uma inversão de papéis. No início da história, era o pai quem enviava o filho em busca de notícias dos irmãos. Agora é o filho quem se oferece para cuidar dele.
 
 ### Bereshit 45:12 — Por que os olhos precisam ver a boca?
 
@@ -564,13 +564,13 @@ Binyamin conhece a casa do pai e está presente diante de Yossef. Ao mesmo tempo
 
 Rashi segue outra direção, a partir de [Meguilá 16b](https://www.sefaria.org/Megillah.16b). Ao mencionar os olhos de Binyamin ao lado dos demais, Yossef os aproxima na consideração que lhes oferece. Assim como não abriga ódio contra aquele que não participou da venda, também não o conserva contra os outros.
 
-Uma leitura pergunta pelo valor do testemunho perante o pai. A outra pergunta pelo valor de cada irmão perante Yossef. Na primeira, importa que Binyamin seja diferente. Na segunda, a diferença de história permite medir o alcance da disposição de Yossef para acolher.
+Uma leitura investiga o valor do testemunho de Binyamin diante do pai, enquanto a outra pergunta pelo lugar de cada irmão no coração de Yossef. Na primeira, importa o que distingue Binyamin dos demais. Na segunda, essa diferença entre as histórias dos irmãos permite perceber até onde vai a disposição de Yossef para acolhê-los.
 
 #### A boca e o coração
 
 Na mesma discussão talmúdica, a menção à boca é associada à correspondência entre o que Yossef diz e o que leva no coração. Os irmãos têm motivos para recear uma fala estratégica. O homem diante deles já os acusou de espionagem, mandou colocar dinheiro nos sacos e armou a situação da taça.
 
-Que evidência poderia assegurar que a gentileza atual tampouco é uma prova? Yossef oferece a palavra direta. Em seguida, oferecerá o abraço. Depois, recursos para a viagem. Nos anos seguintes, sustentará os que trouxe para perto.
+Como os irmãos poderiam saber se a gentileza de Yossef também fazia parte de uma prova? À palavra que agora lhes dirige sem intermediários, Yossef acrescentará o abraço e, depois, os recursos para a viagem. Nos anos seguintes, continuará a sustentar aqueles que trouxe para perto.
 
 Uma boca pode anunciar a intenção em um instante. A confiança dos ouvintes talvez precise de uma sequência de atos para reconhecer a que coração aquela boca pertence.
 
@@ -594,7 +594,7 @@ A honra é apenas uma parte do testemunho. Os irmãos viram também Yossef chora
 
 O pai precisará saber se seu filho ainda vive dentro da posição que conquistou. Um relato restrito à grandeza poderia intensificar sua dúvida. Como reconhecer o rapaz que enviou ao campo em um homem que dá ordens a todo o Egito?
 
-A própria narrativa fará a experiência. Em 45:26, os irmãos anunciam vida e governo. O coração de Yaakov não acompanha a notícia. Somente em 45:27 chegam todas as palavras e aparecem as carroças.
+A narrativa nos permite acompanhar o efeito da mensagem. Em 45:26, os irmãos anunciam que Yossef está vivo e governa o Egito, mas o coração de Yaakov não acompanha a notícia. Somente em 45:27 o pai ouve todas as palavras do filho e vê as carroças.
 
 #### A prova da honra
 
@@ -603,7 +603,7 @@ Quando alguém pede que se fale de seu trabalho, é possível perguntar para que
 A resposta de Yaakov no fim do capítulo oferecerá um comentário silencioso. Ele não pedirá que lhe repitam a extensão dos domínios de Yossef. Dirá que deseja ver o filho.
 
 
-## Parte IV — O pescoço, as lágrimas e o segredo da voz
+## Parte IV - O pescoço, as lágrimas e o segredo da voz
 
 ### Bereshit 45:14 — O que cada irmão vê no pescoço do outro?
 
@@ -615,7 +615,7 @@ Yossef se lança ao pescoço de Binyamin e chora. Binyamin também chora sobre o
 
 A Torá descreveu minuciosamente o esforço de Yossef para se conter diante de Binyamin. Agora o irmão pode responder. Até esse momento estivera no centro de quase todas as negociações sem que o leitor ouvisse sua voz.
 
-O pai dizia que não podia perdê-lo. Reuven e Yehudá discutiram como garanti-lo. Yossef exigiu vê-lo. O encarregado da casa encontrou a taça em seu saco. Yehudá se ofereceu para permanecer em seu lugar. O que se passava dentro de Binyamin enquanto os demais decidiam sua sorte?
+O pai dizia que não podia perder Binyamin, enquanto Reuven e Yehudá procuravam uma forma de garantir seu retorno. Yossef exigiu vê-lo e, quando o encarregado da casa encontrou a taça no saco de Binyamin, Yehudá se ofereceu para ficar em seu lugar. O que se passava dentro de Binyamin enquanto os demais decidiam sua sorte?
 
 O texto preserva essa reserva. Seu choro, porém, tem sujeito e direção próprios. O versículo poderia terminar com o choro de Yossef. Ao introduzir de novo o nome Binyamin, apresenta aquele a quem todos procuravam proteger como alguém capaz de acolher o irmão mais velho.
 
@@ -642,7 +642,7 @@ A leitura distingue a Jerusalém superior e o Templo de baixo. Na explicação d
 
 Para acompanhar o raciocínio, precisamos abandonar por um instante a ideia de beleza como decoração acrescentada a algo que já estaria completo. O §93 lembra que é ao pescoço que se prendem os adornos. Há um lugar que reúne, ordena e torna visível o esplendor de muitos elementos distintos.
 
-No §94 a imagem se torna mais grave. A integridade do corpo depende da integridade do pescoço. A destruição do Templo é contemplada como um escurecimento que alcança o mundo. O lugar em que a beleza se reúne é também o lugar cuja perda compromete a vida do conjunto.
+No §94, a imagem se torna mais grave. A integridade do corpo depende da integridade do pescoço. A destruição do Templo é contemplada como um escurecimento que alcança o mundo. O lugar em que a beleza se reúne é também o lugar cuja perda compromete a vida do conjunto.
 
 #### O monte para o qual se voltam as bocas
 
@@ -674,7 +674,7 @@ Desde o versículo 3, Yossef vem falando. Ele pergunta, chama, explica, consola,
 
 O narrador, que preservou tantos detalhes da fala de Yossef, não conserva uma única palavra dessa resposta. Não sabemos se perguntaram como sobrevivera, se pediram perdão ou se falaram imediatamente do pai.
 
-Sabemos, porém, algo que em 37:4 parecera impossível. Os irmãos haviam perdido a capacidade de falar com Yossef em paz. Em 45:3 perderam até a capacidade de lhe responder. Agora falam *itó*, com ele. Rashi destaca que a vergonha os impedira de falar antes.
+Sabemos, porém, que aconteceu algo que em 37:4 parecera impossível. Os irmãos, que já não conseguiam falar em paz com Yossef, perderam em 45:3 até a capacidade de lhe responder. Agora falam *itó*, “com ele”. Rashi destaca que a vergonha os impedira de falar antes.
 
 A Torá permite reconhecer uma etapa do Tikun pela transformação da própria conversa. Aquele de quem se falava em sua ausência pode participar do que é dito a seu respeito.
 
@@ -710,7 +710,7 @@ Eles já haviam entrado na casa de Yossef, comido à mesa e saído da cidade. Fo
 
 Há uma mudança pública de identidade. Os homens que podiam ser apresentados como estrangeiros em busca de cereal passam a ter lugar na biografia do governante. Em breve terão lugar também na política de acolhimento de sua casa.
 
-Rashi distingue a construção de 45:2, em que a casa ouve, da construção presente, em que a voz é ouvida na casa. Voltamos ao mesmo ambiente por outro caminho. Antes, o sujeito era quem escutava. Agora o sujeito é a voz.
+Rashi distingue a construção de 45:2, em que a casa ouve, da construção presente, em que a voz é ouvida na casa. Voltamos ao mesmo ambiente, mas o sujeito da frase mudou. Antes era quem escutava, agora é a voz.
 
 #### O mistério da letra que se ouve sem estar escrita
 
@@ -736,7 +736,7 @@ Na leitura do §100, ser ouvida pode significar que a oração foi acolhida. Ass
 
 #### Por que Rachel volta a chorar?
 
-Nos §§102–103, a expressão uma voz foi ouvida conduz a Yirmeyahu 31:14, na numeração hebraica, e ao pranto de Rachel por seus filhos. A separação entre a voz e a Vav exprime a distância entre a Nukva e Zeir Anpin. Interrompida a comunicação da luz, a mãe já não dispõe daquilo que daria aos filhos. A dispersão aparece como consequência dessa ruptura.
+Nos §§102–103, a expressão “uma voz foi ouvida” conduz a Yirmeyahu 31:14, na numeração hebraica, e ao pranto de Rachel por seus filhos. A separação entre a voz e a Vav exprime a distância entre a Nukva e Zeir Anpin. Interrompida a comunicação da luz, a mãe já não dispõe daquilo que daria aos filhos. A dispersão aparece como consequência dessa ruptura.
 
 Retornemos à cena. Os filhos de Rachel acabaram de chorar um sobre o outro. O leitor que acompanha o Zohar escuta, por trás dessa notícia alegre, a voz da mãe que chora pelos filhos dispersos. A casa reencontrada contém a memória de uma casa que ainda precisará ser reunida.
 
@@ -748,16 +748,16 @@ O §104 chama a casa de Faraó de lugar superior onde se revelam luzes antes ocu
 
 Seria um erro transportar essa identificação para todo Faraó em toda passagem. O comentário examina uma casa em que o oculto se torna conhecido e de onde partirá a autorização para socorrer a família. A função da casa dentro deste versículo orienta a interpretação.
 
-Assim se fecha um arco que começou com uma sala vazia. O segredo foi preservado onde sua exposição feriria os irmãos. A notícia foi acolhida onde sua divulgação poderia tornar possível a viagem. O discernimento entre guardar e revelar participa do próprio trabalho de transmissão.
+A sala que Yossef mandou esvaziar no início do capítulo nos ajuda a compreender o que agora acontece no palácio. Ele guardou em segredo o que poderia ferir os irmãos e deixou chegar à corte a notícia que tornaria possível a viagem. Discernir o que guardar e o que revelar faz parte do próprio trabalho de transmissão.
 
 
-## Parte V — Como uma família inteira poderá descer?
+## Parte V - Como uma família inteira poderá descer?
 
 ### Bereshit 45:17 — Carreguem os animais e voltem a Canaã
 
 > וַיֹּאמֶר פַּרְעֹה אֶל־יוֹסֵף אֱמֹר אֶל־אַחֶיךָ זֹאת עֲשׂוּ טַעֲנוּ אֶת־בְּעִירְכֶם וּלְכוּ־בֹאוּ אַרְצָה כְּנָעַן׃
 
-Faraó pede a Yossef que transmita uma ordem aos irmãos. Devem carregar os animais e partir para a terra de Canaã. Rashi explicita que a carga é de cereal.
+Faraó pede a Yossef que ordene aos irmãos que carreguem os animais e partam para a terra de Canaã. Rashi esclarece que a carga é de cereal.
 
 #### Por que o rei começa pela viagem de volta?
 
@@ -783,7 +783,7 @@ O paralelo permite distinguir dois usos de uma provisão. Posso oferecer algo e 
 
 #### Dois convites que usam a mesma palavra
 
-Yossef dissera ao pai *redá elai*, desce até mim. Faraó diz à família *uvo’u elai*, venham a mim. Para o filho, o destino é a proximidade do pai. Para o rei, a família entrará no território sujeito à sua autoridade.
+Yossef dissera ao pai *redá elai*, “desce até mim”. Faraó diz à família *uvo’u elai*, “venham a mim”. Para o filho, o destino é a proximidade do pai. Para o rei, a família entrará no território sujeito à sua autoridade.
 
 Os dois convites coincidem por enquanto. A distinção se tornará importante quando aparecer em Shemot 1:8 um rei que não conheceu Yossef. A segurança de que a família dispõe neste capítulo está ligada a uma relação pessoal que poderá desaparecer enquanto a família permanece no país.
 
@@ -813,7 +813,7 @@ Faraó se dirige a Yossef no singular e passa a uma instrução no plural. Devem
 
 *Veatá tzuveita*, e tu recebeste ordem. Rashi entende que Yossef é encarregado de comunicar aos irmãos aquilo que o rei pode pôr à disposição deles. Na sequência, *zot assu*, façam isto, diz respeito aos que realizarão a tarefa.
 
-A alternância revela uma cadeia de responsabilidades. Quem dispõe das carroças precisa autorizar. Quem recebeu a autorização precisa entregá-las. Quem conhece a casa precisa conduzi-las até as pessoas que viajarão. A falta de qualquer um desses atos conservaria intacta a distância entre o pai e o filho.
+A alternância dos verbos revela como as responsabilidades se distribuem. Quem dispõe das carroças precisa autorizar seu uso, quem recebe a autorização deve entregá-las e quem conhece a família precisa conduzi-las até os viajantes. Se uma dessas etapas falhasse, a distância entre pai e filho permaneceria a mesma.
 
 O [Zohar, Vayigash, §117](https://www.zohar.com/zohar/Vayigash/chapters/11) voltará à aparente redundância dessa ordem para perguntar se a ideia das carroças pode ter partido de Yossef. Guardemos a pergunta até o instante em que o pai as vê.
 
@@ -823,7 +823,7 @@ Em 45:10, a enumeração acompanhava a casa por gerações e pelos bens necessá
 
 Os pequenos e as mulheres aparecem explicitamente. O pai, cuja idade dominou a defesa de Yehudá, deverá ser transportado. Aquele que tantas vezes foi apresentado como razão para preservar a vida de Binyamin agora precisa de um meio de viagem adequado à sua própria condição.
 
-A pergunta pela capacidade de receber se torna muito precisa. Todos podem desejar o reencontro. Nem todos podem chegar até ele por seus próprios meios.
+A pergunta sobre a capacidade de receber ganha aqui um sentido muito concreto. Todos podem desejar o reencontro, mas nem todos conseguem chegar até ele por seus próprios meios.
 
 #### O que significa carregar o pai?
 
@@ -841,7 +841,7 @@ Faraó diz aos irmãos que não lamentem deixar seus utensílios, pois o melhor 
 
 *Ve’einechem al tachos*, que o olhar de vocês não se aflija por aquilo que ficará. Depois de prometer tanto, Faraó considera uma razão pela qual a viagem ainda poderia ser adiada.
 
-Os bens que alguém acumulou representam tempo, trabalho, lembranças e certa independência. Faraó conhece a abundância que pode oferecer. Os irmãos conhecem a utilidade do que possuem. A palavra do rei tenta atravessar a diferença entre a certeza do doador e a incerteza de quem vai depender da oferta.
+Os bens que alguém acumulou representam tempo, trabalho, lembranças e certa independência. Faraó sabe quanto pode oferecer, enquanto os irmãos conhecem a utilidade do que já possuem. A palavra do rei tenta atravessar a diferença entre a certeza do doador e a incerteza de quem vai depender da oferta.
 
 É significativo que, segundo 46:6, a família leve seus rebanhos e os bens adquiridos em Canaã. O rei lhes dá liberdade para deixar objetos. A narrativa conserva a liberdade de levar o que consideram importante.
 
@@ -884,7 +884,7 @@ Na primeira viagem, descobrir o dinheiro devolvido despertou medo. Os irmãos se
 O conhecimento do doador modifica a maneira de receber. Um recurso que antes podia parecer armadilha torna-se parte de um compromisso compreendido por ambos os lados. A abundância é semelhante. A relação que permite usufruí-la mudou.
 
 
-## Parte VI — Presentes, diferenças e o perigo de voltar a discutir
+## Parte VI - Presentes, diferenças e o perigo de voltar a discutir
 
 ### Bereshit 45:22 — Por que oferecer cinco mudas de roupa a Binyamin?
 
@@ -922,11 +922,11 @@ Em 43:34, a porção de Binyamin à mesa era cinco vezes a dos irmãos. Em 44, s
 | A busca nos sacos | A taça em seu poder | Todos retornam e Yehudá se oferece |
 | A despedida | Prata e cinco mudas | Todos partem com a missão de trazer o pai |
 
-A ausência de uma queixa registrada não revela tudo o que cada um sentiu. A mudança que podemos reconhecer é de conduta. A primeira roupa de distinção levou à retirada de um irmão do caminho da família. Depois das cinco vestes, o grupo segue reunido.
+O silêncio do relato sobre eventuais queixas deixa em aberto o que cada irmão sentiu. A mudança se percebe na conduta. A primeira veste que distinguiu um irmão dos demais acabou ligada à sua expulsão do convívio familiar. Agora, depois de Binyamin receber cinco vestes, o grupo segue reunido.
 
 #### Por que trezentas unidades de prata?
 
-O hebraico diz *shelosh meot kessef*, trezentos de prata. A unidade monetária não é explicitada na expressão. Em 37:28, a venda envolveu vinte de prata. Em 42 e 43, a prata que reaparecia nos sacos produzia angústia. No início do capítulo 44, a taça de prata parecia capaz de transformar o filho mais novo em servo.
+A expressão hebraica *shelosh meot kessef*, “trezentos de prata”, deixa em aberto a unidade monetária. Em 37:28, a venda envolveu vinte de prata. Em 42 e 43, a prata que reaparecia nos sacos produzia angústia. No início do capítulo 44, a taça de prata parecia capaz de transformar o filho mais novo em servo.
 
 Aqui a prata é entregue à vista de todos, como presente ao próprio homem que correra o risco de perder a liberdade. O metal que permitia atribuir uma dívida passa às mãos do acusado sem exigir dele pagamento.
 
@@ -962,7 +962,7 @@ O vinho envelhecido ainda permite uma reflexão sobre o tempo. O que permaneceu 
 
 #### Grão, pão e acompanhamento
 
-*Bar*, grão, ainda requer preparo. *Lechem*, pão, pode ser servido. Rashi entende *mazon*, neste conjunto, como aquilo que acompanha o pão. A lista vai do alimento em potência à refeição que se pode oferecer a alguém.
+O *bar*, “grão”, ainda precisa de preparo, enquanto o *lechem*, “pão”, já pode ser servido. Rashi entende *mazon*, neste contexto, como aquilo que acompanha o pão. A lista vai do alimento em potência à refeição que se pode oferecer a alguém.
 
 Ao refletir sobre a transmissão de **Shefa**, abundância, é útil perguntar em que estado se encontra o que entregamos. O grão será valioso para quem dispõe de tempo e meios para prepará-lo. Ao viajante que tem fome agora, pode faltar justamente a etapa entre o grão e o pão.
 
@@ -988,7 +988,7 @@ A última instrução de Yossef protege o trajeto de volta. O pai ainda aguarda.
 
 Rashi traz ainda a advertência contra se absorver em uma discussão de Halachá a ponto de perder o caminho. Outra explicação recomenda moderar o passo e chegar à cidade enquanto houver luz.
 
-Essas leituras põem em questão três formas de atenção. A atenção pode ficar presa ao passado em uma discussão de culpa. Pode ser inteiramente ocupada por uma questão intelectual legítima. Pode ainda se perder na pressa de encurtar a viagem.
+Essas leituras nos convidam a observar o que acontece com a atenção durante a viagem. Podemos ficar presos ao passado, discutindo de quem foi a culpa, deixar que uma questão intelectual legítima nos absorva por inteiro ou perder de vista o caminho na pressa de encurtá-lo.
 
 O perigo é especialmente instrutivo para estudantes. Podemos estar investigando a responsabilidade mútua com tal concentração que deixamos de perceber que alguém do grupo ficou para trás. Nesse caso, recordar a finalidade do estudo teria consequências imediatas sobre o modo de caminhar.
 
@@ -1014,12 +1014,12 @@ Em 45:17, Faraó mandara que fossem a Canaã. Em 45:9, Yossef lhes ordenara subi
 
 Em 42:29, também chegaram a Yaakov, seu pai, na terra de Canaã. Naquela ocasião contaram a dureza do senhor da terra. Shimon ficara no Egito e o retorno dependia de levarem Binyamin. O pai resumiu sua situação como uma sucessão de perdas.
 
-Agora Binyamin pode voltar com eles. Shimon também está livre. O senhor severo tem um nome familiar. Os irmãos vêm pedir uma mudança ainda maior que a anterior, a saída do próprio pai. Com que palavras poderão fazê-lo confiar?
+Agora Binyamin pode voltar com eles, Shimon está livre e o senhor severo do Egito tem um nome familiar. Os irmãos vêm propor uma mudança ainda maior que a anterior, pois desta vez o próprio pai terá de partir. Com que palavras poderão conquistar sua confiança?
 
 O leitor esteve na sala e sabe que a notícia é verdadeira. Para acompanhar o que virá, precisamos deixar por um momento o ponto de vista de quem viu Yossef chorar. Yaakov não viu nada disso.
 
 
-## Parte VII — Quando revive o espírito de Yaakov
+## Parte VII - Quando revive o espírito de Yaakov
 
 ### Bereshit 45:26 — Uma notícia verdadeira em que o pai não consegue acreditar
 
@@ -1033,7 +1033,7 @@ A primeira afirmação desfaz a conclusão a que Yaakov chegara ao reconhecer a 
 
 As duas informações deveriam confirmar uma à outra. Se governa, certamente vive. Contudo, entre o rapaz de dezessete anos que partiu em busca dos irmãos e o governante de todo o Egito falta uma história inteira. Para o pai, a segunda notícia pode tornar a primeira ainda mais difícil de acolher.
 
-A Torá diz *ki lo he’emin lahem*, pois não acreditou neles. A última palavra importa. O problema da confiança está ligado também aos mensageiros. Os mesmos filhos que lhe apresentam a nova conclusão haviam trazido a túnica que sustentou a antiga.
+Na expressão *ki lo he’emin lahem*, “pois não acreditou neles”, a última palavra chama nossa atenção para os mensageiros. Os filhos que agora anunciam que Yossef vive são os mesmos que trouxeram a túnica que levou Yaakov a acreditar que ele havia morrido.
 
 Não sabemos quanto Yaakov suspeitava ou conhecia a respeito da venda. Não precisamos lhe atribuir um conhecimento secreto para reconhecer o peso da contradição entre as duas mensagens.
 
@@ -1041,7 +1041,7 @@ Não sabemos quanto Yaakov suspeitava ou conhecia a respeito da venda. Não prec
 
 Rashi explica a expressão como um afastamento do coração em relação ao que ouvia. A imagem permite conservar a estranheza do momento. Os filhos terminaram a frase e o coração do pai ainda não está ali com eles.
 
-O capítulo apresentou duas respostas à mesma revelação. Os irmãos, diante de Yossef, não conseguiram responder. Yaakov, longe dele, não consegue acreditar. Em ambos os casos, insistir na informação inicial seria insuficiente.
+Diante de Yossef, os irmãos não conseguiram responder. Longe dele, Yaakov não consegue acreditar. Por mais diferentes que sejam as duas reações, em ambos os casos seria insuficiente repetir a notícia.
 
 | Diante dos irmãos | Diante do pai |
 | --- | --- |
@@ -1074,7 +1074,7 @@ Também o objeto que acompanha a fala merece atenção. Uma carroça enviada par
 
 #### Duas provas visíveis e dois movimentos opostos
 
-Em 37:33, Yaakov reconheceu a túnica. A roupa era verdadeira. A conclusão que tirou a respeito do filho estava errada. Em 45:27, volta a examinar algo que os irmãos trouxeram de longe.
+Em 37:33, Yaakov reconheceu a túnica do filho. A roupa era autêntica, mas a conclusão que o pai tirou ao vê-la estava errada. Em 45:27, Yaakov volta a examinar algo que os irmãos trouxeram de longe.
 
 A túnica chegara separada de quem a usava. As carroças chegam vazias do passageiro que devem levar. No primeiro caso, o objeto parecia encerrar qualquer possibilidade de procurar o filho. No segundo, oferece ao pai a possibilidade de verificar por si mesmo o que lhe contaram.
 
@@ -1136,7 +1136,7 @@ No sentido contextual, bastaria distinguir quem autoriza de quem executa. O Zoha
 
 Rashi fala do retorno da **Shechiná** (שכינה), a Presença divina, que se afastara durante a tristeza. O [Zohar, §118](https://www.zohar.com/zohar/Vayigash/chapters/11) apresenta uma tradição em que a Shechiná participara do compromisso de segredo ligado à venda. A passagem identifica o espírito de Yaakov que revive com o retorno da Shechiná.
 
-As explicações não são idênticas. Rashi destaca a tristeza. O Zohar inclui o vínculo coletivo de silêncio que mantinha o pai separado do conhecimento do filho. A ruptura entre os irmãos alcançara a vida espiritual da casa inteira.
+Rashi destaca a tristeza de Yaakov, enquanto o Zohar inclui o compromisso coletivo de silêncio que impedia o pai de saber o que acontecera ao filho. A ruptura entre os irmãos alcançara a vida espiritual da casa inteira.
 
 Agora podemos compreender por que o §31 havia citado este versículo para explicar a aproximação de Yehudá e Yossef. O movimento começou quando um irmão se responsabilizou por outro. Seu fruto se manifesta em uma pessoa que estava a muitos dias de viagem dali.
 
@@ -1144,7 +1144,7 @@ Agora podemos compreender por que o §31 havia citado este versículo para expli
 
 > וַיֹּאמֶר יִשְׂרָאֵל רַב עוֹד־יוֹסֵף בְּנִי חָי אֵלְכָה וְאֶרְאֶנּוּ בְּטֶרֶם אָמוּת׃
 
-*Rav, od Yossef beni chai*. Israel declara que lhe basta saber que seu filho ainda vive. Quer ir vê-lo antes de morrer.
+*Rav, od Yossef beni chai*. A Israel basta saber que seu filho ainda vive, e ele quer ir vê-lo antes de morrer.
 
 #### Por que Yaakov revive e Israel fala?
 
@@ -1162,7 +1162,7 @@ Essa precisão evita transformar a doutrina em uma fórmula segundo a qual basta
 
 Rashi entende *rav* como uma declaração de alegria suficiente. Os filhos lhe falaram de autoridade sobre o Egito. Israel retém da notícia a vida do filho.
 
-Comparemos as palavras. Os irmãos disseram *od Yossef chai*. O pai diz *od Yossef beni chai*. No centro da frase introduz *beni*, meu filho. A notícia se torna sua.
+Os irmãos disseram *od Yossef chai*, “Yossef ainda vive”. O pai responde *od Yossef beni chai*, “Yossef, meu filho, ainda vive”. Ao inserir *beni*, “meu filho”, no centro da frase, Yaakov faz sua a notícia que recebeu.
 
 Do outro lado da história, Yossef perguntara por *avi*, meu pai. O capítulo une duas pessoas que ainda não se viram fazendo com que cada uma pronuncie a relação que a liga à outra.
 
@@ -1172,7 +1172,7 @@ Em [Vayigash, §131](https://www.zohar.com/zohar/Vayigash/chapters/12), ao comen
 
 Volta aqui a função de Yesod. O filho reencontrado preservou a possibilidade de transmitir vida no lugar em que parecia ter desaparecido. O que o pai verá é alguém cuja existência se tornou sustento para muitas outras existências.
 
-O alcance da palavra vivo cresce ao longo do capítulo. Primeiro é a pergunta do filho pelo pai. Depois é a finalidade do envio de Yossef. Torna-se o anúncio dos irmãos, alcança o espírito de Yaakov e termina na declaração de Israel.
+O sentido da palavra “vivo” se amplia ao longo do capítulo. A vida do pai é o que o filho deseja confirmar, e preservar a vida da família é a finalidade que Yossef reconhece em seu envio ao Egito. Por fim, a notícia de que o filho vive reanima o espírito de Yaakov e ganha voz na declaração de Israel.
 
 #### Quero vê-lo antes de morrer
 
@@ -1180,27 +1180,29 @@ Há uma notável sobriedade na última frase. A alegria não elimina a velhice n
 
 Em 37:35, Yaakov imaginava descer enlutado até o filho no mundo dos mortos. Agora pode descer ao Egito para olhar o filho vivo. A palavra descer atravessou toda a história até mudar de destino.
 
-O capítulo termina antes da partida. Em 46:1, Israel se põe a caminho. Em Beer Sheva, oferece sacrifícios ao Deus de seu pai Yitzchak. E aquele que pediu para ver o filho ouvirá de Elohim que não precisa temer a descida.
+O capítulo termina antes da partida. Em 46:1, Israel se põe a caminho e, em Beer Sheva, oferece sacrifícios ao Deus de seu pai, Yitzchak. Ali, aquele que pediu para ver o filho ouvirá de Elohim que pode descer ao Egito sem medo.
 
-# 4. Síntese dos ensinamentos cabalísticos
+---
 
-## O caminho da abundância
+# Síntese dos ensinamentos cabalísticos
+
+### O caminho da abundância
 
 A primeira imagem do Zohar que nos acompanhou foi a de um rio saindo do Éden. Sua unidade de origem se torna fecunda quando a água chega a lugares distintos. No capítulo, uma única reserva de alimento se desdobra em porções, pão, provisões e sustento prolongado.
 
 Mas o trigo estava no Egito antes que Yehudá se aproximasse. O que faltava?
 
-Faltava uma relação em que um irmão pudesse se responsabilizar pela vida do outro, o provedor pudesse se revelar e o pai pudesse consentir em receber. O encontro de Yesod e Malchut ajuda a compreender por que o Zohar vê uma só história onde poderíamos ver três acontecimentos separados, a defesa de Binyamin, a revelação de Yossef e o retorno do espírito de Yaakov.
+Faltava uma relação em que um irmão pudesse se responsabilizar pela vida do outro, o provedor pudesse se revelar e o pai pudesse consentir em receber. O encontro de Yesod e Malchut ajuda a compreender por que o Zohar vê uma só história na defesa de Binyamin, na revelação de Yossef e no momento em que revive o espírito de Yaakov.
 
-## O caminho da voz
+### O caminho da voz
 
 O capítulo começa com um homem que já não consegue se conter e outros que não conseguem responder. Termina com um pai que volta a dizer o que deseja.
 
 Entre esses extremos, a voz chora, chama, explica, torna-se oração na leitura do Zohar, chega ao palácio, atravessa a estrada na boca dos irmãos e adquire credibilidade naquilo que o pai vê.
 
-A leitura de Rachel e do exílio aprofunda essa trajetória. A interrupção da transmissão aflige tanto os filhos que ficaram sem sustento quanto aquela que já não encontra como lhes dar. Na reunião, também aquele que recebe devolve algo precioso. Ao aceitar o convite, Yaakov devolve a Yossef a possibilidade de ser seu filho.
+A leitura do Zohar sobre o pranto de Rachel e o exílio aprofunda essa trajetória. A interrupção da transmissão aflige tanto os filhos privados de sustento quanto a mãe que já não tem o que lhes dar. No reencontro, quem recebe também tem algo precioso a oferecer. Ao aceitar o convite, Yaakov devolve a Yossef a possibilidade de ser seu filho.
 
-## O caminho da retificação
+### O caminho da retificação
 
 | Na ruptura | No reencontro | O que ainda pede cuidado |
 | --- | --- | --- |
@@ -1210,9 +1212,9 @@ A leitura de Rachel e do exílio aprofunda essa trajetória. A interrupção da 
 | O filho sai e não retorna | O filho envia meios para trazer o pai | Amparar também durante o percurso |
 | O pai interpreta sozinho um sinal | Palavras e sinais chegam juntos | Dar tempo para verificar e responder |
 
-O capítulo 50 impedirá que se confunda reconciliação com ausência definitiva de temor. Depois da morte do pai, os irmãos ainda terão medo de uma vingança. Yossef voltará a chorar e voltará a prometer sustento, incluindo os pequenos. A palavra recebida hoje pode precisar ser confirmada amanhã, quando mudarem as condições que pareciam garanti-la.
+Em Bereshit 50, veremos como o temor pode persistir mesmo depois da reconciliação. Quando o pai morrer, os irmãos voltarão a temer uma vingança, e Yossef, em lágrimas, renovará a promessa de sustentar a todos, inclusive as crianças. A palavra recebida hoje pode precisar de confirmação amanhã, quando mudarem as circunstâncias que pareciam garanti-la.
 
-## Referências para acompanhar o estudo
+### Referências para acompanhar o estudo
 
 - [Torá, Bereshit 45:1–28, com Rashi](https://www.chabad.org/library/bible_cdo/aid/8240/jewish/showrashi/trueChapter-45.htm). Texto hebraico, leitura contextual e tradições midráshicas citadas pelo comentarista. Os paralelos narrativos principais estão em Bereshit 37, 42–44, 46–47 e 50.
 - **Zohar HaKadosh, Vayigash**, conforme a numeração da edição digital com explicações. [§§20–22](https://www.zohar.com/zohar/Vayigash/chapters/2) e [§31](https://www.zohar.com/zohar/Vayigash/verses/31) tratam da aproximação. [§§62–71](https://www.zohar.com/zohar/Vayigash/chapters/7) e [§74](https://www.zohar.com/zohar/Vayigash/chapters/8) desenvolvem a distribuição e o sustento. [§§88–96](https://www.zohar.com/zohar/Vayigash/chapters/9) e [§§97–105](https://www.zohar.com/zohar/Vayigash/chapters/10) acompanham o Templo, as tribos e a voz. [§§112–120](https://www.zohar.com/zohar/Vayigash/chapters/11) e [§131](https://www.zohar.com/zohar/Vayigash/chapters/12) abordam as carroças, a Shechiná e a vida da aliança.
@@ -1221,15 +1223,17 @@ O capítulo 50 impedirá que se confunda reconciliação com ausência definitiv
 - **Baal HaSulam**. [Prefácio à Sabedoria da Cabalá, aula de estudo do item 15](https://kabbalahmedia.info/pt/lessons/series/cu/lzMhWNtl?activeTab=transcription), para a relação entre tela, luz refletida e intenção de doar.
 - **Rabash**. [Sobre o amor dos amigos, artigo 2, 1984](https://files.kabbalahmedia.info/files/eng_book_social-writings_rabash_web.pdf#page=12), sobre a força que o amor manifesto pode comunicar ao grupo.
 
-# 5. Conclusão
+---
+
+# Conclusão
 
 Yaakov enviou um filho para saber como estavam os irmãos e o rebanho. Ao fim de tantos anos, a resposta chega conduzida pelos próprios irmãos.
 
-Eles trazem pão. Trazem as palavras de Yossef. Trazem um lugar para o pai na viagem de volta.
+Com eles chegam o pão, as palavras de Yossef e um lugar reservado para o pai na viagem de volta.
 
-A fome ainda durará. A família ainda terá de descer. Mas, desta vez, quando alguém sair de casa, haverá quem o acompanhe.
+A fome ainda durará e a família terá de descer ao Egito. Desta vez, porém, quando alguém sair de casa, haverá quem o acompanhe.
 
-# 6. Lição espiritual do capítulo para a vida
+### Lição espiritual do capítulo para a vida
 
 **Quando digo a alguém que pode contar comigo, o que essa pessoa já encontra preparado para o caminho?**
 
@@ -1237,15 +1241,14 @@ Pense em uma ocasião em que você fez um convite sincero e recebeu silêncio co
 
 Antes de repetir o convite, procure compreender o percurso do outro. O que ele precisaria atravessar para chegar? Haveria uma dificuldade que você consegue diminuir sem decidir em seu lugar?
 
-Se alguém se afastou do grupo de estudos, por exemplo, pode ter vergonha de voltar depois de perder muitos encontros. Em vez de insistir para que compareça, você pode lhe dizer que guardou a passagem em que pararam e que teria prazer em relê-la junto com ele, se quiser.
+Se alguém se afastou do grupo de estudos, por exemplo, pode ter vergonha de voltar depois de perder muitos encontros. Em vez de insistir para que compareça, você pode lhe dizer que marcou a passagem em que o grupo parou e que, se a pessoa quiser, vocês podem relê-la juntos.
 
-Ao fim do dia, volte a três perguntas.
+Ao fim do dia, retome a experiência à luz de três perguntas.
 
 1. **Que palavra do outro consegui escutar até o fim?** Procure lembrar o que ele realmente disse, inclusive se pediu tempo ou distância.
 2. **Que parte do caminho ajudei a tornar possível?** Identifique um gesto concreto, por menor que tenha sido.
 3. **O que fiz com a resposta que recebi?** Observe se havia espaço para uma escolha diferente da que você esperava.
 
-Há um detalhe precioso na última frase do capítulo. Yossef pediu aos irmãos que trouxessem o pai. Quando a Torá finalmente dá a palavra a Yaakov, é ele quem diz que irá.
+Há um detalhe precioso na última frase do capítulo. Yossef pediu aos irmãos que trouxessem o pai, mas, quando a Torá finalmente dá a palavra a Yaakov, é ele quem diz que irá.
 
 Talvez uma das formas mais delicadas de doar seja preparar com tanto cuidado a viagem que o outro possa, com a própria voz, dizer **“eu vou”**.
--->

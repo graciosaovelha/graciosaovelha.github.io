@@ -109,27 +109,16 @@ src/styles/custom.css
 
 A língua raiz está configurada como `pt-BR`. A estrutura do Starlight permite adicionar outros idiomas posteriormente sem reconstruir o projeto do zero.
 
-<!--
-Prepare a parashá desta semana no padrão Graciosa Ovelha. Se já tiver uma versão dela no nosso acervo original do WordPress, recupe o conteúdo de lá, senão crie do zero.
--->
+<!-- Primeira postagem no novo padrão de plugin: Bereshit 45>
 
 <!--
-@I Prepare Bereshit X no padrão Graciosa Ovelha.
-@I Prepare Shemot X no padrão Graciosa Ovelha.
-@I Prepare Vayikra X no padrão Graciosa Ovelha.
-@I Prepare Bamidbar X no padrão Graciosa Ovelha.
-@I Prepare Devarim X no padrão Graciosa Ovelha.
--->
-
-<!--
-Corrija o texto abaixo referente à introdução de XXXXXX 12. Primeiro, apenas o item 'Introdução' é principal (#), os outros devem ser ###, #### ..., não usamos ## nessa etapa. Também notei que há muitos erros de concordância que estão atrapalhando o entendimento do texto, melhore isso! Também há um uso excessivo de pontos continuativos dentro de um único parágrafo, ajuste para incluir mais vírgulas do que pontos, de uma forma que fique coerente gramaticamente.
-
-Segue a baixo/em anexo o texto a ser corrigido:
+Faça as correções restantes no capítulo da Torá em questão, que está em anexo, e me devolva completo e totalmente corrigido.
 -->
 
 <!--
 draft: false
 status: em-andamento
+draft: false
 status: em-revisao
 status: concluido
 -->
