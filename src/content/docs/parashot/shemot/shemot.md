@@ -15,15 +15,12 @@ sidebar:
 
 **Parashat Shemot** está em **Shemot/Êxodo 1:1–6:1**.
 
-<!-- Os capítulos 1 a 6 ainda constam como rascunhos no GitHub.
-Remova o comentário somente depois de confirmar a publicação dos capítulos.
 - <a href="/torah/shemot/capitulo-01/" target="_blank" rel="noopener noreferrer">Shemot — Capítulo 1</a>
 - <a href="/torah/shemot/capitulo-02/" target="_blank" rel="noopener noreferrer">Shemot — Capítulo 2</a>
 - <a href="/torah/shemot/capitulo-03/" target="_blank" rel="noopener noreferrer">Shemot — Capítulo 3</a>
 - <a href="/torah/shemot/capitulo-04/" target="_blank" rel="noopener noreferrer">Shemot — Capítulo 4</a>
 - <a href="/torah/shemot/capitulo-05/" target="_blank" rel="noopener noreferrer">Shemot — Capítulo 5</a>
 - <a href="/torah/shemot/capitulo-06/" target="_blank" rel="noopener noreferrer">Shemot — Capítulo 6</a>
--->
 
 O nome **Shemot** significa **“Nomes.”**
 
@@ -507,23 +504,19 @@ Moshe não é indiferente à injustiça, mas a força de justiça precisa de dir
 
 A pergunta é: **minha vontade de corrigir injustiça está sendo guiada por sabedoria ou por impulso?**
 
-<!-----
+---
 
 # 25. “Olhou para um lado e para outro”
 
 Antes de agir, Moshe olha para os lados e vê que não há homem.
 
-## Sentido interior
+### Sentido interior
 
-A frase pode ser lida assim:
-
-“Ele viu que não havia ninguém disposto a agir.”
+A frase pode ser lida assim: “Ele viu que não havia ninguém disposto a agir.”
 
 Às vezes, uma pessoa precisa se tornar “alguém” quando todos evitam responsabilidade.
 
-A pergunta é:
-
-**onde estou esperando que outro seja a pessoa responsável, quando talvez eu precise dar um passo correto?**
+A pergunta é: **onde estou esperando que outro seja a pessoa responsável, quando talvez eu precise dar um passo correto?**
 
 ---
 
@@ -534,15 +527,13 @@ No dia seguinte, Moshe vê dois hebreus brigando e pergunta ao agressor:
 > “Por que feres teu próximo?”  
 > **Êxodo 2:13**
 
-## Sentido interior
+### Sentido interior
 
 A opressão externa é grave, mas a ruptura interna também precisa de cura.
 
 Quando pessoas oprimidas começam a ferir umas às outras, o Egito se instala por dentro.
 
-A pergunta é:
-
-**onde a pressão externa está me fazendo descontar em quem está perto de mim?**
+A pergunta é: **onde a pressão externa está me fazendo descontar em quem está perto de mim?**
 
 ---
 
@@ -553,17 +544,13 @@ Um dos hebreus responde a Moshe:
 > “Quem te colocou como homem, príncipe e juiz sobre nós?”  
 > **Êxodo 2:14**
 
-## Sentido espiritual
+### Sentido espiritual
 
-Moshe descobre que ajudar não será simples.
+Moshe descobre que ajudar não será simples. Às vezes, quem tenta reparar encontra resistência.
 
-Às vezes, quem tenta reparar encontra resistência.
+Isso não significa desistir, significa amadurecer.
 
-Isso não significa desistir. Significa amadurecer.
-
-A pergunta é:
-
-**consigo continuar buscando o bem mesmo quando minha primeira tentativa é rejeitada?**
+A pergunta é: **consigo continuar buscando o bem mesmo quando minha primeira tentativa é rejeitada?**
 
 ---
 
@@ -571,7 +558,7 @@ A pergunta é:
 
 Moshe foge do Egito e vai para Midian.
 
-## Sentido cabalístico
+### Sentido cabalístico
 
 Antes de libertar Israel, Moshe precisa sair do Egito em si mesmo.
 
@@ -579,9 +566,7 @@ Ele precisa aprender fora do palácio, fora do poder, fora da reação imediata.
 
 Midian se torna lugar de preparação.
 
-A pergunta é:
-
-**que afastamento ou pausa pode estar me preparando para uma missão maior?**
+A pergunta é: **que afastamento ou pausa pode estar me preparando para uma missão maior?**
 
 ---
 
@@ -589,7 +574,7 @@ A pergunta é:
 
 Moshe chega a um poço. As filhas de Yitro vêm dar água ao rebanho, mas pastores as afastam. Moshe as ajuda e dá água ao rebanho.
 
-## Sentido interior
+### Sentido interior
 
 O poço representa fonte de vida.
 
@@ -597,9 +582,7 @@ Moshe novamente vê injustiça, mas agora sua ação é diferente: ele protege, 
 
 A força dele começa a virar cuidado.
 
-A pergunta é:
-
-**como posso transformar minha força de reação em proteção e sustento?**
+A pergunta é: **como posso transformar minha força de reação em proteção e sustento?**
 
 ---
 
@@ -607,15 +590,13 @@ A pergunta é:
 
 Moshe casa-se com Tziporah e torna-se pastor do rebanho de Yitro.
 
-## Sentido cabalístico
+### Sentido cabalístico
 
 Antes de pastorear Israel, Moshe aprende a pastorear ovelhas.
 
 Liderança espiritual começa cuidando do pequeno, do frágil, do disperso.
 
-A pergunta é:
-
-**que pequena responsabilidade está treinando minha alma para uma missão maior?**
+A pergunta é: **que pequena responsabilidade está treinando minha alma para uma missão maior?**
 
 ---
 
@@ -626,21 +607,13 @@ Moshe chama seu filho de **Gershom**, dizendo:
 > “Fui estrangeiro em terra estranha.”  
 > **Êxodo 2:22**
 
-## Sentido interior
+### Sentido interior
 
-Moshe vive entre identidades:
-
-- hebreu;
-- criado no palácio egípcio;
-- fugitivo;
-- estrangeiro em Midian;
-- futuro redentor.
+Moshe vive entre identidades: hebreu, criado no palácio egípcio, fugitivo, estrangeiro em Midian, futuro redentor.
 
 A pessoa em processo de missão às vezes sente que não pertence totalmente a lugar nenhum.
 
-A pergunta é:
-
-**onde me sinto estrangeiro, e como isso pode me tornar mais sensível ao sofrimento dos outros?**
+A pergunta é: **onde me sinto estrangeiro, e como isso pode me tornar mais sensível ao sofrimento dos outros?**
 
 ---
 
@@ -650,19 +623,17 @@ A Torá diz que, depois de muito tempo, o rei do Egito morreu, e os filhos de Is
 
 > **Êxodo 2:23**
 
-## Sentido cabalístico
+### Sentido cabalístico
 
 O clamor rompe o bloqueio.
 
 Na cabalá, a fala tem poder. Mas antes da fala organizada, há o gemido, o suspiro, o grito da alma.
 
-Às vezes, a pessoa nem consegue formular oração. Só consegue suspirar.
+Às vezes, a pessoa nem consegue formular oração, só consegue suspirar.
 
 Esse suspiro também sobe.
 
-A pergunta é:
-
-**que clamor da minha alma eu preciso permitir que suba a Deus, mesmo sem palavras bonitas?**
+A pergunta é: **que clamor da minha alma eu preciso permitir que suba a Deus, mesmo sem palavras bonitas?**
 
 ---
 
@@ -676,15 +647,13 @@ A Torá usa quatro expressões:
 > Deus conheceu.  
 > **Êxodo 2:24–25**
 
-## Sentido interior
+### Sentido interior
 
 Isso mostra que o sofrimento não está invisível diante de Deus.
 
-“Lembrou” não significa que Deus havia esquecido. Significa que a aliança começa a se manifestar no tempo da redenção.
+“Lembrou” não significa que Deus havia esquecido, significa que a aliança começa a se manifestar no tempo da redenção.
 
-A pergunta é:
-
-**consigo confiar que minha dor pode ser ouvida e vista, mesmo quando a resposta ainda não apareceu?**
+A pergunta é: **consigo confiar que minha dor pode ser ouvida e vista, mesmo quando a resposta ainda não apareceu?**
 
 ---
 
@@ -694,39 +663,29 @@ Moshe pastoreia o rebanho e chega ao monte de Deus. Lá vê uma sarça queimando
 
 > **Êxodo 3:2**
 
-## Sentido cabalístico
+### Sentido cabalístico
 
 A sarça é um arbusto baixo, simples, espinhoso.
 
 Deus poderia aparecer numa árvore majestosa, mas aparece numa sarça.
 
-Isso ensina:
-
-**a Presença Divina está com Israel na dor e na humildade do exílio.**
+Isso ensina que **a Presença Divina está com Israel na dor e na humildade do exílio.**
 
 A sarça que queima e não se consome representa Israel no Egito: cercado de fogo, mas não destruído.
 
 Também representa a alma: pode estar em dor, mas ainda não foi consumida.
 
-A pergunta é:
-
-**que parte de mim está queimando, mas ainda não foi consumida?**
+A pergunta é: **que parte de mim está queimando, mas ainda não foi consumida?**
 
 ---
 
 # 35. A Shechinah na sarça
 
-Na cabalá, falamos da **Shechinah**.
+Na cabalá, falamos da **Shechinah**, que significa Presença Divina habitando o mundo, especialmente nos lugares baixos, feridos e exilados.
 
-**Shechinah** significa Presença Divina habitando o mundo, especialmente nos lugares baixos, feridos e exilados.
+Deus aparece na sarça para mostrar: **Eu estou com vocês no sofrimento. Não estou distante.**
 
-Deus aparece na sarça para mostrar:
-
-**Eu estou com vocês no sofrimento. Não estou distante.**
-
-A pergunta é:
-
-**consigo procurar a presença divina não apenas nos lugares bonitos, mas também nas sarças da vida?**
+A pergunta é: **consigo procurar a presença divina não apenas nos lugares bonitos, mas também nas sarças da vida?**
 
 ---
 
@@ -737,15 +696,13 @@ Moshe diz:
 > “Eu me desviarei para ver esta grande visão...”  
 > **Êxodo 3:3**
 
-## Sentido interior
+### Sentido interior
 
 A revelação começa porque Moshe presta atenção.
 
-Ele poderia passar direto. Mas ele se desvia para ver.
+Ele poderia passar direto, mas ele se desvia para ver.
 
-A pergunta é:
-
-**que sinal de Deus posso estar perdendo porque estou passando rápido demais?**
+A pergunta é: **que sinal de Deus posso estar perdendo porque estou passando rápido demais?**
 
 ---
 
@@ -759,17 +716,15 @@ Deus chama:
 
 **Hineni** significa “eis-me aqui”, presença e disponibilidade.
 
-## Sentido interior
+### Sentido interior
 
 Deus chama Moshe pelo nome.
 
-Shemot começou com nomes. Agora o redentor é chamado pelo nome.
+Shemot começou com nomes, agora o redentor é chamado pelo nome.
 
 A redenção coletiva começa com alguém respondendo ao chamado pessoal.
 
-A pergunta é:
-
-**onde Deus está me chamando pelo nome, e eu preciso responder Hineni?**
+A pergunta é: **onde Deus está me chamando pelo nome, e eu preciso responder Hineni?**
 
 ---
 
@@ -780,23 +735,15 @@ Deus diz:
 > “Tira as sandálias dos teus pés, pois o lugar em que estás é solo sagrado.”  
 > **Êxodo 3:5**
 
-## Sentido cabalístico
+### Sentido cabalístico
 
 As sandálias separam o pé da terra.
 
 Tirar as sandálias significa remover uma camada de separação.
 
-Na linguagem interior:
+Na linguagem interior: tire a dureza, tire a pressa, tire a proteção excessiva, tire o ego, sinta o chão sagrado.
 
-- tire a dureza;
-- tire a pressa;
-- tire a proteção excessiva;
-- tire o ego;
-- sinta o chão sagrado.
-
-A pergunta é:
-
-**que camada preciso remover para perceber que este lugar também pode ser sagrado?**
+A pergunta é: **que camada preciso remover para perceber que este lugar também pode ser sagrado?**
 
 ---
 
@@ -804,13 +751,11 @@ A pergunta é:
 
 O lugar é deserto, mas Deus o chama de santo.
 
-## Sentido interior
+### Sentido interior
 
-Santidade não depende apenas do cenário. Depende da presença.
+Santidade não depende apenas do cenário, depende da presença.
 
-A pergunta é:
-
-**que lugar comum, seco ou difícil pode se tornar sagrado se eu estiver mais presente?**
+A pergunta é: **que lugar comum, seco ou difícil pode se tornar sagrado se eu estiver mais presente?**
 
 ---
 
@@ -821,15 +766,13 @@ Deus diz:
 > “Eu certamente vi a aflição do Meu povo... ouvi seu clamor... conheço suas dores.”  
 > **Êxodo 3:7**
 
-## Sentido espiritual
+### Sentido espiritual
 
-Deus não apenas vê de longe. Ele conhece a dor.
+Deus não apenas vê de longe, ele conhece a dor.
 
 Isso é consolo profundo.
 
-A pergunta é:
-
-**que dor preciso levar diante de Deus sabendo que ela não é invisível?**
+A pergunta é: **que dor preciso levar diante de Deus sabendo que ela não é invisível?**
 
 ---
 
@@ -837,7 +780,7 @@ A pergunta é:
 
 Deus diz que descerá para salvar Israel e levá-lo a uma terra boa e ampla.
 
-## Sentido cabalístico
+### Sentido cabalístico
 
 A redenção começa com uma descida divina.
 
@@ -845,9 +788,7 @@ A luz desce ao lugar de estreiteza para levantar a alma.
 
 Isso é o movimento da Shechinah: Deus acompanha e levanta.
 
-A pergunta é:
-
-**onde preciso permitir que Deus entre na minha estreiteza, em vez de tentar sair sozinho pela força?**
+A pergunta é: **onde preciso permitir que Deus entre na minha estreiteza, em vez de tentar sair sozinho pela força?**
 
 ---
 
@@ -860,15 +801,13 @@ Deus diz:
 
 Moshe é enviado justamente ao lugar do qual fugiu.
 
-## Sentido interior
+### Sentido interior
 
 Muitas vezes, a missão nos leva de volta ao ponto da ferida, mas agora com mais maturidade.
 
-Moshe não volta como fugitivo. Volta como enviado.
+Moshe não volta como fugitivo, volta como enviado.
 
-A pergunta é:
-
-**que lugar antigo preciso reencontrar, não como vítima ou fugitivo, mas como alguém mais consciente?**
+A pergunta é: **que lugar antigo preciso reencontrar, não como vítima ou fugitivo, mas como alguém mais consciente?**
 
 ---
 
@@ -879,11 +818,9 @@ Moshe responde:
 > “Quem sou eu para ir a Faraó?”  
 > **Êxodo 3:11**
 
-## Sentido interior
+### Sentido interior
 
-Moshe sente inadequação.
-
-Isso é muito humano.
+Moshe sente inadequação. Isso é muito humano.
 
 A humildade de Moshe é real, mas Deus não responde dizendo: “Você é poderoso.”
 
@@ -891,11 +828,9 @@ Deus responde:
 
 > “Eu estarei contigo.”
 
-A missão não depende apenas da autoimagem de Moshe. Depende da presença de Deus.
+A missão não depende apenas da autoimagem de Moshe, depende da presença de Deus.
 
-A pergunta é:
-
-**onde estou usando “quem sou eu?” para fugir de uma missão que Deus não pediu que eu fizesse sozinho?**
+A pergunta é: **onde estou usando “quem sou eu?” para fugir de uma missão que Deus não pediu que eu fizesse sozinho?**
 
 ---
 
@@ -906,21 +841,15 @@ Deus diz:
 > “Pois Eu estarei contigo.”  
 > **Êxodo 3:12**
 
-## Sentido cabalístico
+### Sentido cabalístico
 
 Essa é a base da missão.
 
-Não é:
+Não é: “Você consegue porque é forte.”
 
-“Você consegue porque é forte.”
+É: “Você pode ir porque não estará sozinho.”
 
-É:
-
-“Você pode ir porque não estará sozinho.”
-
-A pergunta é:
-
-**que passo eu poderia dar se realmente lembrasse que Deus está comigo?**
+A pergunta é: **que passo eu poderia dar se realmente lembrasse que Deus está comigo?**
 
 ---
 
@@ -934,29 +863,15 @@ Deus responde:
 > **“Serei o que serei”** ou **“Estarei sendo o que estarei sendo.”**  
 > **Êxodo 3:14**
 
-## Sentido cabalístico
+### Sentido cabalístico
 
-Esse Nome é profundo.
+Esse Nome é profundo. Ele mostra Deus como presença viva no processo.
 
-Ele mostra Deus como presença viva no processo.
+Não apenas “Eu fui”, não apenas “Eu serei um dia”, mas **“Eu estou com vocês no processo de tornar-se”**.
 
-Não apenas:
+Em linguagem simples: **Deus está presente no caminho, não só no final.**
 
-“Eu fui.”  
-Não apenas:  
-“Eu serei um dia.”
-
-Mas:
-
-**Eu estou com vocês no processo de tornar-se.**
-
-Em linguagem simples:
-
-**Deus está presente no caminho, não só no final.**
-
-A pergunta é:
-
-**consigo confiar em Deus enquanto ainda estou me tornando livre, e não apenas depois de estar livre?**
+A pergunta é: **consigo confiar em Deus enquanto ainda estou me tornando livre, e não apenas depois de estar livre?**
 
 ---
 
@@ -966,20 +881,18 @@ A redenção não acontecerá em um único instante.
 
 Haverá etapas:
 
-- falar com o povo;
-- falar com Faraó;
-- enfrentar resistência;
-- pragas;
-- saída;
-- mar;
-- deserto;
-- Sinai.
+1. falar com o povo;
+2. falar com Faraó;
+3. enfrentar resistência;
+4. pragas;
+5. saída;
+6. mar;
+7. deserto;
+8. Sinai.
 
 Deus revela um Nome ligado ao processo porque a alma precisa suportar o caminho.
 
-A pergunta é:
-
-**em que área preciso aceitar processo, em vez de exigir libertação imediata e completa?**
+A pergunta é: **em que área preciso aceitar processo, em vez de exigir libertação imediata e completa?**
 
 ---
 
@@ -987,15 +900,13 @@ A pergunta é:
 
 Deus manda Moshe reunir os anciãos e dizer que Deus viu o que acontece no Egito.
 
-## Sentido interior
+### Sentido interior
 
 A redenção precisa de comunicação.
 
-Não basta Moshe ter uma revelação sozinho. Ele precisa transmitir.
+Não basta Moshe ter uma revelação sozinho, ele precisa transmitir.
 
-A pergunta é:
-
-**que verdade recebi e preciso comunicar com responsabilidade?**
+A pergunta é: **que verdade recebi e preciso comunicar com responsabilidade?**
 
 ---
 
@@ -1003,17 +914,13 @@ A pergunta é:
 
 Deus orienta Moshe a pedir a Faraó que deixe o povo ir servir a Deus no deserto.
 
-## Sentido interior
+### Sentido interior
 
-A liberdade não é apenas “sair de algo”.
+A liberdade não é apenas “sair de algo”, é sair para servir a algo maior.
 
-É sair para servir a algo maior.
+Na Torá, liberdade não é ausência de compromisso, é a possibilidade de servir ao Criador com dignidade.
 
-Na Torá, liberdade não é ausência de compromisso. É a possibilidade de servir ao Criador com dignidade.
-
-A pergunta é:
-
-**para que quero ser livre?**
+A pergunta é: **para que quero ser livre?**
 
 Se a pessoa não sabe para que quer ser livre, pode sair de um Faraó e cair em outro.
 
@@ -1026,45 +933,27 @@ Moshe diz:
 > “Eles não acreditarão em mim.”  
 > **Êxodo 4:1**
 
-## Sentido interior
+### Sentido interior
 
-Moshe teme não ser ouvido.
+Moshe teme não ser ouvido. Isso é comum quando alguém carrega uma missão.
 
-Isso é comum quando alguém carrega uma missão.
-
-A pergunta é:
-
-**que medo de não ser acreditado está me impedindo de falar ou agir com verdade?**
+A pergunta é: **que medo de não ser acreditado está me impedindo de falar ou agir com verdade?**
 
 ---
 
 # 50. Os sinais dados a Moshe
 
-Deus dá sinais a Moshe:
+Deus dá sinais a Moshe: o cajado que muda, a mão que muda e é restaurada e a água que se transformará em sinal.
 
-- o cajado que muda;
-- a mão que muda e é restaurada;
-- a água que se transformará em sinal.
-
-## Sentido cabalístico
+### Sentido cabalístico
 
 Esses sinais mostram que aquilo que parece fixo pode mudar.
 
-## Cajado
+- **Cajado:** Representa apoio, autoridade e direção.
+- **Mão:** Representa ação.
+- **Água:** Representa fluxo, vida e consciência.
 
-Representa apoio, autoridade e direção.
-
-## Mão
-
-Representa ação.
-
-## Água
-
-Representa fluxo, vida e consciência.
-
-A pergunta é:
-
-**que apoio, ação ou fluxo em minha vida precisa ser transformado para servir à libertação?**
+A pergunta é: **que apoio, ação ou fluxo em minha vida precisa ser transformado para servir à libertação?**
 
 ---
 
@@ -1077,7 +966,7 @@ Moshe diz:
 
 Ele sente dificuldade com a fala.
 
-## Sentido cabalístico
+### Sentido cabalístico
 
 O exílio do Egito é também exílio da fala.
 
@@ -1092,9 +981,7 @@ Quando a alma está oprimida, a fala fica presa:
 
 Moshe, o libertador, também precisa de cura na fala.
 
-A pergunta é:
-
-**que verdade está presa na minha boca?**
+A pergunta é: **que verdade está presa na minha boca?**
 
 ---
 
@@ -1105,35 +992,27 @@ Deus diz:
 > “Quem deu boca ao homem?... Não sou Eu, Hashem?”  
 > **Êxodo 4:11**
 
-## Sentido interior
+### Sentido interior
 
 A fala é dom divino.
 
 Mesmo quando a fala é difícil, Deus pode orientar.
 
-A pergunta é:
-
-**como posso entregar minha fala a Deus antes de falar?**
+A pergunta é: **como posso entregar minha fala a Deus antes de falar?**
 
 ---
 
 # 53. Aharon como ajuda
 
-Deus envia Aharon para ajudar Moshe.
+Deus envia Aharon para ajudar Moshe. Aharon falará por Moshe.
 
-Aharon falará por Moshe.
+### Sentido espiritual
 
-## Sentido espiritual
-
-A missão não precisa ser solitária.
-
-Moshe precisa de Aharon.
+A missão não precisa ser solitária. Moshe precisa de Aharon.
 
 Isso ensina humildade: aceitar apoio não diminui a missão.
 
-A pergunta é:
-
-**quem é meu Aharon, a ajuda legítima que preciso aceitar para cumprir melhor minha missão?**
+A pergunta é: **quem é meu Aharon, a ajuda legítima que preciso aceitar para cumprir melhor minha missão?**
 
 ---
 
@@ -1141,15 +1020,13 @@ A pergunta é:
 
 Moshe retorna com sua família e com o cajado de Deus na mão.
 
-## Sentido interior
+### Sentido interior
 
 O cajado que era instrumento de pastor agora se torna instrumento de missão.
 
-Deus não descarta a vida anterior de Moshe. Ele a transforma.
+Deus não descarta a vida anterior de Moshe, ele a transforma.
 
-A pergunta é:
-
-**que experiência comum da minha vida pode se tornar instrumento sagrado?**
+A pergunta é: **que experiência comum da minha vida pode se tornar instrumento sagrado?**
 
 ---
 
@@ -1157,15 +1034,13 @@ A pergunta é:
 
 Aharon vai ao encontro de Moshe no monte de Deus e o beija.
 
-## Sentido interior
+### Sentido interior
 
 Antes de enfrentar Faraó, Moshe recebe encontro, parceria e afeto.
 
 A redenção precisa de vínculos.
 
-A pergunta é:
-
-**que parceria fortalece minha coragem antes de enfrentar uma pressão maior?**
+A pergunta é: **que parceria fortalece minha coragem antes de enfrentar uma pressão maior?**
 
 ---
 
@@ -1175,13 +1050,11 @@ Moshe e Aharon falam ao povo, mostram os sinais, e o povo acredita.
 
 O povo se inclina e se prostra ao ouvir que Deus viu sua aflição.
 
-## Sentido interior
+### Sentido interior
 
 Antes mesmo da saída, há um primeiro movimento de redenção: o povo acredita que foi visto.
 
-A pergunta é:
-
-**o que muda em mim quando acredito que minha dor foi vista por Deus?**
+A pergunta é: **o que muda em mim quando acredito que minha dor foi vista por Deus?**
 
 ---
 
@@ -1192,24 +1065,20 @@ Eles dizem:
 > “Assim disse Hashem, Deus de Israel: deixa Meu povo ir, para que Me celebre no deserto.”  
 > **Êxodo 5:1**
 
-## Sentido espiritual
+### Sentido espiritual
 
-A primeira exigência da redenção é tempo e espaço para servir a Deus.
-
-Faraó não suporta isso.
+A primeira exigência da redenção é tempo e espaço para servir a Deus. Faraó não suporta isso.
 
 O Faraó interior também não suporta quando você diz:
 
-“Preciso de tempo para Deus.”  
-“Preciso parar.”  
-“Preciso orar.”  
-“Preciso estudar.”  
-“Preciso respirar.”  
-“Preciso lembrar minha alma.”
+- “Preciso de tempo para Deus.”  
+- “Preciso parar.”  
+- “Preciso orar.”  
+- “Preciso estudar.”  
+- “Preciso respirar.”  
+- “Preciso lembrar minha alma.”
 
-A pergunta é:
-
-**que Faraó em mim não quer permitir espaço para Deus?**
+A pergunta é: **que Faraó em mim não quer permitir espaço para Deus?**
 
 ---
 
@@ -1220,17 +1089,15 @@ Faraó responde:
 > “Quem é Hashem para que eu ouça Sua voz?”  
 > **Êxodo 5:2**
 
-## Sentido interior
+### Sentido interior
 
 Essa é a voz do ego fechado.
 
-“Quem é Deus para interromper minha produtividade?”  
-“Quem é Deus para limitar meu desejo?”  
-“Quem é Deus para dizer que eu não controlo tudo?”
+- “Quem é Deus para interromper minha produtividade?”  
+- “Quem é Deus para limitar meu desejo?”  
+- “Quem é Deus para dizer que eu não controlo tudo?”
 
-A pergunta é:
-
-**onde minha vontade age como se não precisasse ouvir nada acima dela?**
+A pergunta é: **onde minha vontade age como se não precisasse ouvir nada acima dela?**
 
 ---
 
@@ -1240,24 +1107,15 @@ Depois do pedido de Moshe, Faraó piora as condições do povo.
 
 Ele manda que façam a mesma quantidade de trabalho com menos recursos.
 
-## Sentido interior
+### Sentido interior
 
 Às vezes, quando a libertação começa, a pressão aumenta.
 
-Isso não significa que o caminho está errado. Significa que o Faraó percebeu que está perdendo domínio.
+Isso não significa que o caminho está errado, significa que o Faraó percebeu que está perdendo domínio.
 
-Na vida interior, quando você começa a mudar, a velha voz pode intensificar:
+Na vida interior, quando você começa a mudar, a velha voz pode intensificar mais ansiedade, mais distração, mais medo, mais culpa, mais resistência, mais pensamentos de desistência.
 
-- mais ansiedade;
-- mais distração;
-- mais medo;
-- mais culpa;
-- mais resistência;
-- mais pensamentos de desistência.
-
-A pergunta é:
-
-**que pressão aumentou justamente depois que comecei a buscar liberdade?**
+A pergunta é: **que pressão aumentou justamente depois que comecei a buscar liberdade?**
 
 ---
 
@@ -1265,11 +1123,9 @@ A pergunta é:
 
 O povo precisa produzir sem receber os materiais necessários.
 
-## Sentido interior
+### Sentido interior
 
-Esse é um símbolo forte da escravidão moderna também:
-
-exigir resultado sem dar alma, descanso, sentido ou recursos.
+Esse é um símbolo forte da escravidão moderna também: exigir resultado sem dar alma, descanso, sentido ou recursos.
 
 A pessoa começa a tentar fabricar “tijolos” sem palha:
 
@@ -1280,9 +1136,7 @@ A pessoa começa a tentar fabricar “tijolos” sem palha:
 - dar sem receber;
 - agir sem sentido.
 
-A pergunta é:
-
-**onde estou tentando produzir sem receber o alimento necessário para minha alma?**
+A pergunta é: **onde estou tentando produzir sem receber o alimento necessário para minha alma?**
 
 ---
 
@@ -1290,19 +1144,17 @@ A pergunta é:
 
 Os supervisores hebreus ficam angustiados e culpam Moshe e Aharon por piorar a situação.
 
-## Sentido interior
+### Sentido interior
 
 Quando a pressão aumenta, a pessoa pode culpar justamente a parte que iniciou a libertação.
 
 Exemplo:
 
-“Desde que comecei a mudar, tudo piorou.”  
-“Melhor eu voltar ao antigo.”  
-“Essa busca espiritual só complicou minha vida.”
+- “Desde que comecei a mudar, tudo piorou.”  
+- “Melhor eu voltar ao antigo.”  
+- “Essa busca espiritual só complicou minha vida.”
 
-A pergunta é:
-
-**estou confundindo resistência do Egito com prova de que a libertação não é verdadeira?**
+A pergunta é: **estou confundindo resistência do Egito com prova de que a libertação não é verdadeira?**
 
 ---
 
@@ -1313,17 +1165,15 @@ Moshe volta a Deus e diz:
 > “Por que fizeste mal a este povo? Por que me enviaste?”  
 > **Êxodo 5:22**
 
-## Sentido espiritual
+### Sentido espiritual
 
 Moshe fala com Deus com honestidade.
 
-Ele não entende. Ele sofre com a dor do povo.
+Ele não entende, ele sofre com a dor do povo.
 
 Isso ensina que uma relação verdadeira com Deus pode incluir pergunta difícil.
 
-A pergunta é:
-
-**consigo levar minha confusão a Deus sem abandonar a missão?**
+A pergunta é: **consigo levar minha confusão a Deus sem abandonar a missão?**
 
 ---
 
@@ -1331,17 +1181,15 @@ A pergunta é:
 
 Moshe diz que, desde que falou com Faraó, a situação piorou.
 
-## Sentido interior
+### Sentido interior
 
-Moshe esperava talvez uma melhora imediata. Mas a redenção começa com confronto.
+Moshe esperava talvez uma melhora imediata, mas a redenção começa com confronto.
 
 Às vezes, a verdade primeiro revela a profundidade da prisão.
 
-A pergunta é:
+A pergunta é: **que problema ficou mais visível depois que comecei a buscar cura?**
 
-**que problema ficou mais visível depois que comecei a buscar cura?**
-
-Isso não significa que piorou por causa da cura. Significa que a luz mostrou o que estava escondido.
+Isso não significa que piorou por causa da cura, significa que a luz mostrou o que estava escondido.
 
 ---
 
@@ -1352,17 +1200,15 @@ A parashá termina com Deus dizendo:
 > “Agora verás o que farei a Faraó...”  
 > **Êxodo 6:1**
 
-## Sentido cabalístico
+### Sentido cabalístico
 
 A palavra “agora” é muito forte.
 
 Depois da piora, começa uma nova etapa da revelação.
 
-A redenção não foi cancelada. Está prestes a se manifestar com mais força.
+A redenção não foi cancelada, está prestes a se manifestar com mais força.
 
-A pergunta é:
-
-**consigo permanecer no processo até o “agora verás” de Deus?**
+A pergunta é: **consigo permanecer no processo até o “agora verás” de Deus?**
 
 ---
 
@@ -1380,9 +1226,7 @@ Na linguagem cabalística:
 - **Tikun** é correção e realinhamento.
 - **Ehyeh** é o Nome ligado à presença de Deus no processo: “Eu estarei.”
 
-Em linguagem simples:
-
-**o Egito tenta apagar nomes; Deus chama Moshe pelo nome e começa a libertação.**
+Em linguagem simples: **o Egito tenta apagar nomes, Deus chama Moshe pelo nome e começa a libertação.**
 
 ---
 
@@ -1390,81 +1234,29 @@ Em linguagem simples:
 
 Shemot apresenta um caminho completo:
 
-## 1. Nomes
-
-A identidade é preservada.
-
-## 2. Crescimento
-
-Israel frutifica no Egito.
-
-## 3. Medo de Faraó
-
-O ego tenta controlar a vida que cresce.
-
-## 4. Escravidão
-
-A alma é apertada por trabalho sem liberdade.
-
-## 5. Parteiras
-
-A coragem discreta protege a vida.
-
-## 6. Moshe nasce
-
-A redenção começa pequena e escondida.
-
-## 7. Cesta nas águas
-
-A vida frágil precisa de proteção.
-
-## 8. Filha de Faraó
-
-A compaixão aparece em lugar inesperado.
-
-## 9. Moshe vê
-
-A missão começa quando ele percebe a dor.
-
-## 10. Midian
-
-A força de Moshe amadurece.
-
-## 11. Sarça ardente
-
-Deus aparece no lugar baixo e não consumido.
-
-## 12. Hineni
-
-Moshe responde ao chamado.
-
-## 13. Ehyeh
-
-Deus revela que estará no processo.
-
-## 14. Fala presa
-
-Moshe teme não conseguir falar.
-
-## 15. Aharon
-
-A missão recebe parceria.
-
-## 16. Faraó resiste
-
-A pressão aumenta antes da libertação.
-
-## 17. Agora verás
-
-A redenção entra em nova etapa.
+1. **Nomes:** A identidade é preservada.
+2. **Crescimento:** Israel frutifica no Egito.
+3. **Medo de Faraó:** O ego tenta controlar a vida que cresce.
+4. **Escravidão:** A alma é apertada por trabalho sem liberdade.
+5. **Parteiras:** A coragem discreta protege a vida.
+6. **Moshe nasce:** A redenção começa pequena e escondida.
+7. **Cesta nas águas:** A vida frágil precisa de proteção.
+8. **Filha de Faraó:** A compaixão aparece em lugar inesperado.
+9. **Moshe vê:** A missão começa quando ele percebe a dor.
+10. **Midian:** A força de Moshe amadurece.
+11. **Sarça ardente:** Deus aparece no lugar baixo e não consumido.
+12. **Hineni:** Moshe responde ao chamado.
+13. **Ehyeh:** Deus revela que estará no processo.
+14. **Fala presa:** Moshe teme não conseguir falar.
+15. **Aharon:** A missão recebe parceria.
+16. **Faraó resiste:** A pressão aumenta antes da libertação.
+17. **Agora verás:** A redenção entra em nova etapa.
 
 ---
 
 # 67. A mensagem central de Shemot
 
-A mensagem central é:
-
-**a redenção começa quando a alma recupera seu nome, o clamor sobe, alguém aceita ver a dor, e Deus revela que está presente dentro do processo, mesmo antes da saída completa.**
+A mensagem central é: **a redenção começa quando a alma recupera seu nome, o clamor sobe, alguém aceita ver a dor, e Deus revela que está presente dentro do processo, mesmo antes da saída completa.**
 
 Shemot ensina que:
 
@@ -1487,108 +1279,63 @@ Shemot ensina que:
 - às vezes a pressão aumenta antes da libertação;
 - Deus diz: “Agora verás.”
 
-Em linguagem simples:
-
-**Shemot pergunta se você consegue ouvir seu nome dentro do Egito e responder ao chamado de liberdade mesmo antes de ver a saída completa.**
+Em linguagem simples: **Shemot pergunta se você consegue ouvir seu nome dentro do Egito e responder ao chamado de liberdade mesmo antes de ver a saída completa.**
 
 ---
 
 # 68. O que trabalhar em si nesta semana
 
-## 1. Recuperar seu nome interior
+### 1. Recuperar seu nome interior
 
-Pergunte:
-
-**quem sou eu além das pressões, funções e medos?**
+Pergunte: **quem sou eu além das pressões, funções e medos?**
 
 Escolha uma qualidade verdadeira da sua alma para lembrar durante a semana.
 
----
+### 2. Identificar seu Egito
 
-## 2. Identificar seu Egito
+Observe onde você está em estreiteza: excesso de cobrança, falta de descanso, medo, controle, dependência de aprovação, trabalho sem alma, fala presa.
 
-Observe onde você está em estreiteza:
-
-- excesso de cobrança;
-- falta de descanso;
-- medo;
-- controle;
-- dependência de aprovação;
-- trabalho sem alma;
-- fala presa.
-
----
-
-## 3. Proteger uma vida nova
+### 3. Proteger uma vida nova
 
 Escolha algo pequeno e bom que está nascendo em você.
 
 Proteja com silêncio, rotina, oração ou limite.
 
----
+### 4. Ser como Shifrah e Puah
 
-## 4. Ser como Shifrah e Puah
-
-Ajude algo bom a nascer.
-
-Pode ser em você ou em outra pessoa.
+Ajude algo bom a nascer. Pode ser em você ou em outra pessoa.
 
 Use cuidado e fala suave.
 
----
-
-## 5. Ver como Moshe
+### 5. Ver como Moshe
 
 Não desvie os olhos de uma dor que pede responsabilidade.
 
-Ver não significa resolver tudo. Significa não viver anestesiado.
+Ver não significa resolver tudo, significa não viver anestesiado.
 
----
+### 6. Transformar reação em cuidado
 
-## 6. Transformar reação em cuidado
+Quando sentir raiva de uma injustiça, pergunte: **qual ação protege vida sem ser apenas impulso?**
 
-Quando sentir raiva de uma injustiça, pergunte:
-
-**qual ação protege vida sem ser apenas impulso?**
-
----
-
-## 7. Parar diante da sarça
+### 7. Parar diante da sarça
 
 Durante a semana, desacelere para perceber sinais de Deus em lugares comuns.
 
----
+### 8. Tirar as sandálias
 
-## 8. Tirar as sandálias
+Remova uma camada de dureza: orgulho, pressa, defesa, cinismo, frieza, distração.
 
-Remova uma camada de dureza:
-
-- orgulho;
-- pressa;
-- defesa;
-- cinismo;
-- frieza;
-- distração.
-
----
-
-## 9. Curar a fala
+### 9. Curar a fala
 
 Escolha uma verdade que está presa e comece a expressá-la com sabedoria.
 
 Pode ser em oração primeiro.
 
----
+### 10. Aceitar ajuda de Aharon
 
-## 10. Aceitar ajuda de Aharon
+Não tente cumprir sua missão sozinho, procure apoio correto.
 
-Não tente cumprir sua missão sozinho.
-
-Procure apoio correto.
-
----
-
-## 11. Não desistir quando Faraó aumenta a pressão
+### 11. Não desistir quando Faraó aumenta a pressão
 
 Se a resistência aumentou depois que você começou a mudar, não conclua automaticamente que estava errado.
 
@@ -1598,116 +1345,97 @@ Observe, ore e continue com sabedoria.
 
 # 69. Exercício prático da manhã
 
-1\. Qual é meu nome interior hoje?
+```
+1. Qual é meu nome interior hoje?
 
-O que essa pergunta quer dizer:
 Pense numa qualidade verdadeira da sua alma que não depende da pressão externa.
 
-Exemplo simples:
 “Meu nome interior hoje é coragem.”
 “É honestidade.”
 “É compaixão.”
 “É alguém que está aprendendo a sair do medo.”
 “É alguém que ainda tem centelha.”
 
-2\. Qual é meu Egito hoje?
+2. Qual é meu Egito hoje?
 
-O que essa pergunta quer dizer:
 Identifique onde você sente aperto, controle, medo ou falta de liberdade.
 
-Exemplo simples:
 “Meu Egito é a ansiedade.”
 “É uma rotina sem alma.”
 “É a necessidade de aprovação.”
 “É o medo de falar.”
 “É trabalhar sem descanso interior.”
 
-3\. Que Faraó tenta me governar?
+3. Que Faraó tenta me governar?
 
-O que essa pergunta quer dizer:
 Faraó é a voz que não quer deixar sua alma servir a Deus.
 
-Exemplo simples:
 “O Faraó da pressa.”
 “O Faraó do controle.”
 “O Faraó da culpa.”
 “O Faraó da comparação.”
 “O Faraó que diz: ‘não pare para orar’.”
 
-4\. Que vida nova preciso proteger hoje?
+4. Que vida nova preciso proteger hoje?
 
-O que essa pergunta quer dizer:
 Pense em algo bom, pequeno e frágil que está começando.
 
-Exemplo simples:
 “Uma nova rotina de estudo.”
 “Uma vontade de orar.”
 “Uma relação em cura.”
 “Uma decisão de falar melhor.”
 “Uma esperança que ainda está frágil.”
 
-5\. Como posso ser Shifrah ou Puah hoje?
+5. Como posso ser Shifrah ou Puah hoje?
 
-O que essa pergunta quer dizer:
 Escolha uma forma de ajudar algo bom a nascer com cuidado e fala suave.
 
-Exemplo simples:
 “Vou encorajar alguém.”
 “Vou falar comigo com menos dureza.”
 “Vou proteger uma boa decisão.”
 “Vou ajudar uma pessoa sem esmagá-la com críticas.”
 
-6\. Que dor preciso ver em vez de evitar?
+6. Que dor preciso ver em vez de evitar?
 
-O que essa pergunta quer dizer:
 Moshe saiu e viu o sofrimento dos seus irmãos. Pense no que você evita enxergar.
 
-Exemplo simples:
 “Preciso ver que estou cansado.”
 “Preciso ver que alguém perto de mim precisa de ajuda.”
 “Preciso ver uma injustiça que tenho ignorado.”
 “Preciso ver uma dor minha sem fugir para distrações.”
 
-7\. Minha reação precisa virar que tipo de cuidado?
+7. Minha reação precisa virar que tipo de cuidado?
 
-O que essa pergunta quer dizer:
 Se você sente raiva, indignação ou incômodo, pergunte como isso pode virar ação sábia.
 
-Exemplo simples:
 “Em vez de gritar, vou colocar limite.”
 “Em vez de atacar, vou proteger.”
 “Em vez de reclamar, vou organizar uma ajuda.”
 “Em vez de explodir, vou falar com clareza.”
 
-8\. Que sarça preciso parar para observar?
+8. Que sarça preciso parar para observar?
 
-O que essa pergunta quer dizer:
 Procure um sinal simples de Deus no meio do dia. Algo que normalmente você passaria direto.
 
-Exemplo simples:
 “Uma conversa que me chama atenção.”
 “Um incômodo repetido.”
 “Uma pequena luz no meio da dificuldade.”
 “Um momento de silêncio que pede oração.”
 
-9\. Que sandália preciso tirar?
+9. Que sandália preciso tirar?
 
-O que essa pergunta quer dizer:
 Escolha uma camada que separa você da presença divina.
 
-Exemplo simples:
 “Preciso tirar a pressa.”
 “Preciso tirar o orgulho.”
 “Preciso tirar a defesa.”
 “Preciso tirar a frieza.”
 “Preciso tirar a ideia de que nada é sagrado.”
 
-10\. Que verdade está presa na minha boca?
+10. Que verdade está presa na minha boca?
 
-O que essa pergunta quer dizer:
 Pense em algo que você precisa dizer, pelo menos primeiro a Deus.
 
-Exemplo simples:
 “Estou com medo.”
 “Preciso de ajuda.”
 “Estou cansado.”
@@ -1715,172 +1443,144 @@ Exemplo simples:
 “Preciso pedir perdão.”
 “Preciso dizer um limite.”
 
-11\. Quem pode ser meu Aharon hoje?
+11. Quem pode ser meu Aharon hoje?
 
-O que essa pergunta quer dizer:
 Pense em alguém ou algum apoio que pode ajudar sua fala, missão ou coragem.
 
-Exemplo simples:
 “Um amigo sábio.”
 “Um professor.”
 “Uma pessoa que me ajuda a organizar ideias.”
 “Uma oração escrita.”
 “Alguém que fala comigo com verdade.”
 
-12\. Para que eu quero ser livre?
+12. Para que eu quero ser livre?
 
-O que essa pergunta quer dizer:
 Liberdade na Torá é sair do Egito para servir a Deus. Pense no propósito da sua liberdade.
 
-Exemplo simples:
 “Quero ser livre para orar com mais verdade.”
 “Para cuidar melhor da minha casa.”
 “Para estudar.”
 “Para falar com honestidade.”
 “Para servir sem medo.”
+```
 
 ---
 
 # 70. Exercício prático da noite
 
-1\. Lembrei meu nome interior hoje?
+```
+1. Lembrei meu nome interior hoje?
 
-O que essa pergunta quer dizer:
 Veja se você viveu conectado à sua identidade verdadeira ou se se perdeu na pressão.
 
-Exemplo de resposta:
 “Lembrei que sou mais do que minha ansiedade.”
 “Agi como se eu fosse apenas obrigação.”
 “Consegui agir com compaixão.”
 “Esqueci minha centelha, mas percebi isso agora.”
 
-2\. O Egito me apertou de que forma?
+2. O Egito me apertou de que forma?
 
-O que essa pergunta quer dizer:
 Observe onde você sentiu estreiteza, controle ou falta de liberdade.
 
-Exemplo de resposta:
 “A pressa me apertou.”
 “A necessidade de agradar me prendeu.”
 “O medo de falar me calou.”
 “Uma rotina pesada me consumiu.”
 
-3\. Obedeci ao Faraó ou à minha alma?
+3. Obedeci ao Faraó ou à minha alma?
 
-O que essa pergunta quer dizer:
 Veja se a voz do controle governou ou se você conseguiu escolher algo mais livre.
 
-Exemplo de resposta:
 “Obedeci à culpa.”
 “Escolhi parar e orar.”
 “Deixei a comparação mandar.”
 “Fiz uma pequena escolha de liberdade.”
 
-4\. Protegi a vida nova que está nascendo?
+4. Protegi a vida nova que está nascendo?
 
-O que essa pergunta quer dizer:
 Veja se cuidou da prática, esperança ou mudança frágil.
 
-Exemplo de resposta:
 “Protegi meu tempo de estudo.”
 “Falei sobre algo frágil com quem não cuidou bem.”
 “Alimentei minha esperança.”
 “Abandonei a pequena mudança por pressão.”
 
-5\. Fui Shifrah ou Puah para alguém ou para mim?
+5. Fui Shifrah ou Puah para alguém ou para mim?
 
-O que essa pergunta quer dizer:
 Observe se ajudou algo bom a nascer com cuidado e fala suave.
 
-Exemplo de resposta:
 “Encorajei alguém.”
 “Falei comigo de forma cruel.”
 “Apoiei uma mudança pequena.”
 “Usei palavras que deram vida.”
 
-6\. Vi uma dor que eu costumava evitar?
+6. Vi uma dor que eu costumava evitar?
 
-O que essa pergunta quer dizer:
 Veja se você teve coragem de enxergar sofrimento sem fugir.
 
-Exemplo de resposta:
 “Percebi meu cansaço real.”
 “Vi que alguém precisava de escuta.”
 “Evitei olhar para uma situação difícil.”
 “Reconheci uma dor que eu escondia.”
 
-7\. Minha indignação virou cuidado ou impulso?
+7. Minha indignação virou cuidado ou impulso?
 
-O que essa pergunta quer dizer:
 Observe se sua força protegeu ou apenas reagiu.
 
-Exemplo de resposta:
 “Coloquei limite com clareza.”
 “Explodi.”
 “Transformei raiva em ação útil.”
 “Fiquei paralisado, mas vi que preciso agir melhor.”
 
-8\. Parei para observar alguma sarça?
+8. Parei para observar alguma sarça?
 
-O que essa pergunta quer dizer:
 Procure um momento em que você prestou atenção a um sinal de Deus ou a uma pequena luz.
 
-Exemplo de resposta:
 “Uma conversa me despertou.”
 “Um silêncio me chamou para oração.”
 “Passei correndo pelo dia.”
 “Percebi uma luz numa situação difícil.”
 
-9\. Tirei alguma sandália?
+9. Tirei alguma sandália?
 
-O que essa pergunta quer dizer:
 Veja se removeu uma camada de dureza, pressa ou ego.
 
-Exemplo de resposta:
 “Falei com menos defesa.”
 “Continuei com pressa.”
 “Deixei o orgulho cair um pouco.”
 “Consegui tratar um lugar comum como sagrado.”
 
-10\. Expressei alguma verdade presa?
+10. Expressei alguma verdade presa?
 
-O que essa pergunta quer dizer:
 Veja se sua fala deu algum passo de liberdade.
 
-Exemplo de resposta:
 “Orei minha verdade.”
 “Disse que precisava de ajuda.”
 “Continuei calado por medo.”
 “Falei um limite com respeito.”
 
-11\. Aceitei ajuda de Aharon?
+11. Aceitei ajuda de Aharon?
 
-O que essa pergunta quer dizer:
 Observe se aceitou apoio ou tentou carregar tudo sozinho.
 
-Exemplo de resposta:
 “Pedi conselho.”
 “Aceitei ajuda.”
 “Quis fazer tudo sozinho.”
 “Percebi quem pode me ajudar amanhã.”
 
-12\. A pressão aumentou depois de eu buscar liberdade?
+12. A pressão aumentou depois de eu buscar liberdade?
 
-O que essa pergunta quer dizer:
 Veja se alguma resistência apareceu justamente depois de um passo bom.
 
-Exemplo de resposta:
 “Depois que tentei mudar, senti mais ansiedade.”
 “Uma velha tentação voltou forte.”
 “Faraó aumentou os tijolos.”
 “Percebi que resistência não significa que devo desistir.”
 
-13\. O que fiz hoje para servir a Deus com mais liberdade?
+13. O que fiz hoje para servir a Deus com mais liberdade?
 
-O que essa pergunta quer dizer:
 Procure uma ação que mostrou que sua liberdade tem propósito.
 
-Exemplo simples:
 “Orei.”
 “Estudei.”
 “Falei com mais verdade.”
@@ -1888,112 +1588,29 @@ Exemplo simples:
 “Fiz uma bondade sem medo.”
 “Disse não a uma pressão.”
 
-14\. Onde preciso esperar o “agora verás”?
+14. Onde preciso esperar o “agora verás”?
 
-O que essa pergunta quer dizer:
 Pense numa área em que a redenção ainda não apareceu, mas você precisa permanecer no processo.
 
-Exemplo simples:
 “Uma mudança ainda está difícil.”
 “Uma conversa ainda não se resolveu.”
 “Uma prática ainda é frágil.”
 “Preciso continuar sem exigir ver tudo hoje.”
+```
 
 ---
 
-# 71. Versão curta para usar todos os dias
+# 71. Frase-chave da semana
 
-## Pela manhã
-
-**1. Qual é meu nome interior?**  
-Que qualidade verdadeira da alma quero lembrar?
-
-**2. Qual é meu Egito?**  
-Onde sinto estreiteza ou pressão?
-
-**3. Que Faraó tenta mandar?**  
-Que voz não quer minha liberdade?
-
-**4. Que vida nova protegerei?**  
-Que começo frágil precisa de cuidado?
-
-**5. Como serei Shifrah ou Puah?**  
-Como ajudarei algo bom a nascer?
-
-**6. Que dor preciso ver?**  
-O que não devo evitar?
-
-**7. Como minha reação vira cuidado?**  
-Que ação protege sem explodir?
-
-**8. Que sarça observarei?**  
-Onde posso perceber Deus?
-
-**9. Que sandália tirarei?**  
-Que camada de dureza deixarei?
-
-**10. Que verdade está presa?**  
-O que preciso dizer a Deus ou a alguém?
-
-**11. Quem é meu Aharon?**  
-Que ajuda devo aceitar?
-
-**12. Para que quero ser livre?**  
-Que serviço minha liberdade deve permitir?
-
-## À noite
-
-**1. Lembrei meu nome?**  
-Vivi como alma ou só como pressão?
-
-**2. Como o Egito apertou?**  
-Onde senti estreiteza?
-
-**3. Obedeci Faraó ou alma?**  
-Quem governou minhas escolhas?
-
-**4. Protegi a vida nova?**  
-Cuidei do que está nascendo?
-
-**5. Fui Shifrah ou Puah?**  
-Minhas palavras deram vida?
-
-**6. Vi a dor?**  
-Enxerguei o que precisava ser visto?
-
-**7. Indignação virou cuidado?**  
-Minha força protegeu ou feriu?
-
-**8. Observei a sarça?**  
-Percebi algum sinal?
-
-**9. Tirei sandálias?**  
-Removi dureza ou pressa?
-
-**10. Expressei verdade?**  
-Minha fala saiu do exílio?
-
-**11. Aceitei Aharon?**  
-Recebi ajuda correta?
-
-**12. Faraó aumentou a pressão?**  
-Resisti sem desistir?
-
-**13. Servi com liberdade?**  
-Que ação foi feita para Deus?
-
-**14. Onde espero “agora verás”?**  
-Que processo ainda precisa de fé?
-
----
-
-# 72. Frase-chave da semana
-
+```
 **“Moshe, Moshe… Hineni.”**
+```
 
 Ou, de forma mais simples:
 
+```
 **Deus chama pelo nome justamente dentro do deserto, e a redenção começa quando a alma responde: estou aqui.**
+```
 
 # Conclusão
 
@@ -2023,4 +1640,3 @@ O trabalho desta semana é:
 A grande pergunta de Shemot é:
 
 **qual é o nome que Deus está chamando dentro de mim, e que Egito preciso começar a deixar para responder Hineni com verdade?**
--->
