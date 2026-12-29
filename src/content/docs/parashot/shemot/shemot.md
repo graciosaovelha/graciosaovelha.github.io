@@ -1603,13 +1603,13 @@ Pense numa área em que a redenção ainda não apareceu, mas você precisa perm
 # 71. Frase-chave da semana
 
 ```
-**“Moshe, Moshe… Hineni.”**
+“Moshe, Moshe… Hineni.”
 ```
 
 Ou, de forma mais simples:
 
 ```
-**Deus chama pelo nome justamente dentro do deserto, e a redenção começa quando a alma responde: estou aqui.**
+Deus chama pelo nome justamente dentro do deserto, e a redenção começa quando a alma responde: estou aqui.
 ```
 
 # Conclusão
